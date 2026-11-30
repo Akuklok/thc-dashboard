@@ -1,15 +1,831 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Minnetonka,1040175,081434710017,Black Box Pinot Noir 3L Box,23642,6,1.0,82.0,82.0,
-Minnetonka,1040050,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,80.0,80.0,
-Minnetonka,1040175,085000017739,LaMarca Prosecco 750ml,17433,12,2.0,148.0,296.0,
-Minnetonka,1040181,085000020425,Carnivor Cabernet 750ml,000020658,12,1.0,104.0,104.0,Store Request
-Minnetonka,1040175,085000020609,Barefoot Pink Moscato 1.5L,20595,6,1.0,52.0,52.0,
-Minnetonka,1040175,085000025284,Dark Horse Pinot Grigio 750ml,001723539,12,1.0,66.67,66.67,
-Minnetonka,1040050,085000029862,High Noon Variety Pack 12pk 12oz can,001880208,2,1.0,52.0,52.0,
-Minnetonka,1040050,088004144722,Fireball Whisky 375ml,24767,24,1.0,122.5,122.5,
-Minnetonka,1040050,619947000037,Tito's Vodka 1.75L,22221,6,2.0,163.89,327.78,
-Minnetonka,1040050,619947000051,Tito's Vodka 375ml,1182218,12,1.0,99.0,99.0,
-Minnetonka,1040175,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,96.0,96.0,
-Minnetonka,1040050,856724006138,Casamigos Blanco 50ml,1424243,60,1.0,178.0,0.0,
-Minnetonka,1040175,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,123.49,123.49,
-Minnetonka,1040175,857744001325,Josh Cellars Chardonnay 750ml,000859261,12,1.0,106.94,106.94,
+Cottage Grove,1040362,018341151022,Barefoot Sauv Blanc 1.5L,10771,6,1.0,48.27,48.27,Nov Month End
+Minneapolis,1040373,018341151022,Barefoot Sauv Blanc 1.5L,10771,6,1.0,48.27,48.27,Nov Month End
+Blaine,1040329,018341151053,Barefoot Chardonnay 1.5L,10768,6,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,018341151053,Barefoot Chardonnay 1.5L,10768,6,1.0,0.0,0.0,Nov Free Goods
+Vadnais Heights,1040451,018341151053,Barefoot Chardonnay 1.5L,10768,6,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040333,049331002222,La Crema Sonoma Chardonnay 750ml,001711590,12,1.0,156.0,156.0,Nov Month End
+Chanhassen,1040348,049331002222,La Crema Sonoma Chardonnay 750ml,001711590,12,2.0,0.0,0.0,Nov Free Goods
+Rosemount,1040416,049331002222,La Crema Sonoma Chardonnay 750ml,001711590,12,2.0,156.0,0.0,Nov Month End
+St. Louis Park,1040438,049331002222,La Crema Sonoma Chardonnay 750ml,001711590,12,4.0,156.0,0.0,Nov Month End
+Minneapolis,1040373,049331002307,La Crema Sonoma Ct Pinot Noir 750ml,1356385,12,1.0,188.31,188.31,Nov Month End
+Vadnais Heights,1040454,049331002307,La Crema Sonoma Ct Pinot Noir 750ml,1356385,12,1.0,188.31,0.0,Nov Month End
+Bloomington,1040343,049331004134,La Crema Sonoma Sauvignon Blanc 750ml,001228173,12,2.0,150.0,0.0,Nov Month End
+Minneapolis,1040367,049331004134,La Crema Sonoma Sauvignon Blanc 750ml,001228173,12,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040427,080887493850,Bogle Zinfandel 750ml,1310317,12,1.0,74.75,74.75,Nov Month End
+Rosemount,1040416,080887493928,Bogle Chardonnay 750ml,1276061,12,1.0,74.75,0.0,Nov Month End
+Roseville,1040421,080887493928,Bogle Chardonnay 750ml,1276061,12,1.0,0.0,0.0,Nov Free Goods
+Andover,1040324,080887493942,Bogle Sauvignon Blanc 750ml,1856635,12,1.0,74.75,0.0,Nov Month End
+Roseville,1040427,080887494017,Bogle Pinot Grigio 750ml,1533641,12,1.0,74.75,74.75,Nov Month End
+Stillwater,1040446,080887494017,Bogle Pinot Grigio 750ml,1533641,12,1.0,74.75,0.0,Nov Month End
+Cottage Grove,1040362,080887496318,Bogle Pinot Noir 750ml,1207405,12,1.0,74.75,74.75,Nov Month End
+Woodbury,1040464,080887496318,Bogle Pinot Noir 750ml,1207405,12,1.0,74.75,0.0,Nov Month End
+Andover,1040533,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Blaine,1040485,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Bloomington,1040523,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Cottage Grove,1040486,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Minneapolis,1040524,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Plymouth,1040558,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Rosemount,1040525,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Roseville,1040487,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+St. Louis Park,1040488,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Vadnais Heights,1040529,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Woodbury,1040526,081128000035,Old Forester 86pf 50ml,1775877,120,1.0,166.12,166.12,Johnson Nov Month End
+Andover,1040533,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,1.0,154.68,154.68,Johnson Nov Month End
+Blaine,1040485,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,3.0,154.68,464.04,Johnson Nov Month End
+Cottage Grove,1040486,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,2.0,154.68,309.36,Johnson Nov Month End
+Plymouth,1040558,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,1.0,154.68,154.68,Johnson Nov Month End
+Ramsey,1040535,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,1.0,154.68,154.68,Johnson Nov Month End
+Roseville,1040487,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,1.0,154.68,154.68,Johnson Nov Month End
+Stillwater,1040528,081128000646,Woodford Reserve Rye Whiskey 750ml,1234118,6,1.0,154.68,154.68,Johnson Nov Month End
+Andover,1040533,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Chanhassen,1040534,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Cottage Grove,1040486,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Plymouth,1040558,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Rosemount,1040525,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Roseville,1040487,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Woodbury,1040526,081128000707,Old Forester 1870 750ml,1591256,6,1.0,175.18,175.18,Johnson Nov Month End
+Andover,1040533,081128001063,Old Forester Signature 750ml,1468732,12,1.0,222.3,222.3,Johnson Nov Month End
+Blaine,1040485,081128001063,Old Forester Signature 750ml,1468732,12,1.0,222.3,222.3,Johnson Nov Month End
+Plymouth,1040558,081128001063,Old Forester Signature 750ml,1468732,12,1.0,222.3,222.3,Johnson Nov Month End
+St. Louis Park,1040488,081128001063,Old Forester Signature 750ml,1468732,12,2.0,222.3,444.6,Johnson Nov Month End
+Stillwater,1040528,081128001063,Old Forester Signature 750ml,1468732,12,1.0,222.3,222.3,Johnson Nov Month End
+Andover,1040533,081128001094,Old Forester Bourbon 1910 750ml,1079793,6,1.0,220.18,220.18,Johnson Nov Month End
+Cottage Grove,1040486,081128001094,Old Forester Bourbon 1910 750ml,1079793,6,2.0,220.18,440.36,Johnson Nov Month End
+St. Louis Park,1040488,081128001094,Old Forester Bourbon 1910 750ml,1079793,6,1.0,220.18,220.18,Johnson Nov Month End
+Blaine,1040485,081128001117,Old Forester 100pf 375ml,1491222,24,1.0,233.85,233.85,Johnson Nov Month End
+Roseville,1040487,081128001117,Old Forester 100pf 375ml,1491222,24,1.0,233.85,233.85,Johnson Nov Month End
+St. Louis Park,1040488,081128001117,Old Forester 100pf 375ml,1491222,24,1.0,233.85,233.85,Johnson Nov Month End
+Woodbury,1040526,081128001117,Old Forester 100pf 375ml,1491222,24,1.0,233.85,233.85,Johnson Nov Month End
+Cottage Grove,1040486,081128001155,Old Forester 1920 Prohibition 750ml,1525027,6,1.0,260.18,260.18,Johnson Nov Month End
+Minnetonka,1040559,081128001155,Old Forester 1920 Prohibition 750ml,1525027,6,1.0,260.18,260.18,Johnson Nov Month End
+Osseo,1040527,081128001155,Old Forester 1920 Prohibition 750ml,1525027,6,1.0,260.18,260.18,Johnson Nov Month End
+St. Louis Park,1040488,081128001155,Old Forester 1920 Prohibition 750ml,1525027,6,1.0,260.18,260.18,Johnson Nov Month End
+Andover,1040533,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,2.0,261.5,523.0,Johnson Nov Month End
+Blaine,1040485,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,3.0,261.5,784.5,Johnson Nov Month End
+Bloomington,1040523,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,1.0,261.5,261.5,Johnson Nov Month End
+Chanhassen,1040534,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,2.0,261.5,523.0,Johnson Nov Month End
+Cottage Grove,1040486,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,3.0,261.5,784.5,Johnson Nov Month End
+Minnetonka,1040559,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,1.0,261.5,261.5,Johnson Nov Month End
+Osseo,1040527,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,1.0,261.5,261.5,Johnson Nov Month End
+Plymouth,1040558,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,3.0,261.5,784.5,Johnson Nov Month End
+Rosemount,1040525,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,2.0,261.5,523.0,Johnson Nov Month End
+Stillwater,1040528,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,1.0,261.5,261.5,Johnson Nov Month End
+Vadnais Heights,1040529,081128001209,Woodford Reserve Double Oaked 750ml,1186040,6,1.0,261.5,261.5,Johnson Nov Month End
+Andover,1040533,081128001483,Woodford Reserve Bourbon Liter,1443584,6,2.0,170.0,340.0,Johnson Nov Month End
+Blaine,1040485,081128001483,Woodford Reserve Bourbon Liter,1443584,6,3.0,170.0,510.0,Johnson Nov Month End
+Bloomington,1040523,081128001483,Woodford Reserve Bourbon Liter,1443584,6,2.0,170.0,340.0,Johnson Nov Month End
+Chanhassen,1040534,081128001483,Woodford Reserve Bourbon Liter,1443584,6,3.0,170.0,510.0,Johnson Nov Month End
+Cottage Grove,1040486,081128001483,Woodford Reserve Bourbon Liter,1443584,6,3.0,170.0,510.0,Johnson Nov Month End
+Minneapolis,1040524,081128001483,Woodford Reserve Bourbon Liter,1443584,6,4.0,170.0,680.0,Johnson Nov Month End
+Minnetonka,1040559,081128001483,Woodford Reserve Bourbon Liter,1443584,6,3.0,170.0,510.0,Johnson Nov Month End
+Osseo,1040527,081128001483,Woodford Reserve Bourbon Liter,1443584,6,3.0,170.0,510.0,Johnson Nov Month End
+Plymouth,1040558,081128001483,Woodford Reserve Bourbon Liter,1443584,6,4.0,170.0,680.0,Johnson Nov Month End
+Ramsey,1040535,081128001483,Woodford Reserve Bourbon Liter,1443584,6,1.0,170.0,170.0,Johnson Nov Month End
+Rosemount,1040525,081128001483,Woodford Reserve Bourbon Liter,1443584,6,1.0,170.0,170.0,Johnson Nov Month End
+Roseville,1040487,081128001483,Woodford Reserve Bourbon Liter,1443584,6,1.0,170.0,170.0,Johnson Nov Month End
+St. Louis Park,1040488,081128001483,Woodford Reserve Bourbon Liter,1443584,6,2.0,170.0,340.0,Johnson Nov Month End
+Woodbury,1040526,081128001483,Woodford Reserve Bourbon Liter,1443584,6,6.0,170.0,1020.0,Johnson Nov Month End
+Andover,1040560,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,3.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,3.0,0.0,0.0,Johnson Nov Free Goods
+Bloomington,1040552,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040553,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Minnetonka,1040568,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Osseo,1040566,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Plymouth,1040555,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Ramsey,1040581,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Rosemount,1040556,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040487,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,2.0,309.35,618.7,Johnson Nov Month End
+St. Louis Park,1040488,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,3.0,309.35,928.05,Johnson Nov Month End
+Stillwater,1040528,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,1.0,309.35,309.35,Johnson Nov Month End
+Vadnais Heights,1040529,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,2.0,309.35,618.7,Johnson Nov Month End
+Woodbury,1040526,081128001506,Woodford Reserve Bourbon 750ml,1461856,12,3.0,309.35,928.05,Johnson Nov Month End
+St. Louis Park,1040488,081128001735,Old Forester Statesman 750ml,1167160,6,1.0,220.18,220.18,Johnson Nov Month End
+Stillwater,1040528,081128001735,Old Forester Statesman 750ml,1167160,6,1.0,220.18,220.18,Johnson Nov Month End
+Woodbury,1040526,081128001735,Old Forester Statesman 750ml,1167160,6,1.0,220.18,220.18,Johnson Nov Month End
+Roseville,1040487,081128002114,GlenDronach 12 yr Scotch 750ml,1570889,6,1.0,319.5,319.5,Johnson Nov Month End
+St. Louis Park,1040488,081128002114,GlenDronach 12 yr Scotch 750ml,1570889,6,1.0,319.5,319.5,Johnson Nov Month End
+Blaine,1040485,081128003029,Old Forester 1910 375ml,1073210,12,1.0,235.08,235.08,Johnson Nov Month End
+Roseville,1040487,081128003029,Old Forester 1910 375ml,1073210,12,1.0,235.08,235.08,Johnson Nov Month End
+St. Louis Park,1040488,081128003029,Old Forester 1910 375ml,1073210,12,1.0,235.08,235.08,Johnson Nov Month End
+Woodbury,1040526,081128003029,Old Forester 1910 375ml,1073210,12,1.0,235.08,235.08,Johnson Nov Month End
+Andover,1040533,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Blaine,1040485,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,3.0,197.24,591.72,Johnson Nov Month End
+Bloomington,1040523,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Chanhassen,1040534,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Cottage Grove,1040486,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Minneapolis,1040524,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Minnetonka,1040559,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Osseo,1040527,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Plymouth,1040558,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Ramsey,1040535,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Rosemount,1040525,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,1.0,197.24,197.24,Johnson Nov Month End
+Roseville,1040487,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,2.0,197.24,394.48,Johnson Nov Month End
+St. Louis Park,1040488,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,2.0,197.24,394.48,Johnson Nov Month End
+Woodbury,1040526,081128005009,Old Forester Bourbon Whiskey 1.75L,1958573,6,2.0,197.24,394.48,Johnson Nov Month End
+Chanhassen,1040534,081128005085,Old Forester Bourbon 750ml,17721,12,1.0,206.66,206.66,Johnson Nov Month End
+Osseo,1040527,081128005085,Old Forester Bourbon 750ml,17721,12,1.0,206.66,206.66,Johnson Nov Month End
+Roseville,1040487,081128005085,Old Forester Bourbon 750ml,17721,12,1.0,206.66,206.66,Johnson Nov Month End
+St. Louis Park,1040488,081128005085,Old Forester Bourbon 750ml,17721,12,2.0,206.66,413.32,Johnson Nov Month End
+Roseville,1040487,081128011680,Woodford Reserve Bourbon 375ml,1596935,12,1.0,167.5,167.5,Johnson Nov Month End
+St. Louis Park,1040488,081128011680,Woodford Reserve Bourbon 375ml,1596935,12,1.0,167.5,167.5,Johnson Nov Month End
+Woodbury,1040526,081128011680,Woodford Reserve Bourbon 375ml,1596935,12,1.0,167.5,167.5,Johnson Nov Month End
+Andover,1040533,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,7.0,292.5,2047.5,Johnson Nov Month End
+Blaine,1040485,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,9.0,292.5,2632.5,Johnson Nov Month End
+Chanhassen,1040534,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,4.0,292.5,1170.0,Johnson Nov Month End
+Cottage Grove,1040486,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,9.0,292.5,2632.5,Johnson Nov Month End
+Minneapolis,1040524,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,2.0,292.5,585.0,Johnson Nov Month End
+Minnetonka,1040559,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,1.0,292.5,292.5,Johnson Nov Month End
+Osseo,1040527,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,3.0,292.5,877.5,Johnson Nov Month End
+Plymouth,1040558,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,2.0,292.5,585.0,Johnson Nov Month End
+Rosemount,1040525,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,6.0,292.5,1755.0,Johnson Nov Month End
+Roseville,1040487,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,1.0,292.5,292.5,Johnson Nov Month End
+St. Louis Park,1040488,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,3.0,292.5,877.5,Johnson Nov Month End
+Stillwater,1040528,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,4.0,292.5,1170.0,Johnson Nov Month End
+Vadnais Heights,1040529,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,2.0,292.5,585.0,Johnson Nov Month End
+Woodbury,1040526,081128013165,Woodford Reserve Bourbon 1.75L,1967440,6,5.0,292.5,1462.5,Johnson Nov Month End
+Blaine,1040329,081434000026,Black Box Merlot 3L Box,11173,6,2.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,081434000026,Black Box Merlot 3L Box,11173,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,081434000026,Black Box Merlot 3L Box,11173,6,1.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040432,081434000026,Black Box Merlot 3L Box,11173,6,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040329,081434000033,Black Box Cab Sauv 3L Box,28860,6,2.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Ramsey,1040403,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Rosemount,1040411,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040432,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Vadnais Heights,1040451,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Woodbury,1040459,081434000033,Black Box Cab Sauv 3L Box,28860,6,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,081434000040,Black Box Chardonnay 3L Box,40022,6,1.0,0.0,0.0,Nov Free Goods
+Rosemount,1040411,081434000040,Black Box Chardonnay 3L Box,40022,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,081434000040,Black Box Chardonnay 3L Box,40022,6,1.0,0.0,0.0,Nov Free Goods
+Stillwater,1040443,081434000040,Black Box Chardonnay 3L Box,40022,6,1.0,0.0,0.0,Nov Free Goods
+Andover,1040320,081434000224,Black Box Pinot Grigio 3L Box,12436,6,4.0,0.0,0.0,Nov Free Goods
+Blaine,1040329,081434000224,Black Box Pinot Grigio 3L Box,12436,6,1.0,0.0,0.0,Nov Free Goods
+Minnetonka,1040378,081434000224,Black Box Pinot Grigio 3L Box,12436,6,1.0,0.0,0.0,Nov Free Goods
+Osseo,1040386,081434000224,Black Box Pinot Grigio 3L Box,12436,6,1.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,081434000224,Black Box Pinot Grigio 3L Box,12436,6,1.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040432,081434000224,Black Box Pinot Grigio 3L Box,12436,6,2.0,0.0,0.0,Nov Free Goods
+Woodbury,1040464,081434000224,Black Box Pinot Grigio 3L Box,12436,6,1.0,82.0,0.0,Nov Month End
+Bloomington,1040343,081434700193,Black Box Red Elegance 3L Box,24636,6,1.0,84.0,0.0,Nov Month End
+Andover,1040324,081434710017,Black Box Pinot Noir 3L Box,23642,6,1.0,82.0,0.0,Nov Month End
+Blaine,1040561,082000190325,Jose Cuervo Auth Margarita 1.75L,000014522,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,082000190325,Jose Cuervo Auth Margarita 1.75L,000014522,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040471,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,1.0,88.0,88.0,Diageo Nov Month End
+Minneapolis,1040476,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,6.0,88.0,528.0,Diageo Nov Month End
+Ramsey,1040474,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,1.0,88.0,88.0,Diageo Nov Month End
+Rosemount,1040472,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,1.0,88.0,88.0,Diageo Nov Month End
+Roseville,1040480,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,1.0,88.0,88.0,Diageo Nov Month End
+St. Louis Park,1040473,082000724049,Smirnoff Vanilla Vodka 1.75L,000023028,6,2.0,88.0,176.0,Diageo Nov Month End
+Andover,1040469,082000727606,Smirnoff Vodka 1.75L,000002550,6,14.0,88.0,1232.0,Diageo Nov Month End
+Blaine,1040470,082000727606,Smirnoff Vodka 1.75L,000002550,6,19.0,88.0,1672.0,Diageo Nov Month End
+Bloomington,1040519,082000727606,Smirnoff Vodka 1.75L,000002550,6,2.0,88.0,176.0,Diageo Nov Month End
+Chanhassen,1040475,082000727606,Smirnoff Vodka 1.75L,000002550,6,7.0,88.0,616.0,Diageo Nov Month End
+Cottage Grove,1040471,082000727606,Smirnoff Vodka 1.75L,000002550,6,17.0,88.0,1496.0,Diageo Nov Month End
+Minneapolis,1040476,082000727606,Smirnoff Vodka 1.75L,000002550,6,12.0,88.0,1056.0,Diageo Nov Month End
+Minnetonka,1040477,082000727606,Smirnoff Vodka 1.75L,000002550,6,1.0,88.0,88.0,Diageo Nov Month End
+Osseo,1040478,082000727606,Smirnoff Vodka 1.75L,000002550,6,4.0,88.0,352.0,Diageo Nov Month End
+Plymouth,1040479,082000727606,Smirnoff Vodka 1.75L,000002550,6,5.0,88.0,440.0,Diageo Nov Month End
+Ramsey,1040474,082000727606,Smirnoff Vodka 1.75L,000002550,6,2.0,88.0,176.0,Diageo Nov Month End
+Rosemount,1040472,082000727606,Smirnoff Vodka 1.75L,000002550,6,4.0,88.0,352.0,Diageo Nov Month End
+Roseville,1040480,082000727606,Smirnoff Vodka 1.75L,000002550,6,5.0,88.0,440.0,Diageo Nov Month End
+St. Louis Park,1040473,082000727606,Smirnoff Vodka 1.75L,000002550,6,4.0,88.0,352.0,Diageo Nov Month End
+Stillwater,1040481,082000727606,Smirnoff Vodka 1.75L,000002550,6,5.0,88.0,440.0,Diageo Nov Month End
+Vadnais Heights,1040482,082000727606,Smirnoff Vodka 1.75L,000002550,6,4.0,88.0,352.0,Diageo Nov Month End
+Woodbury,1040483,082000727606,Smirnoff Vodka 1.75L,000002550,6,4.0,88.0,352.0,Diageo Nov Month End
+Andover,1040469,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,2.0,228.0,456.0,Diageo Nov Month End
+Blaine,1040470,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,3.0,228.0,684.0,Diageo Nov Month End
+Chanhassen,1040475,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Minneapolis,1040476,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Minnetonka,1040477,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Plymouth,1040479,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Rosemount,1040472,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,2.0,228.0,456.0,Diageo Nov Month End
+St. Louis Park,1040473,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Woodbury,1040483,082000766070,Bulleit 95 Rye Whiskey 1.75L,000023315,6,1.0,228.0,228.0,Diageo Nov Month End
+Blaine,1040470,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Chanhassen,1040475,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Minneapolis,1040476,082000771586,Crown Royal Regal Apple Liter,001377736,12,2.0,315.75,631.5,Diageo Nov Month End
+Minnetonka,1040477,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Plymouth,1040479,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Vadnais Heights,1040482,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Woodbury,1040483,082000771586,Crown Royal Regal Apple Liter,001377736,12,1.0,315.75,315.75,Diageo Nov Month End
+Blaine,1040470,082000771593,Crown Royal Regal Apple 1.75L,000024788,6,2.0,222.0,444.0,Diageo Nov Month End
+Chanhassen,1040475,082000771593,Crown Royal Regal Apple 1.75L,000024788,6,1.0,222.0,222.0,Diageo Nov Month End
+Minneapolis,1040476,082000771593,Crown Royal Regal Apple 1.75L,000024788,6,1.0,222.0,222.0,Diageo Nov Month End
+Osseo,1040478,082000771593,Crown Royal Regal Apple 1.75L,000024788,6,1.0,222.0,222.0,Diageo Nov Month End
+Minneapolis,1040476,082000776611,Crown Royal Vanilla 1.75L,000028208,6,1.0,222.0,222.0,Diageo Nov Month End
+Minneapolis,1040476,082000788102,Smirnoff Red White and Berry 1.75L,001339326,6,2.0,88.0,176.0,Diageo Nov Month End
+Minneapolis,1040476,082000790815,Smirnoff Strawberry & Rose Zero Sugar 750ml,001515500,12,1.0,96.0,96.0,Diageo Nov Month End
+Rosemount,1040472,082000790815,Smirnoff Strawberry & Rose Zero Sugar 750ml,001515500,12,1.0,96.0,96.0,Diageo Nov Month End
+Woodbury,1040483,082000790815,Smirnoff Strawberry & Rose Zero Sugar 750ml,001515500,12,1.0,96.0,96.0,Diageo Nov Month End
+Ramsey,1040474,082000795360,Crown Royal Peach 1.75L,001242857,6,1.0,222.0,222.0,Diageo Nov Month End
+Andover,1040469,082000795377,Crown Royal Peach Liter,001248695,12,1.0,315.75,315.75,Diageo Nov Month End
+Minneapolis,1040476,082000795377,Crown Royal Peach Liter,001248695,12,1.0,315.75,315.75,Diageo Nov Month End
+Minneapolis,1040476,082000797203,Smirnoff Pink Lemonade 750ml,001286665,12,5.0,96.0,480.0,Diageo Nov Month End
+Minnetonka,1040477,082000797203,Smirnoff Pink Lemonade 750ml,001286665,12,1.0,96.0,96.0,Diageo Nov Month End
+Blaine,1040333,082100738359,Black Box Riesling 3L Box,16007,6,1.0,82.0,82.0,Nov Month End
+Ramsey,1040407,082100738359,Black Box Riesling 3L Box,16007,6,1.0,82.0,82.0,Nov Month End
+Rosemount,1040416,082100738359,Black Box Riesling 3L Box,16007,6,1.0,82.0,0.0,Nov Month End
+St. Louis Park,1040438,082100738359,Black Box Riesling 3L Box,16007,6,1.0,82.0,0.0,Nov Month End
+Blaine,1040333,082100738397,Black Box Sauvignon Blanc 3L Box,16008,6,1.0,82.0,82.0,Nov Month End
+Chanhassen,1040353,082100738397,Black Box Sauvignon Blanc 3L Box,16008,6,2.0,82.0,0.0,Nov Month End
+Minneapolis,1040373,082100738397,Black Box Sauvignon Blanc 3L Box,16008,6,1.0,82.0,82.0,Nov Month End
+Bloomington,1040338,082100738465,Black Box Malbec 3L Box,17157,6,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,082100738465,Black Box Malbec 3L Box,17157,6,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040485,082184000052,Jack Daniels Whiskey 50ml,2394,120,1.0,181.49,181.49,Johnson Nov Month End
+Plymouth,1040558,082184000052,Jack Daniels Whiskey 50ml,2394,120,1.0,181.49,181.49,Johnson Nov Month End
+Andover,1040533,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,1.0,264.05,264.05,Johnson Nov Month End
+Blaine,1040485,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,2.0,264.05,528.1,Johnson Nov Month End
+Cottage Grove,1040486,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,2.0,264.05,528.1,Johnson Nov Month End
+Minneapolis,1040524,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,1.0,264.05,264.05,Johnson Nov Month End
+Osseo,1040527,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,2.0,264.05,528.1,Johnson Nov Month End
+Plymouth,1040558,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,1.0,264.05,264.05,Johnson Nov Month End
+Rosemount,1040525,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,1.0,264.05,264.05,Johnson Nov Month End
+St. Louis Park,1040488,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,1.0,264.05,264.05,Johnson Nov Month End
+Woodbury,1040526,082184000328,Jack Daniels Tennessee Honey Liter,1479407,12,2.0,264.05,528.1,Johnson Nov Month End
+Andover,1040533,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Blaine,1040485,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,2.0,218.25,436.5,Johnson Nov Month End
+Bloomington,1040523,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Cottage Grove,1040486,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Minneapolis,1040524,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,5.0,218.25,1091.25,Johnson Nov Month End
+Minnetonka,1040559,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Rosemount,1040525,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Roseville,1040487,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Vadnais Heights,1040529,082184000335,Jack Daniels Tennessee Honey 750ml,18640,12,1.0,218.25,218.25,Johnson Nov Month End
+Cottage Grove,1040486,082184000342,Jack Daniels Tennessee Honey 375ml,1527241,24,1.0,233.5,233.5,Johnson Nov Month End
+Blaine,1040485,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Cottage Grove,1040486,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Minneapolis,1040524,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Osseo,1040527,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Plymouth,1040558,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Ramsey,1040535,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Woodbury,1040526,082184000618,Jack Daniels Tennessee Honey 1.75L,1483371,6,1.0,211.7,211.7,Johnson Nov Month End
+Blaine,1040485,082184001172,Jack Daniels Fire 750ml,1282157,12,1.0,218.25,218.25,Johnson Nov Month End
+Cottage Grove,1040486,082184001172,Jack Daniels Fire 750ml,1282157,12,2.0,218.25,436.5,Johnson Nov Month End
+Rosemount,1040525,082184001172,Jack Daniels Fire 750ml,1282157,12,2.0,218.25,436.5,Johnson Nov Month End
+Vadnais Heights,1040529,082184001172,Jack Daniels Fire 750ml,1282157,12,2.0,218.25,436.5,Johnson Nov Month End
+Woodbury,1040526,082184001172,Jack Daniels Fire 750ml,1282157,12,1.0,218.25,218.25,Johnson Nov Month End
+Andover,1040533,082184001189,Jack Daniels Fire 50ml,1730007,120,1.0,181.49,181.49,Johnson Nov Month End
+Blaine,1040485,082184001189,Jack Daniels Fire 50ml,1730007,120,1.0,181.49,181.49,Johnson Nov Month End
+Roseville,1040487,082184001189,Jack Daniels Fire 50ml,1730007,120,1.0,181.49,181.49,Johnson Nov Month End
+St. Louis Park,1040488,082184001189,Jack Daniels Fire 50ml,1730007,120,1.0,181.49,181.49,Johnson Nov Month End
+Woodbury,1040526,082184001189,Jack Daniels Fire 50ml,1730007,120,1.0,181.49,181.49,Johnson Nov Month End
+Blaine,1040485,082184001219,Jack Daniels Fire 1.75L,1613169,6,6.0,211.7,1270.2,Johnson Nov Month End
+Cottage Grove,1040486,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Osseo,1040527,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Ramsey,1040535,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Rosemount,1040525,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Roseville,1040487,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Stillwater,1040528,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Vadnais Heights,1040529,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Woodbury,1040526,082184001219,Jack Daniels Fire 1.75L,1613169,6,1.0,211.7,211.7,Johnson Nov Month End
+Blaine,1040485,082184001561,Jack Daniels Fire 375ml,1694675,24,1.0,233.5,233.5,Johnson Nov Month End
+Minneapolis,1040524,082184004371,Jack Daniels Tennessee Apple 750ml,1371606,12,1.0,218.25,218.25,Johnson Nov Month End
+Rosemount,1040525,082184004371,Jack Daniels Tennessee Apple 750ml,1371606,12,1.0,218.25,218.25,Johnson Nov Month End
+Chanhassen,1040534,082184008737,Jack Daniels Blackberry 750ml,1021079,12,1.0,218.25,218.25,Johnson Nov Month End
+Minneapolis,1040524,082184008737,Jack Daniels Blackberry 750ml,1021079,12,2.0,218.25,436.5,Johnson Nov Month End
+Rosemount,1040525,082184008737,Jack Daniels Blackberry 750ml,1021079,12,1.0,218.25,218.25,Johnson Nov Month End
+Woodbury,1040526,082184008737,Jack Daniels Blackberry 750ml,1021079,12,1.0,218.25,218.25,Johnson Nov Month End
+Blaine,1040485,082184009031,Jack Daniels Blackberry 375ml,1234829,24,1.0,233.5,233.5,Johnson Nov Month End
+Minneapolis,1040524,082184009031,Jack Daniels Blackberry 375ml,1234829,24,1.0,233.5,233.5,Johnson Nov Month End
+Blaine,1040485,082184009314,Jack Daniels Blackberry 100ml,1289240,48,1.0,106.56,106.56,Johnson Nov Month End
+Minneapolis,1040524,082184009314,Jack Daniels Blackberry 100ml,1289240,48,1.0,106.56,106.56,Johnson Nov Month End
+Blaine,1040485,082184009321,Jack Daniels Blackberry 200ml,1165233,48,1.0,263.99,263.99,Johnson Nov Month End
+Minneapolis,1040524,082184009321,Jack Daniels Blackberry 200ml,1165233,48,1.0,263.99,263.99,Johnson Nov Month End
+Andover,1040533,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Blaine,1040485,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,2.0,211.7,423.4,Johnson Nov Month End
+Bloomington,1040523,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Cottage Grove,1040486,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Minneapolis,1040524,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,2.0,211.7,423.4,Johnson Nov Month End
+Plymouth,1040558,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Rosemount,1040525,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Roseville,1040487,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+St. Louis Park,1040488,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Woodbury,1040526,082184009376,Jack Daniel's Blackberry 1.75L,1510157,6,1.0,211.7,211.7,Johnson Nov Month End
+Cottage Grove,1040486,082184038727,Gentleman Jack 750ml,43406,12,1.0,251.99,251.99,Johnson Nov Month End
+Osseo,1040527,082184038727,Gentleman Jack 750ml,43406,12,1.0,251.99,251.99,Johnson Nov Month End
+Roseville,1040487,082184038727,Gentleman Jack 750ml,43406,12,1.0,251.99,251.99,Johnson Nov Month End
+Blaine,1040485,082184038741,Gentleman Jack 1.75L,1882572,6,2.0,225.0,450.0,Johnson Nov Month End
+Osseo,1040527,082184038741,Gentleman Jack 1.75L,1882572,6,1.0,225.0,225.0,Johnson Nov Month End
+Woodbury,1040526,082184038741,Gentleman Jack 1.75L,1882572,6,1.0,225.0,225.0,Johnson Nov Month End
+Andover,1040533,082184087008,Jack Daniels Single Barrel 750ml,4036,6,1.0,202.5,202.5,Johnson Nov Month End
+Andover,1040533,082184090428,Jack Daniels Whiskey 1.75L,2402,6,8.0,211.7,1693.6,Johnson Nov Month End
+Blaine,1040485,082184090428,Jack Daniels Whiskey 1.75L,2402,6,23.0,211.7,4869.1,Johnson Nov Month End
+Bloomington,1040523,082184090428,Jack Daniels Whiskey 1.75L,2402,6,3.0,211.7,635.1,Johnson Nov Month End
+Chanhassen,1040534,082184090428,Jack Daniels Whiskey 1.75L,2402,6,2.0,211.7,423.4,Johnson Nov Month End
+Cottage Grove,1040553,082184090428,Jack Daniels Whiskey 1.75L,2402,6,13.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040524,082184090428,Jack Daniels Whiskey 1.75L,2402,6,4.0,211.7,846.8,Johnson Nov Month End
+Minnetonka,1040559,082184090428,Jack Daniels Whiskey 1.75L,2402,6,1.0,211.7,211.7,Johnson Nov Month End
+Osseo,1040527,082184090428,Jack Daniels Whiskey 1.75L,2402,6,5.0,211.7,1058.5,Johnson Nov Month End
+Plymouth,1040558,082184090428,Jack Daniels Whiskey 1.75L,2402,6,3.0,211.7,635.1,Johnson Nov Month End
+Ramsey,1040535,082184090428,Jack Daniels Whiskey 1.75L,2402,6,4.0,211.7,846.8,Johnson Nov Month End
+Rosemount,1040525,082184090428,Jack Daniels Whiskey 1.75L,2402,6,12.0,211.7,2540.4,Johnson Nov Month End
+Roseville,1040487,082184090428,Jack Daniels Whiskey 1.75L,2402,6,2.0,211.7,423.4,Johnson Nov Month End
+St. Louis Park,1040488,082184090428,Jack Daniels Whiskey 1.75L,2402,6,2.0,211.7,423.4,Johnson Nov Month End
+Stillwater,1040528,082184090428,Jack Daniels Whiskey 1.75L,2402,6,8.0,211.7,1693.6,Johnson Nov Month End
+Vadnais Heights,1040529,082184090428,Jack Daniels Whiskey 1.75L,2402,6,6.0,211.7,1270.2,Johnson Nov Month End
+Woodbury,1040526,082184090428,Jack Daniels Whiskey 1.75L,2402,6,6.0,211.7,1270.2,Johnson Nov Month End
+Andover,1040533,082184090442,Jack Daniels Whiskey Liter,2410,12,6.0,264.05,1584.3,Johnson Nov Month End
+Blaine,1040485,082184090442,Jack Daniels Whiskey Liter,2410,12,8.0,264.05,2112.4,Johnson Nov Month End
+Chanhassen,1040534,082184090442,Jack Daniels Whiskey Liter,2410,12,1.0,264.05,264.05,Johnson Nov Month End
+Cottage Grove,1040486,082184090442,Jack Daniels Whiskey Liter,2410,12,1.0,264.05,264.05,Johnson Nov Month End
+Minneapolis,1040524,082184090442,Jack Daniels Whiskey Liter,2410,12,5.0,264.05,1320.25,Johnson Nov Month End
+Osseo,1040527,082184090442,Jack Daniels Whiskey Liter,2410,12,2.0,264.05,528.1,Johnson Nov Month End
+Plymouth,1040558,082184090442,Jack Daniels Whiskey Liter,2410,12,4.0,264.05,1056.2,Johnson Nov Month End
+Ramsey,1040535,082184090442,Jack Daniels Whiskey Liter,2410,12,2.0,264.05,528.1,Johnson Nov Month End
+Rosemount,1040525,082184090442,Jack Daniels Whiskey Liter,2410,12,3.0,264.05,792.15,Johnson Nov Month End
+Roseville,1040487,082184090442,Jack Daniels Whiskey Liter,2410,12,2.0,264.05,528.1,Johnson Nov Month End
+St. Louis Park,1040488,082184090442,Jack Daniels Whiskey Liter,2410,12,2.0,264.05,528.1,Johnson Nov Month End
+Stillwater,1040528,082184090442,Jack Daniels Whiskey Liter,2410,12,1.0,264.05,264.05,Johnson Nov Month End
+Vadnais Heights,1040529,082184090442,Jack Daniels Whiskey Liter,2410,12,1.0,264.05,264.05,Johnson Nov Month End
+Woodbury,1040526,082184090442,Jack Daniels Whiskey Liter,2410,12,3.0,264.05,792.15,Johnson Nov Month End
+Andover,1040560,082184090466,Jack Daniels Whiskey 750ml,2428,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,082184090466,Jack Daniels Whiskey 750ml,2428,12,3.0,0.0,0.0,Johnson Nov Free Goods
+Chanhassen,1040562,082184090466,Jack Daniels Whiskey 750ml,2428,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040486,082184090466,Jack Daniels Whiskey 750ml,2428,12,2.0,218.25,436.5,Johnson Nov Month End
+Minneapolis,1040524,082184090466,Jack Daniels Whiskey 750ml,2428,12,2.0,218.25,436.5,Johnson Nov Month End
+Osseo,1040527,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+Ramsey,1040535,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+Rosemount,1040525,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+Roseville,1040487,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+St. Louis Park,1040488,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+Woodbury,1040526,082184090466,Jack Daniels Whiskey 750ml,2428,12,1.0,218.25,218.25,Johnson Nov Month End
+Andover,1040533,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Minneapolis,1040524,082184090510,Jack Daniels Whiskey 375ml,52787,24,2.0,233.5,467.0,Johnson Nov Month End
+Osseo,1040527,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Plymouth,1040558,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Ramsey,1040535,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Rosemount,1040525,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Roseville,1040487,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Stillwater,1040528,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Vadnais Heights,1040529,082184090510,Jack Daniels Whiskey 375ml,52787,24,1.0,233.5,233.5,Johnson Nov Month End
+Blaine,1040485,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Bloomington,1040523,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Chanhassen,1040534,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Cottage Grove,1040486,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Minneapolis,1040524,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Rosemount,1040525,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Woodbury,1040526,082184090527,Jack Daniels Whiskey 200ml,2444,48,1.0,263.99,263.99,Johnson Nov Month End
+Andover,1040584,08256102,Smirnoff Vodka 375ml,000002584,24,1.0,0.0,0.0,Diageo Nov Free Goods
+Chanhassen,1040582,08256102,Smirnoff Vodka 375ml,000002584,24,1.0,0.0,0.0,Diageo Nov Free Goods
+Osseo,1040585,08256102,Smirnoff Vodka 375ml,000002584,24,1.0,0.0,0.0,Diageo Nov Free Goods
+Rosemount,1040586,08256102,Smirnoff Vodka 375ml,000002584,24,1.0,0.0,0.0,Diageo Nov Free Goods
+Roseville,1040484,08256102,Smirnoff Vodka 375ml,000002584,24,1.0,0.0,0.0,Diageo Nov Free Goods
+Andover,1040469,08295004,Smirnoff Vodka Traveler,000011759,12,3.0,96.0,288.0,Diageo Nov Month End
+Blaine,1040470,08295004,Smirnoff Vodka Traveler,000011759,12,2.0,96.0,192.0,Diageo Nov Month End
+Bloomington,1040519,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Chanhassen,1040475,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Cottage Grove,1040471,08295004,Smirnoff Vodka Traveler,000011759,12,3.0,96.0,288.0,Diageo Nov Month End
+Minneapolis,1040476,08295004,Smirnoff Vodka Traveler,000011759,12,4.0,96.0,384.0,Diageo Nov Month End
+Osseo,1040478,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Plymouth,1040479,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Rosemount,1040472,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Roseville,1040480,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+St. Louis Park,1040587,08295004,Smirnoff Vodka Traveler,000011759,12,1.5,0.0,0.0,Diageo Nov Free Goods
+Stillwater,1040481,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Woodbury,1040483,08295004,Smirnoff Vodka Traveler,000011759,12,1.0,96.0,96.0,Diageo Nov Month End
+Blaine,1040470,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Cottage Grove,1040471,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Minneapolis,1040476,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Plymouth,1040479,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Ramsey,1040474,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Rosemount,1040472,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+St. Louis Park,1040473,083089450003,Casamigos Blanco 750ml,25862,6,1.0,189.5,189.5,Diageo Nov Month End
+Blaine,1040485,083300001403,Chambord Liqueur Royale 700ml,1022711,12,1.0,273.5,273.5,Johnson Nov Month End
+Osseo,1040527,083300001403,Chambord Liqueur Royale 700ml,1022711,12,1.0,273.5,273.5,Johnson Nov Month End
+Rosemount,1040525,083300001403,Chambord Liqueur Royale 700ml,1022711,12,1.0,273.5,273.5,Johnson Nov Month End
+Stillwater,1040528,083300001403,Chambord Liqueur Royale 700ml,1022711,12,1.0,273.5,273.5,Johnson Nov Month End
+Vadnais Heights,1040529,083300001403,Chambord Liqueur Royale 700ml,1022711,12,1.0,273.5,273.5,Johnson Nov Month End
+Bloomington,1040523,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Cottage Grove,1040486,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Minneapolis,1040524,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Rosemount,1040525,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Roseville,1040487,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+St. Louis Park,1040488,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Woodbury,1040526,083300034524,Chambord Liqueur Royale 375ml,1181523,12,1.0,174.6,174.6,Johnson Nov Month End
+Blaine,1040329,084279002156,Yes Way Rose 750ml,001987455,12,1.0,0.0,0.0,Nov Free Goods
+Osseo,1040386,084279002156,Yes Way Rose 750ml,001987455,12,1.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,084279002156,Yes Way Rose 750ml,001987455,12,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040554,084279008011,Kinky Peach Mango 50ml,1288439,120,2.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,084279008561,Kinky Grape 50ml,1225438,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,084279008561,Kinky Grape 50ml,1225438,120,3.0,0.0,0.0,Johnson Nov Free Goods
+Minnetonka,1040568,084279008561,Kinky Grape 50ml,1225438,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040553,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minnetonka,1040568,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Rosemount,1040556,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Stillwater,1040564,084279008578,Kinky Orange Cream 50ml,1377896,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040524,084279008837,Kinky Liqueur Party Bucket 50ml 20pk,1630005,6,2.0,80.0,160.0,Johnson Nov Month End
+Andover,1040560,084279184227,Karkov Vodka 1.75L,000002782,6,10.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040485,084279184227,Karkov Vodka 1.75L,000002782,6,12.0,56.25,675.0,Johnson Nov Month End
+Chanhassen,1040534,084279184227,Karkov Vodka 1.75L,000002782,6,3.0,56.25,168.75,Johnson Nov Month End
+Cottage Grove,1040486,084279184227,Karkov Vodka 1.75L,000002782,6,7.0,56.25,393.75,Johnson Nov Month End
+Minneapolis,1040524,084279184227,Karkov Vodka 1.75L,000002782,6,35.0,56.25,1968.75,Johnson Nov Month End
+Minnetonka,1040559,084279184227,Karkov Vodka 1.75L,000002782,6,1.0,56.25,56.25,Johnson Nov Month End
+Osseo,1040527,084279184227,Karkov Vodka 1.75L,000002782,6,5.0,56.25,281.25,Johnson Nov Month End
+Plymouth,1040558,084279184227,Karkov Vodka 1.75L,000002782,6,1.0,56.25,56.25,Johnson Nov Month End
+Ramsey,1040535,084279184227,Karkov Vodka 1.75L,000002782,6,6.0,56.25,337.5,Johnson Nov Month End
+Rosemount,1040556,084279184227,Karkov Vodka 1.75L,000002782,6,10.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040487,084279184227,Karkov Vodka 1.75L,000002782,6,5.0,56.25,281.25,Johnson Nov Month End
+St. Louis Park,1040488,084279184227,Karkov Vodka 1.75L,000002782,6,8.0,56.25,450.0,Johnson Nov Month End
+Stillwater,1040528,084279184227,Karkov Vodka 1.75L,000002782,6,5.0,56.25,281.25,Johnson Nov Month End
+Vadnais Heights,1040529,084279184227,Karkov Vodka 1.75L,000002782,6,6.0,56.25,337.5,Johnson Nov Month End
+Woodbury,1040526,084279184227,Karkov Vodka 1.75L,000002782,6,4.0,56.25,225.0,Johnson Nov Month End
+Andover,1040533,084279184241,Karkov Vodka Liter,000025916,12,1.0,76.36,76.36,Johnson Nov Month End
+Minneapolis,1040524,084279184241,Karkov Vodka Liter,000025916,12,1.0,76.36,76.36,Johnson Nov Month End
+Roseville,1040563,084279184241,Karkov Vodka Liter,000025916,12,0.5,0.0,0.0,Johnson Nov Free Goods
+Andover,1040560,084279901671,Rondiaz Spiced Rum 1.75L,000064386,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,084279901671,Rondiaz Spiced Rum 1.75L,000064386,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040553,084279901671,Rondiaz Spiced Rum 1.75L,000064386,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Ramsey,1040581,084279901671,Rondiaz Spiced Rum 1.75L,000064386,6,1.0,0.0,0.0,Johnson Nov Free Goods
+St. Louis Park,1040557,084279901671,Rondiaz Spiced Rum 1.75L,000064386,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Andover,1040533,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,93.0,93.0,Johnson Nov Month End
+Blaine,1040485,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,93.0,93.0,Johnson Nov Month End
+Bloomington,1040523,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,93.0,93.0,Johnson Nov Month End
+Cottage Grove,1040486,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,93.0,93.0,Johnson Nov Month End
+Minneapolis,1040554,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,2.0,0.0,0.0,Johnson Nov Free Goods
+Osseo,1040566,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Plymouth,1040555,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040563,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+St. Louis Park,1040557,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Stillwater,1040564,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Vadnais Heights,1040565,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Woodbury,1040567,084279902715,Rondiaz Silver Rum 1.75L,000036251,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Bloomington,1040523,084279903514,Rondiaz Gold Rum 1.75L,000036848,6,1.0,93.0,93.0,Johnson Nov Month End
+Andover,1040560,084279912677,Karkov Vodka Traveler,000034975,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040486,084279912677,Karkov Vodka Traveler,000034975,12,1.0,64.5,64.5,Johnson Nov Month End
+Minneapolis,1040554,084279912677,Karkov Vodka Traveler,000034975,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Rosemount,1040525,084279912677,Karkov Vodka Traveler,000034975,12,1.0,64.5,64.5,Johnson Nov Month End
+Roseville,1040487,084279912677,Karkov Vodka Traveler,000034975,12,1.0,64.5,64.5,Johnson Nov Month End
+St. Louis Park,1040488,084279912677,Karkov Vodka Traveler,000034975,12,1.0,64.5,64.5,Johnson Nov Month End
+Stillwater,1040528,084279912677,Karkov Vodka Traveler,000034975,12,1.0,64.5,64.5,Johnson Nov Month End
+Minneapolis,1040524,084279983431,Kinky Pink Liqueur 750ml,1884625,6,1.0,76.74,76.74,Johnson Nov Month End
+Minnetonka,1040568,084279985978,Kinky Pink 50ml,1901049,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040563,084279985978,Kinky Pink 50ml,1901049,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,084279991528,Kinky Blue 50ml,1298254,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,084279991528,Kinky Blue 50ml,1298254,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040563,084279991528,Kinky Blue 50ml,1298254,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Stillwater,1040564,084279991528,Kinky Blue 50ml,1298254,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Woodbury,1040567,084279991528,Kinky Blue 50ml,1298254,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040524,084279991535,Kinky Blue 750ml,1481945,6,2.0,76.74,153.48,Johnson Nov Month End
+Andover,1040560,084279998343,Kinky Red 50ml,001908935,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,084279998343,Kinky Red 50ml,001908935,120,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,084279998350,Kinky Red 750ml,1195927,6,1.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040333,085000001257,Peter Vella Blush 5L Box,48496,4,1.0,45.0,45.0,Nov Month End
+Rosemount,1040416,085000001257,Peter Vella Blush 5L Box,48496,4,1.0,45.0,0.0,Nov Month End
+Roseville,1040427,085000001257,Peter Vella Blush 5L Box,48496,4,1.0,45.0,45.0,Nov Month End
+Minneapolis,1040373,085000003015,Peter Vella Merlot 5L Box,12583,4,1.0,57.0,57.0,Nov Month End
+Plymouth,1040398,085000003015,Peter Vella Merlot 5L Box,12583,4,1.0,57.0,0.0,Nov Month End
+Osseo,1040389,085000003091,Peter Vella Cab Sauv 5L Box,45120,4,1.0,57.0,0.0,Nov Month End
+Roseville,1040427,085000003091,Peter Vella Cab Sauv 5L Box,45120,4,1.0,57.0,57.0,Nov Month End
+Andover,1040320,085000006795,Peter Vella Chardonnay 5L Box,13375,4,1.0,0.0,0.0,Nov Free Goods
+Chanhassen,1040348,085000006795,Peter Vella Chardonnay 5L Box,13375,4,1.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,085000006795,Peter Vella Chardonnay 5L Box,13375,4,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040333,085000007686,Peter Vella Delicious Red 5L Box,66910,4,1.0,45.0,45.0,Nov Month End
+Minneapolis,1040373,085000007686,Peter Vella Delicious Red 5L Box,66910,4,1.0,45.0,45.0,Nov Month End
+Roseville,1040427,085000007686,Peter Vella Delicious Red 5L Box,66910,4,1.0,45.0,45.0,Nov Month End
+Andover,1040324,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,10.0,160.0,0.0,Nov Month End
+Blaine,1040333,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,7.0,160.0,1120.0,Nov Month End
+Bloomington,1040343,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,2.0,160.0,0.0,Nov Month End
+Chanhassen,1040353,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,5.0,160.0,0.0,Nov Month End
+Chanhassen,1040348,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,18.0,0.0,0.0,Nov Free Goods
+Cottage Grove,1040362,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,9.0,160.0,1440.0,Nov Month End
+Minneapolis,1040373,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,7.0,160.0,1120.0,Nov Month End
+Minnetonka,1040382,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,15.0,160.0,2399.99,Nov Month End
+Osseo,1040389,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,2.0,160.0,0.0,Nov Month End
+Plymouth,1040398,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,13.0,160.0,0.0,Nov Month End
+Ramsey,1040407,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,1.0,160.0,160.0,Nov Month End
+Rosemount,1040416,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,10.0,160.0,0.0,Nov Month End
+Roseville,1040427,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,8.0,160.0,1280.0,Nov Month End
+St. Louis Park,1040438,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,37.0,160.0,0.0,Nov Month End
+Stillwater,1040446,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,9.0,160.0,0.0,Nov Month End
+Vadnais Heights,1040454,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,7.0,160.0,0.0,Nov Month End
+Woodbury,1040464,085000012017,Whitehaven Sauv Blanc 750ml,001326981,12,24.0,160.0,0.0,Nov Month End
+Andover,1040571,085000014301,New Amsterdam Gin 1.75L,000014484,6,1.0,108.0,108.0,Gallo Nov Month End
+Blaine,1040572,085000014301,New Amsterdam Gin 1.75L,000014484,6,4.0,108.0,432.0,Gallo Nov Month End
+Cottage Grove,1040573,085000014301,New Amsterdam Gin 1.75L,000014484,6,1.0,108.0,108.0,Gallo Nov Month End
+Minneapolis,1040574,085000014301,New Amsterdam Gin 1.75L,000014484,6,2.0,108.0,216.0,Gallo Nov Month End
+Minnetonka,1040575,085000014301,New Amsterdam Gin 1.75L,000014484,6,1.0,108.0,108.0,Gallo Nov Month End
+Woodbury,1040576,085000014301,New Amsterdam Gin 1.75L,000014484,6,1.0,0.0,0.0,Gallo Nov Free Goods
+Minneapolis,1040367,085000014431,Barefoot Pinot Grigio 1.5L,11877,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,085000014431,Barefoot Pinot Grigio 1.5L,11877,6,1.0,0.0,0.0,Nov Free Goods
+Cottage Grove,1040358,085000016671,Barefoot Moscato 1.5L,14339,6,1.0,0.0,0.0,Nov Free Goods
+Bloomington,1040338,085000017739,LaMarca Prosecco 750ml,17433,12,2.0,0.0,0.0,Nov Free Goods
+Cottage Grove,1040362,085000017739,LaMarca Prosecco 750ml,17433,12,1.0,152.0,152.0,Nov Month End
+Minneapolis,1040367,085000017739,LaMarca Prosecco 750ml,17433,12,3.0,0.0,0.0,Nov Free Goods
+Rosemount,1040411,085000017739,LaMarca Prosecco 750ml,17433,12,3.0,0.0,0.0,Nov Free Goods
+Roseville,1040427,085000017739,LaMarca Prosecco 750ml,17433,12,1.0,152.0,152.0,Nov Month End
+St. Louis Park,1040438,085000017739,LaMarca Prosecco 750ml,17433,12,1.0,152.0,0.0,Nov Month End
+Stillwater,1040446,085000017739,LaMarca Prosecco 750ml,17433,12,1.0,152.0,0.0,Nov Month End
+Woodbury,1040464,085000017739,LaMarca Prosecco 750ml,17433,12,1.0,152.0,0.0,Nov Month End
+Minneapolis,1040367,085000018132,Barefoot Riesling 1.5L,17078,6,2.0,0.0,0.0,Nov Free Goods
+Plymouth,1040398,085000018682,Barefoot Sweet Red 1.5L,18171,6,1.0,48.27,0.0,Nov Month End
+Vadnais Heights,1040454,085000018682,Barefoot Sweet Red 1.5L,18171,6,1.0,48.27,0.0,Nov Month End
+Blaine,1040577,085000019511,New Amsterdam Vodka 1.75L,000019065,6,4.0,0.0,0.0,Gallo Nov Free Goods
+Minneapolis,1040578,085000019511,New Amsterdam Vodka 1.75L,000019065,6,1.0,0.0,0.0,Gallo Nov Free Goods
+Rosemount,1040579,085000019511,New Amsterdam Vodka 1.75L,000019065,6,1.0,90.0,90.0,Gallo Nov Month End
+St. Louis Park,1040580,085000019511,New Amsterdam Vodka 1.75L,000019065,6,1.0,90.0,90.0,Gallo Nov Month End
+Cottage Grove,1040358,085000020289,Barefoot Red Moscato 1.5L,20167,6,1.0,0.0,0.0,Nov Free Goods
+Andover,1040324,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,1.0,66.67,0.0,Nov Month End
+Cottage Grove,1040362,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,2.0,66.67,133.34,Nov Month End
+Minneapolis,1040373,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,1.0,66.67,66.67,Nov Month End
+Osseo,1040389,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,1.0,66.67,0.0,Nov Month End
+Rosemount,1040416,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,1.0,66.67,0.0,Nov Month End
+Woodbury,1040464,085000020302,Dark Horse Cabernet Sauvignon 750ml,000020172,12,1.0,66.67,0.0,Nov Month End
+Blaine,1040333,085000020319,Dark Horse Chardonnay 750ml,000020171,12,2.0,66.67,133.34,Nov Month End
+Ramsey,1040407,085000020319,Dark Horse Chardonnay 750ml,000020171,12,1.0,66.67,66.67,Nov Month End
+Blaine,1040333,085000020746,Dark Horse Big Red Blend 750ml,000022052,12,1.0,66.67,66.67,Nov Month End
+Blaine,1040333,085000022870,Dark Horse Merlot 750ml,000024544,12,1.0,66.67,66.67,Nov Month End
+Blaine,1040333,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,1.0,66.67,66.67,Nov Month End
+Bloomington,1040343,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,1.0,66.67,0.0,Nov Month End
+Minneapolis,1040373,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,1.0,66.67,66.67,Nov Month End
+Plymouth,1040398,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,1.0,66.67,0.0,Nov Month End
+Roseville,1040421,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,2.0,0.0,0.0,Nov Free Goods
+Woodbury,1040464,085000022924,Dark Horse Sauvignon Blanc 750ml,000025626,12,1.0,66.67,0.0,Nov Month End
+Blaine,1040333,085000023792,Dark Horse Pinot Noir 750ml,000026459,12,2.0,66.67,133.34,Nov Month End
+Andover,1040324,085000024225,Peter Vella Moscato Sangria 5L Box,27332,4,2.0,45.0,0.0,Nov Month End
+Blaine,1040333,085000024225,Peter Vella Moscato Sangria 5L Box,27332,4,1.0,45.0,45.0,Nov Month End
+Minneapolis,1040373,085000024225,Peter Vella Moscato Sangria 5L Box,27332,4,2.0,45.0,90.0,Nov Month End
+Vadnais Heights,1040454,085000024225,Peter Vella Moscato Sangria 5L Box,27332,4,1.0,45.0,0.0,Nov Month End
+Andover,1040324,085000025284,Dark Horse Pinot Grigio 750ml,001723539,12,2.0,66.67,0.0,Nov Month End
+Rosemount,1040416,085000025284,Dark Horse Pinot Grigio 750ml,001723539,12,1.0,66.67,0.0,Nov Month End
+St. Louis Park,1040438,085000025284,Dark Horse Pinot Grigio 750ml,001723539,12,6.0,66.67,0.0,Nov Month End
+Andover,1040324,085000025369,Orin Swift Abstract 750ml,1911732,12,1.0,304.0,0.0,Nov Month End
+Roseville,1040421,085000025369,Orin Swift Abstract 750ml,1911732,12,1.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040438,085000025369,Orin Swift Abstract 750ml,1911732,12,1.0,304.0,0.0,Nov Month End
+St. Louis Park,1040438,085000026700,Orin Swift 8 Years in the Desert 750ml,1397547,12,1.0,384.0,0.0,Nov Month End
+Minneapolis,1040373,085000027066,Peter Vella Pink Moscato Sangria 5L Box,1262545,4,2.0,45.0,90.0,Nov Month End
+Rosemount,1040416,085000027066,Peter Vella Pink Moscato Sangria 5L Box,1262545,4,1.0,45.0,0.0,Nov Month End
+Blaine,1040333,085000028582,Peter Vella Sweet Red 5L Box,1660337,4,2.0,45.0,90.0,Nov Month End
+Andover,1040324,085000031223,Dark Horse Buttery Chardonnay 750ml,001376492,12,1.0,66.67,0.0,Nov Month End
+Blaine,1040333,085000031223,Dark Horse Buttery Chardonnay 750ml,001376492,12,2.0,66.67,133.34,Nov Month End
+Chanhassen,1040353,085000031223,Dark Horse Buttery Chardonnay 750ml,001376492,12,2.0,66.67,0.0,Nov Month End
+Minneapolis,1040373,085000031797,Barefoot Blueberry Moscato 1.5L,001126612,6,1.0,48.27,48.27,Nov Month End
+Minneapolis,1040367,085000032183,Barefoot Mango Moscato 1.5L,1386474,6,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,085000033326,Barefoot Pineapple Moscato 1.5L,1901621,6,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040373,085000033371,Black Box Buttery Chardonnay 3L Box,1302242,6,1.0,82.0,82.0,Nov Month End
+Roseville,1040427,085000033371,Black Box Buttery Chardonnay 3L Box,1302242,6,1.0,82.0,82.0,Nov Month End
+Vadnais Heights,1040454,085000033371,Black Box Buttery Chardonnay 3L Box,1302242,6,1.0,82.0,0.0,Nov Month End
+Ramsey,1040407,085000034507,Black Box Brilliant Pinot Grigio 3L Box,1475249,6,1.0,82.0,82.0,Nov Month End
+Stillwater,1040446,085000034507,Black Box Brilliant Pinot Grigio 3L Box,1475249,6,1.0,82.0,0.0,Nov Month End
+Rosemount,1040416,085000034514,Black Box Brilliant Cabernet 3L Box,1791123,6,1.0,82.0,0.0,Nov Month End
+Andover,1040320,085000034552,Black Box Deep Dark Cabernet 3L Box,001597815,6,2.0,0.0,0.0,Nov Free Goods
+Blaine,1040329,085000034552,Black Box Deep Dark Cabernet 3L Box,001597815,6,2.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,085000034552,Black Box Deep Dark Cabernet 3L Box,001597815,6,1.0,0.0,0.0,Nov Free Goods
+Rosemount,1040411,085000034552,Black Box Deep Dark Cabernet 3L Box,001597815,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,085000034552,Black Box Deep Dark Cabernet 3L Box,001597815,6,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040333,085000034569,Black Box Tart Tangy Sauvignon Blanc 3L Box,1105713,6,1.0,82.0,82.0,Nov Month End
+Stillwater,1040446,085000034569,Black Box Tart Tangy Sauvignon Blanc 3L Box,1105713,6,2.0,82.0,0.0,Nov Month End
+Vadnais Heights,1040454,085000034569,Black Box Tart Tangy Sauvignon Blanc 3L Box,1105713,6,1.0,82.0,0.0,Nov Month End
+Andover,1040324,085000034705,LaMarca Prosecco Rose 187ml,1042717,24,1.0,96.0,0.0,Nov Month End
+Minneapolis,1040367,085000037614,Barefoot Pear Moscato 1.5L,1964920,6,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,085000037669,Black Box Dolce Semi-Sweet Red Blend 3L Box,1531488,6,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040333,085000041222,Barefoot Pinot Grigio 200ml,1335796,24,1.0,28.0,28.0,Nov Month End
+Blaine,1040329,085000041246,Barefoot Cabernet 200ml,1226452,24,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040427,085000041796,Nobilo Sauvignon Blanc 200ml,1741810,24,1.0,48.0,48.0,Nov Month End
+Andover,1040324,085000043127,Apothic Red 200ml,1346723,24,1.0,48.0,0.0,Nov Month End
+Andover,1040324,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Blaine,1040333,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,2.0,96.0,192.0,Nov Month End
+Chanhassen,1040353,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Minneapolis,1040373,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,96.0,Nov Month End
+Minnetonka,1040382,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,96.0,Nov Month End
+Osseo,1040389,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Plymouth,1040398,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,4.0,96.0,0.0,Nov Month End
+Rosemount,1040416,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Roseville,1040427,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,5.0,96.0,480.0,Nov Month End
+St. Louis Park,1040438,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,6.0,96.0,0.0,Nov Month End
+Stillwater,1040446,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Vadnais Heights,1040454,085000322437,LaMarca Prosecco 3 Pack 187ml,27613,8,1.0,96.0,0.0,Nov Month End
+Andover,1040469,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Blaine,1040470,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Bloomington,1040519,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Chanhassen,1040475,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Ramsey,1040474,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Rosemount,1040472,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Roseville,1040480,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+St. Louis Park,1040473,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Woodbury,1040483,085156610419,Ketel One Vodka Liter,000013904,12,1.0,260.0,260.0,Diageo Nov Month End
+Andover,1040469,086767210029,Bailey's Irish Cream 1.75L,000056994,6,6.0,180.0,1080.0,Diageo Nov Month End
+Blaine,1040470,086767210029,Bailey's Irish Cream 1.75L,000056994,6,11.0,180.0,1980.0,Diageo Nov Month End
+Chanhassen,1040475,086767210029,Bailey's Irish Cream 1.75L,000056994,6,3.0,180.0,540.0,Diageo Nov Month End
+Cottage Grove,1040471,086767210029,Bailey's Irish Cream 1.75L,000056994,6,6.0,180.0,1080.0,Diageo Nov Month End
+Minneapolis,1040476,086767210029,Bailey's Irish Cream 1.75L,000056994,6,1.0,180.0,180.0,Diageo Nov Month End
+Minnetonka,1040477,086767210029,Bailey's Irish Cream 1.75L,000056994,6,1.0,180.0,180.0,Diageo Nov Month End
+Osseo,1040478,086767210029,Bailey's Irish Cream 1.75L,000056994,6,2.0,180.0,360.0,Diageo Nov Month End
+Plymouth,1040479,086767210029,Bailey's Irish Cream 1.75L,000056994,6,4.0,180.0,720.0,Diageo Nov Month End
+Ramsey,1040474,086767210029,Bailey's Irish Cream 1.75L,000056994,6,2.0,180.0,360.0,Diageo Nov Month End
+Rosemount,1040472,086767210029,Bailey's Irish Cream 1.75L,000056994,6,3.0,180.0,540.0,Diageo Nov Month End
+Roseville,1040480,086767210029,Bailey's Irish Cream 1.75L,000056994,6,3.0,180.0,540.0,Diageo Nov Month End
+St. Louis Park,1040473,086767210029,Bailey's Irish Cream 1.75L,000056994,6,4.0,180.0,720.0,Diageo Nov Month End
+Stillwater,1040481,086767210029,Bailey's Irish Cream 1.75L,000056994,6,4.0,180.0,720.0,Diageo Nov Month End
+Vadnais Heights,1040482,086767210029,Bailey's Irish Cream 1.75L,000056994,6,2.0,180.0,360.0,Diageo Nov Month End
+Woodbury,1040483,086767210029,Bailey's Irish Cream 1.75L,000056994,6,6.0,180.0,1080.0,Diageo Nov Month End
+Andover,1040469,086767210043,Bailey's Irish Cream Liter,000005009,12,3.0,300.0,900.0,Diageo Nov Month End
+Blaine,1040470,086767210043,Bailey's Irish Cream Liter,000005009,12,5.0,300.0,1500.0,Diageo Nov Month End
+Chanhassen,1040475,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Cottage Grove,1040471,086767210043,Bailey's Irish Cream Liter,000005009,12,3.0,300.0,900.0,Diageo Nov Month End
+Osseo,1040478,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Plymouth,1040479,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Ramsey,1040474,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Rosemount,1040472,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Roseville,1040480,086767210043,Bailey's Irish Cream Liter,000005009,12,4.0,300.0,1200.0,Diageo Nov Month End
+St. Louis Park,1040473,086767210043,Bailey's Irish Cream Liter,000005009,12,2.0,300.0,600.0,Diageo Nov Month End
+Stillwater,1040481,086767210043,Bailey's Irish Cream Liter,000005009,12,1.0,300.0,300.0,Diageo Nov Month End
+Vadnais Heights,1040482,086767210043,Bailey's Irish Cream Liter,000005009,12,2.0,300.0,600.0,Diageo Nov Month End
+Cottage Grove,1040471,086767210067,Bailey's Irish Cream 750ml,000005017,12,3.0,220.0,660.0,Diageo Nov Month End
+Minneapolis,1040476,086767210067,Bailey's Irish Cream 750ml,000005017,12,3.0,220.0,660.0,Diageo Nov Month End
+Minnetonka,1040477,086767210067,Bailey's Irish Cream 750ml,000005017,12,1.0,220.0,220.0,Diageo Nov Month End
+Rosemount,1040472,086767210067,Bailey's Irish Cream 750ml,000005017,12,6.0,220.0,1320.0,Diageo Nov Month End
+Roseville,1040484,086767210067,Bailey's Irish Cream 750ml,000005017,12,1.5,0.0,0.0,Diageo Nov Free Goods
+St. Louis Park,1040473,086767210067,Bailey's Irish Cream 750ml,000005017,12,1.0,220.0,220.0,Diageo Nov Month End
+Stillwater,1040481,086767210067,Bailey's Irish Cream 750ml,000005017,12,3.0,220.0,660.0,Diageo Nov Month End
+Woodbury,1040483,086767210067,Bailey's Irish Cream 750ml,000005017,12,5.0,220.0,1100.0,Diageo Nov Month End
+Andover,1040469,086767701763,Bailey's Caramel 750ml,000011540,12,2.0,220.0,440.0,Diageo Nov Month End
+Blaine,1040470,086767701763,Bailey's Caramel 750ml,000011540,12,1.0,220.0,220.0,Diageo Nov Month End
+Cottage Grove,1040471,086767701763,Bailey's Caramel 750ml,000011540,12,1.0,220.0,220.0,Diageo Nov Month End
+Rosemount,1040472,086767701763,Bailey's Caramel 750ml,000011540,12,1.0,220.0,220.0,Diageo Nov Month End
+St. Louis Park,1040473,086767701763,Bailey's Caramel 750ml,000011540,12,1.0,220.0,220.0,Diageo Nov Month End
+Andover,1040469,086767704566,Bailey's Espresso Creme 750ml,000026395,12,1.0,220.0,220.0,Diageo Nov Month End
+Andover,1040469,086767705440,Bailey's Vanilla Mint Shake 750ml,001610560,12,2.0,220.0,440.0,Diageo Nov Month End
+Blaine,1040470,086767705440,Bailey's Vanilla Mint Shake 750ml,001610560,12,1.0,220.0,220.0,Diageo Nov Month End
+Cottage Grove,1040471,086767705440,Bailey's Vanilla Mint Shake 750ml,001610560,12,1.0,220.0,220.0,Diageo Nov Month End
+Blaine,1040470,086767705488,Bailey's Chocolate 750ml,001514223,12,1.0,220.0,220.0,Diageo Nov Month End
+Ramsey,1040474,086767705488,Bailey's Chocolate 750ml,001514223,12,1.0,220.0,220.0,Diageo Nov Month End
+Rosemount,1040472,086767705488,Bailey's Chocolate 750ml,001514223,12,1.0,220.0,220.0,Diageo Nov Month End
+Andover,1040469,086767705655,Baileys Coffee Toffee 750ml,001539707,12,1.0,220.0,220.0,Diageo Nov Month End
+Blaine,1040470,086767705655,Baileys Coffee Toffee 750ml,001539707,12,1.0,220.0,220.0,Diageo Nov Month End
+Minneapolis,1040476,086767705655,Baileys Coffee Toffee 750ml,001539707,12,1.0,220.0,220.0,Diageo Nov Month End
+Minneapolis,1040476,086767705693,Baileys Cookies & Creamy 750ml,001328420,12,1.0,220.0,220.0,Diageo Nov Month End
+Andover,1040469,087000004047,Bulleit Bourbon 1.75L,000011267,6,3.0,228.0,684.0,Diageo Nov Month End
+Blaine,1040470,087000004047,Bulleit Bourbon 1.75L,000011267,6,4.0,228.0,912.0,Diageo Nov Month End
+Chanhassen,1040475,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+Cottage Grove,1040471,087000004047,Bulleit Bourbon 1.75L,000011267,6,2.0,228.0,456.0,Diageo Nov Month End
+Minneapolis,1040476,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+Osseo,1040478,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+Roseville,1040480,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+St. Louis Park,1040473,087000004047,Bulleit Bourbon 1.75L,000011267,6,2.0,228.0,456.0,Diageo Nov Month End
+Stillwater,1040481,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+Vadnais Heights,1040482,087000004047,Bulleit Bourbon 1.75L,000011267,6,1.0,228.0,228.0,Diageo Nov Month End
+Woodbury,1040483,087000004047,Bulleit Bourbon 1.75L,000011267,6,2.0,228.0,456.0,Diageo Nov Month End
+Blaine,1040470,087000007246,Crown Royal Canadian Liter,001852403,12,2.0,315.75,631.5,Diageo Nov Month End
+Woodbury,1040483,087000007246,Crown Royal Canadian Liter,001852403,12,1.0,315.75,315.75,Diageo Nov Month End
+Bloomington,1040519,087000700604,Crown Royal Canadian 1.75L,000069484,6,1.0,222.0,222.0,Diageo Nov Month End
+Cottage Grove,1040471,087000700604,Crown Royal Canadian 1.75L,000069484,6,6.0,222.0,1332.0,Diageo Nov Month End
+Rosemount,1040472,087000700604,Crown Royal Canadian 1.75L,000069484,6,4.0,222.0,888.0,Diageo Nov Month End
+Roseville,1040484,087000700604,Crown Royal Canadian 1.75L,000069484,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Stillwater,1040481,087000700604,Crown Royal Canadian 1.75L,000069484,6,1.0,222.0,222.0,Diageo Nov Month End
+Woodbury,1040483,087000700604,Crown Royal Canadian 1.75L,000069484,6,2.0,222.0,444.0,Diageo Nov Month End
+Andover,1040469,087000700703,Seagrams 7 Blended 1.75L,000001503,6,3.0,90.0,270.0,Diageo Nov Month End
+Blaine,1040520,087000700703,Seagrams 7 Blended 1.75L,000001503,6,4.0,0.0,0.0,Diageo Nov Free Goods
+Chanhassen,1040582,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Cottage Grove,1040471,087000700703,Seagrams 7 Blended 1.75L,000001503,6,4.0,90.0,360.0,Diageo Nov Month End
+Minneapolis,1040583,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Plymouth,1040479,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,90.0,90.0,Diageo Nov Month End
+Ramsey,1040474,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,90.0,90.0,Diageo Nov Month End
+Rosemount,1040472,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,90.0,90.0,Diageo Nov Month End
+Roseville,1040480,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,90.0,90.0,Diageo Nov Month End
+St. Louis Park,1040473,087000700703,Seagrams 7 Blended 1.75L,000001503,6,1.0,90.0,90.0,Diageo Nov Month End
+Andover,1040469,08727008,Captain Morgan Spiced Rum Liter,000005363,12,5.0,165.0,825.0,Diageo Nov Month End
+Blaine,1040470,08727008,Captain Morgan Spiced Rum Liter,000005363,12,7.0,165.0,1155.0,Diageo Nov Month End
+Bloomington,1040519,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+Chanhassen,1040475,08727008,Captain Morgan Spiced Rum Liter,000005363,12,2.0,165.0,330.0,Diageo Nov Month End
+Cottage Grove,1040471,08727008,Captain Morgan Spiced Rum Liter,000005363,12,4.0,165.0,660.0,Diageo Nov Month End
+Minneapolis,1040476,08727008,Captain Morgan Spiced Rum Liter,000005363,12,6.0,165.0,990.0,Diageo Nov Month End
+Minnetonka,1040477,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+Osseo,1040478,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+Plymouth,1040479,08727008,Captain Morgan Spiced Rum Liter,000005363,12,2.0,165.0,330.0,Diageo Nov Month End
+Ramsey,1040474,08727008,Captain Morgan Spiced Rum Liter,000005363,12,3.0,165.0,495.0,Diageo Nov Month End
+Rosemount,1040472,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+Roseville,1040480,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+St. Louis Park,1040473,08727008,Captain Morgan Spiced Rum Liter,000005363,12,2.0,165.0,330.0,Diageo Nov Month End
+Stillwater,1040481,08727008,Captain Morgan Spiced Rum Liter,000005363,12,2.0,165.0,330.0,Diageo Nov Month End
+Vadnais Heights,1040482,08727008,Captain Morgan Spiced Rum Liter,000005363,12,1.0,165.0,165.0,Diageo Nov Month End
+Woodbury,1040483,08727008,Captain Morgan Spiced Rum Liter,000005363,12,3.0,165.0,495.0,Diageo Nov Month End
+Vadnais Heights,1040454,087356421123,Clos Du Bois Merlot 750ml,000805880,12,1.0,88.0,0.0,Nov Month End
+Bloomington,1040343,087356510124,Clos Du Bois Chardonnay 750ml,000807170,12,1.0,88.0,0.0,Nov Month End
+Chanhassen,1040353,087356510124,Clos Du Bois Chardonnay 750ml,000807170,12,1.0,88.0,0.0,Nov Month End
+Plymouth,1040398,087356510124,Clos Du Bois Chardonnay 750ml,000807170,12,1.0,88.0,0.0,Nov Month End
+Roseville,1040421,087356510124,Clos Du Bois Chardonnay 750ml,000807170,12,1.0,0.0,0.0,Nov Free Goods
+Ramsey,1040407,087356535127,Clos Du Bois Sauv Blanc 750ml,000805760,12,1.0,88.0,88.0,Nov Month End
+Bloomington,1040552,088004144692,Fireball Whisky 750ml,088004144692-01,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040553,088004144692,Fireball Whisky 750ml,088004144692-01,12,5.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,088004144692,Fireball Whisky 750ml,088004144692-01,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Plymouth,1040555,088004144692,Fireball Whisky 750ml,088004144692-01,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Rosemount,1040556,088004144692,Fireball Whisky 750ml,088004144692-01,12,4.0,0.0,0.0,Johnson Nov Free Goods
+St. Louis Park,1040557,088004144692,Fireball Whisky 750ml,088004144692-01,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040470,088110011406,Johnnie Walker Black Liter,000003665,12,1.0,375.0,375.0,Diageo Nov Month End
+Chanhassen,1040475,088110021405,Johnnie Walker Red Liter,000003608,12,1.0,220.0,220.0,Diageo Nov Month End
+Cottage Grove,1040471,088110021405,Johnnie Walker Red Liter,000003608,12,1.0,220.0,220.0,Diageo Nov Month End
+Osseo,1040478,088110021405,Johnnie Walker Red Liter,000003608,12,1.0,220.0,220.0,Diageo Nov Month End
+Roseville,1040480,088110021405,Johnnie Walker Red Liter,000003608,12,1.0,220.0,220.0,Diageo Nov Month End
+Woodbury,1040483,088110021405,Johnnie Walker Red Liter,000003608,12,1.0,220.0,220.0,Diageo Nov Month End
+Chanhassen,1040475,088110110307,Tanqueray Gin 750ml,000005777,12,1.0,192.0,192.0,Diageo Nov Month End
+Minneapolis,1040476,088110110307,Tanqueray Gin 750ml,000005777,12,1.0,192.0,192.0,Diageo Nov Month End
+St. Louis Park,1040473,088110110307,Tanqueray Gin 750ml,000005777,12,1.0,192.0,192.0,Diageo Nov Month End
+Stillwater,1040481,088110110307,Tanqueray Gin 750ml,000005777,12,1.0,192.0,192.0,Diageo Nov Month End
+Woodbury,1040483,088110110307,Tanqueray Gin 750ml,000005777,12,1.0,192.0,192.0,Diageo Nov Month End
+Andover,1040469,088110110505,Tanqueray Gin 1.75L,000005751,6,1.0,166.5,166.5,Diageo Nov Month End
+Blaine,1040470,088110110505,Tanqueray Gin 1.75L,000005751,6,4.0,166.5,666.0,Diageo Nov Month End
+Cottage Grove,1040471,088110110505,Tanqueray Gin 1.75L,000005751,6,2.0,166.5,333.0,Diageo Nov Month End
+Minneapolis,1040476,088110110505,Tanqueray Gin 1.75L,000005751,6,1.0,166.5,166.5,Diageo Nov Month End
+Plymouth,1040479,088110110505,Tanqueray Gin 1.75L,000005751,6,3.0,166.5,499.5,Diageo Nov Month End
+Rosemount,1040472,088110110505,Tanqueray Gin 1.75L,000005751,6,1.0,166.5,166.5,Diageo Nov Month End
+Roseville,1040484,088110110505,Tanqueray Gin 1.75L,000005751,6,1.67,0.0,0.0,Diageo Nov Free Goods
+St. Louis Park,1040473,088110110505,Tanqueray Gin 1.75L,000005751,6,1.0,166.5,166.5,Diageo Nov Month End
+Stillwater,1040481,088110110505,Tanqueray Gin 1.75L,000005751,6,2.0,166.5,333.0,Diageo Nov Month End
+Vadnais Heights,1040482,088110110505,Tanqueray Gin 1.75L,000005751,6,3.0,166.5,499.5,Diageo Nov Month End
+Woodbury,1040483,088110110505,Tanqueray Gin 1.75L,000005751,6,1.0,166.5,166.5,Diageo Nov Month End
+Andover,1040320,088474022407,Relax Riesling 750ml,1044335,12,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,088474022407,Relax Riesling 750ml,1044335,12,1.0,0.0,0.0,Nov Free Goods
+Blaine,1040470,400000025209,Don Julio 1942 Anejo Tequila 750ml,000010153,6,1.0,600.0,600.0,Diageo Nov Month End
+Minneapolis,1040476,400000025209,Don Julio 1942 Anejo Tequila 750ml,000010153,6,2.0,600.0,1200.0,Diageo Nov Month End
+Blaine,1040485,5060399680998,Benriach 10yr Scotch 750ml,1598997,6,1.0,242.0,242.0,Johnson Nov Month End
+Cottage Grove,1040486,5060399680998,Benriach 10yr Scotch 750ml,1598997,6,1.0,242.0,242.0,Johnson Nov Month End
+Roseville,1040487,5060399680998,Benriach 10yr Scotch 750ml,1598997,6,1.0,242.0,242.0,Johnson Nov Month End
+St. Louis Park,1040488,5060399680998,Benriach 10yr Scotch 750ml,1598997,6,3.0,242.0,726.0,Johnson Nov Month End
+Minneapolis,1040367,605779976084,Jinro Green Grape 375ml,001760926,20,4.0,0.0,0.0,Nov Free Goods
+Andover,1040324,605779976206,Jinro Plum 375ml,001677867,20,1.0,96.0,0.0,Nov Month End
+Minneapolis,1040373,605779976206,Jinro Plum 375ml,001677867,20,1.0,96.0,96.0,Nov Month End
+Bloomington,1040338,605779976251,Jinro Strawberry 375ml,001618027,20,1.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,605779976251,Jinro Strawberry 375ml,001618027,20,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,605779976251,Jinro Strawberry 375ml,001618027,20,1.0,0.0,0.0,Nov Free Goods
+Roseville,1040427,739958075005,Coppola Diamond Pinot Grigio 750ml,1617057,12,1.0,104.0,104.0,Nov Month End
+Vadnais Heights,1040454,739958075005,Coppola Diamond Pinot Grigio 750ml,1617057,12,1.0,104.0,0.0,Nov Month End
+Cottage Grove,1040362,739958974001,Coppola Diamond Claret 750ml,1721582,12,2.0,152.0,304.0,Nov Month End
+Rosemount,1040416,739958974001,Coppola Diamond Claret 750ml,1721582,12,1.0,152.0,0.0,Nov Month End
+Roseville,1040421,739958974001,Coppola Diamond Claret 750ml,1721582,12,2.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040432,739958974001,Coppola Diamond Claret 750ml,1721582,12,2.0,0.0,0.0,Nov Free Goods
+Stillwater,1040446,739958974001,Coppola Diamond Claret 750ml,1721582,12,1.0,152.0,0.0,Nov Month End
+Osseo,1040389,739958984208,Coppola Diamond Chardonnay 750ml,1644127,12,1.0,104.0,0.0,Nov Month End
+Cottage Grove,1040486,744607050395,Herradura Reposado Tequila Liter,1365488,6,1.0,247.4,247.4,Johnson Nov Month End
+Rosemount,1040525,744607050395,Herradura Reposado Tequila Liter,1365488,6,1.0,247.4,247.4,Johnson Nov Month End
+St. Louis Park,1040488,744607050395,Herradura Reposado Tequila Liter,1365488,6,1.0,247.4,247.4,Johnson Nov Month End
+Woodbury,1040526,744607050395,Herradura Reposado Tequila Liter,1365488,6,1.0,247.4,247.4,Johnson Nov Month End
+Andover,1040533,744607050401,Herradura Silver Tequila Liter,1327541,6,1.0,227.8,227.8,Johnson Nov Month End
+Woodbury,1040526,744607050401,Herradura Silver Tequila Liter,1327541,6,1.0,227.8,227.8,Johnson Nov Month End
+Andover,1040533,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Blaine,1040485,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Chanhassen,1040534,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Cottage Grove,1040486,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Ramsey,1040535,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Rosemount,1040525,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+St. Louis Park,1040488,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Vadnais Heights,1040529,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Woodbury,1040526,744607068208,El Jimador Blanco Tequila 750ml,1107185,12,1.0,198.0,198.0,Johnson Nov Month End
+Blaine,1040485,744607069205,El Jimador Reposado Tequila 750ml,1655918,12,1.0,207.0,207.0,Johnson Nov Month End
+Chanhassen,1040534,744607069205,El Jimador Reposado Tequila 750ml,1655918,12,1.0,207.0,207.0,Johnson Nov Month End
+Cottage Grove,1040486,744607069205,El Jimador Reposado Tequila 750ml,1655918,12,1.0,207.0,207.0,Johnson Nov Month End
+St. Louis Park,1040488,744607069205,El Jimador Reposado Tequila 750ml,1655918,12,1.0,207.0,207.0,Johnson Nov Month End
+Woodbury,1040526,744607069205,El Jimador Reposado Tequila 750ml,1655918,12,1.0,207.0,207.0,Johnson Nov Month End
+Plymouth,1040558,744607111317,Herradura Silver Tequila 750ml,54445,6,1.0,184.6,184.6,Johnson Nov Month End
+Rosemount,1040525,744607111317,Herradura Silver Tequila 750ml,54445,6,1.0,184.6,184.6,Johnson Nov Month End
+Woodbury,1040526,744607111317,Herradura Silver Tequila 750ml,54445,6,1.0,184.6,184.6,Johnson Nov Month End
+Cottage Grove,1040486,744607111324,Herradura Reposado Tequila 750ml,51540,6,1.0,216.0,216.0,Johnson Nov Month End
+Plymouth,1040558,744607111324,Herradura Reposado Tequila 750ml,51540,6,1.0,216.0,216.0,Johnson Nov Month End
+St. Louis Park,1040488,744607111324,Herradura Reposado Tequila 750ml,51540,6,1.0,216.0,216.0,Johnson Nov Month End
+Woodbury,1040526,744607111324,Herradura Reposado Tequila 750ml,51540,6,1.0,216.0,216.0,Johnson Nov Month End
+Andover,1040560,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040561,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Cottage Grove,1040553,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,5.0,0.0,0.0,Johnson Nov Free Goods
+Plymouth,1040555,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040563,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,3.0,0.0,0.0,Johnson Nov Free Goods
+Stillwater,1040564,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Vadnais Heights,1040565,811538010801,Jose Cuervo Gold Tequila Liter,000007237,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Andover,1040560,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Bloomington,1040552,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Chanhassen,1040562,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Minneapolis,1040554,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,4.0,0.0,0.0,Johnson Nov Free Goods
+Osseo,1040566,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Roseville,1040563,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,1.0,0.0,0.0,Johnson Nov Free Goods
+Vadnais Heights,1040565,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Woodbury,1040567,811538010825,Jose Cuervo Silver Tequila Liter,000015779,12,2.0,0.0,0.0,Johnson Nov Free Goods
+Blaine,1040329,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,0.0,0.0,Nov Free Goods
+Cottage Grove,1040362,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,96.0,96.0,Nov Month End
+Plymouth,1040398,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,96.0,0.0,Nov Month End
+Roseville,1040427,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,96.0,96.0,Nov Month End
+Vadnais Heights,1040454,851718000338,Mark West Pinot Noir 750ml,000047357,12,1.0,96.0,0.0,Nov Month End
+Blaine,1040470,856724006015,Casamigos Anejo 750ml,25863,6,1.0,252.0,252.0,Diageo Nov Month End
+Cottage Grove,1040471,856724006206,Casamigos Reposado Tequila Liter,1209141,6,1.0,275.0,275.0,Diageo Nov Month End
+Blaine,1040520,856724006213,Casamigos Reposado 750ml,25864,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Cottage Grove,1040521,856724006213,Casamigos Reposado 750ml,25864,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Vadnais Heights,1040522,856724006213,Casamigos Reposado 750ml,25864,6,1.0,0.0,0.0,Diageo Nov Free Goods
+Roseville,1040480,856724006220,Casamigos Reposado 375ml,1674992,12,1.0,218.25,218.25,Diageo Nov Month End
+Woodbury,1040483,856724006244,Casamigos Reposado 1.75L,1704455,3,1.0,236.25,236.25,Diageo Nov Month End
+Andover,1040320,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,6.0,0.0,0.0,Nov Free Goods
+Blaine,1040329,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,7.0,0.0,0.0,Nov Free Goods
+Bloomington,1040338,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Chanhassen,1040348,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,2.0,0.0,0.0,Nov Free Goods
+Cottage Grove,1040358,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,8.0,0.0,0.0,Nov Free Goods
+Minneapolis,1040367,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,3.0,0.0,0.0,Nov Free Goods
+Minnetonka,1040378,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Osseo,1040386,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Plymouth,1040393,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,3.0,0.0,0.0,Nov Free Goods
+Ramsey,1040403,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Rosemount,1040411,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,4.0,0.0,0.0,Nov Free Goods
+Roseville,1040421,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+St. Louis Park,1040432,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,4.0,0.0,0.0,Nov Free Goods
+Stillwater,1040443,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Vadnais Heights,1040451,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
+Woodbury,1040459,857744001318,Josh Cellars Cabernet Sauvignon 750ml,000859252,12,1.0,0.0,0.0,Nov Free Goods
