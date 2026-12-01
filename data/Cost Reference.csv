@@ -522,7 +522,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 31259004495,Wine,8.18,,
 31259004624,Spirits,15.45,1 free Bourbon on 6cs asst,
 31259004990,Wine,11.08,,
-31259005010,Wine,16.43,1 on 5,
+31259005010,Wine,16.43,,
 31259005225,Spirits,32.36,1/2 case (3btls) free on 5 cases,
 31259005317,Wine,8.18,,
 31259005348,Wine,6.2,,
@@ -584,7 +584,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 33293690009,Wine,9.4,,
 3342512142104,Wine,9.46,,
 3342832478105,Wine,93.58,,
-3359950415721,Wine,8.22,1 free on 5,
+3359950415721,Wine,8.22,,
 3359950422316,Wine,9.79,,
 3361121340022,Wine,23.54,,
 3361123110029,Wine,23.54,,
@@ -684,6 +684,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 3760280782498,Wine,66.7,,
 3760302820474,Wine,25.09,,
 3760302820917,Wine,25.09,,
+3760315310481,Spirits,56.42,,
 3770000760002,Wine,33.45,,
 3770001745008,Wine,50.12,,
 3770004650026,Wine,18.12,,
@@ -935,7 +936,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 400000024714,Wine,18.15,,
 400000025179,Wine,78.96,,
 400000025180,Wine,40.21,,
-400000025209,Spirits,114.83,Case 1,2|4|6|8|10|12
+400000025209,Spirits,122.68,Case 1,
 400000025254,Wine,28.81,,
 400000025308,Wine,235.18,,
 400000025414,Wine,113.19,,
@@ -1113,6 +1114,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 5060508970323,Spirits,23.93,,
 5060508970330,Spirits,23.93,,
 5060508970415,Spirits,23.93,,
+5060537700670,Spirits,35.71,,
 5060568320144,Spirits,54.25,,
 5060568325408,Spirits,75.25,,
 5060716145391,Spirits,0.18,,
@@ -1705,6 +1707,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 664841019043,Wine,12.88,,
 664841021114,Spirits,16.08,,
 664841021121,Spirits,16.08,,
+664841021176,Spirits,24.42,,
 664841101236,Wine,19.21,,
 664841101427,Wine,34.21,,
 664841102509,Spirits,33.21,,
@@ -1799,7 +1802,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 674545000001,Spirits,29.33,8cs across chain- same week,2|4|6|8|10|12
 674545000025,Spirits,1.24,Case 1,
 674545000063,Spirits,42.67,2cs across chain- same week,2|4|6|8|10|12
-674545000414,Spirits,31.0,8cs across chain- same week,2|4|6|8|10|12
+674545000414,Spirits,30.52,Case 1 Must hit 2 cs within month,2|4|6|8|10|12
 674545000421,Spirits,3.6,case 1,
 674545000599,Spirits,16.75,Case 1,
 674545000605,Spirits,22.59,Case 1,
@@ -4712,6 +4715,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 819588011786,Spirits,36.42,Rewards sale pricing,
 819588013179,Spirits,15.21,Rewards sale pricing,
 819588014084,Spirits,47.21,,
+819588015616,Spirits,79.38,,
 819588015647,Spirits,27.38,,
 82000000099,Spirits,14.52,Case 1,
 82000000105,Spirits,11.76,Case 1,
@@ -5059,7 +5063,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 8253202,Spirits,0.67,Case 1,
 82544009046,Wine,8.39,,
 82544990047,Wine,8.39,,
-82544990474,Wine,8.39,,
+82544990474,Wine,8.39,1 free on 8,
 82544990528,Wine,8.39,,
 82544990719,Wine,8.39,,
 82544991266,Wine,8.39,,
@@ -5778,7 +5782,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 848375002416,Wine,15.53,,
 848375002751,Wine,11.46,,
 848375002775,Wine,11.46,,
-848375002782,Wine,11.46,4 on 25,
+848375002782,Wine,11.46,,
 848375003260,Wine,15.53,,
 848375003673,Wine,15.53,,
 848375003864,Wine,10.01,,
@@ -5841,9 +5845,9 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000003831,Spirits,5.38,,
 85000003862,Spirits,1.01,12 Sleeves of 10,
 85000003930,Spirits,21.56,Deep Net,
-85000004210,Spirits,2.71,,11|12
+85000004210,Spirits,2.71,Deep net,
 85000004241,Wine,10.18,,
-85000004265,Spirits,4.05,,11|12
+85000004265,Spirits,4.05,Deep net,
 85000004449,Wine,5.09,,
 85000005019,Wine,7.52,,
 85000005064,Wine,7.52,,
@@ -5946,7 +5950,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000016688,Wine,4.41,,1|4|6|8|10|12
 85000016800,Spirits,36.35,,
 85000016817,Spirits,21.93,,
-85000016824,Spirits,15.04,,
+85000016824,Spirits,15.04,2 free silver 750ml on 13 750mls,
 85000017074,Wine,4.41,,1|4|6|8|10|12
 85000017166,Wine,7.52,,
 85000017203,Wine,10.63,,
@@ -5954,7 +5958,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000017289,Spirits,2.69,,
 85000017302,Spirits,37.68,Case 1,
 85000017319,Spirits,24.18,,
-85000017326,Spirits,15.04,,
+85000017326,Spirits,15.44,2 free silver 750ml on 13 750mls,
 85000017333,Spirits,10.38,,
 85000017340,Spirits,2.86,,
 85000017364,Wine,7.56,,1|3|6|9|10
@@ -6031,7 +6035,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000022719,Wine,2.76,,
 85000022726,Wine,2.76,,
 85000022733,Wine,7.42,,
-85000022757,Spirits,4.05,,11|12
+85000022757,Spirits,4.05,Deep net,
 85000022764,Spirits,9.84,Deep Net,
 85000022849,Wine,25.52,,
 85000022863,Wine,7.42,,2|5|8|10|12
@@ -6056,8 +6060,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000023761,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
 85000023792,Wine,5.43,,1|3|5|7|9|11
 85000024003,Spirits,1.01,,
-85000024027,Spirits,2.71,,11|12
-85000024034,Spirits,4.05,,11|12
+85000024027,Spirits,2.71,Deep net,
+85000024034,Spirits,4.05,Deep net,
 85000024041,Spirits,9.84,Deep Net,
 85000024065,Spirits,22.68,,
 85000024072,Spirits,1.01,,
@@ -6090,7 +6094,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000025604,Wine,7.52,,
 85000025611,Wine,7.52,,
 85000025727,Spirits,1.01,,
-85000025741,Spirits,4.05,,11|12
+85000025741,Spirits,4.05,Deep net,
 85000025758,Spirits,9.84,Deep Net,
 85000025871,Wine,4.41,,1|4|6|8|10|12
 85000026083,Wine,14.18,,
@@ -6135,7 +6139,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000029626,Spirits,9.09,Deep Net,
 85000029749,Wine,3.43,,
 85000029756,Wine,3.43,,
-85000029862,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,1|5|8|10
+85000029862,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
 85000029886,Wine,7.56,,1|3|6|9|10
 85000029893,Wine,7.56,,1|3|6|9|10
 85000029909,Wine,7.56,,1|3|6|9|10
@@ -6228,7 +6232,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000039526,Wine,6.76,,
 85000039533,Wine,6.76,,
 85000040058,Spirits,16.3,Deep Net,10|11|12
-85000040065,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|11
+85000040065,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
 85000040119,Wine,8.09,,1|3|4|7|9|12
 85000040195,Spirits,16.3,Deep Net,10|11|12
 85000040201,Spirits,4.59,Deep Net,
@@ -6792,7 +6796,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85155273837,Wine,7.52,,
 85156007509,Spirits,14.41,Case 1 Must hit 5 cs within month,2|4|6|8|10|12
 85156010004,Spirits,21.76,Case 1 Must hit 5 cs within month,1|3|5|7|9|11
-85156017508,Spirits,26.85,Case 1 Must hit 16 cs within month,2|4|6|8|10|12
+85156017508,Spirits,25.18,Case 1 Must hit 16 cs within month,2|4|6|8|10|12
 85156122158,Spirits,10.26,Case 1,
 8515629,Wine,3.65,,
 85156404957,Spirits,1.34,Case 1,
@@ -6806,7 +6810,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85156710003,Spirits,21.76,Case 1 Must hit 5 cs within month,1|3|5|7|9|11
 85156750009,Spirits,1.34,Case 1,
 85156775002,Spirits,14.41,Case 1 Must hit 5 cs within month,2|4|6|8|10|12
-85156803682,Spirits,25.62,16cs  across chain- same week,2|4|6|8|10|12
+85156803682,Spirits,25.18,Case 1 Must hit 16 cs within month,2|4|6|8|10|12
 85156810000,Spirits,21.76,Case 1 Must hit 5 cs within month,1|3|5|7|9|11
 85156850006,Spirits,1.34,Case 1,
 85156875009,Spirits,14.41,Case 1 Must hit 5 cs within month,2|4|6|8|10|12
@@ -8145,7 +8149,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 86724075043,Wine,7.08,,
 86724110782,Wine,6.08,,
 86724244067,Wine,5.75,,
-86767210029,Spirits,30.5,4  cases 175 - across chain - same week,2|3|5|8|10|11
+86767210029,Spirits,35.52,Case 1,2|3|5|8|10|11|12
 86767210043,Spirits,25.95,4 cases Liter  - across chain - same week,2|3|5|8|10|11
 86767210067,Spirits,17.83,9 cases 750 - across chain - same week,2|3|5|8|10|11
 86767210098,Spirits,12.83,Case 1,
@@ -10011,6 +10015,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 898804009004,Spirits,18.88,,
 898804009066,Spirits,3.55,,
 898804009097,Spirits,13.88,,
+899119002452,Spirits,48.42,,
 899166002115,Wine,36.45,,
 899175002014,Wine,13.54,,
 899175002038,Wine,19.54,,
