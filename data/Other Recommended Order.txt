@@ -1,39 +1,39 @@
 ==========================================================================
-  RECOMMENDED OTHER ORDER          Tuesday, Dec 01, 2026
+  RECOMMENDED OTHER ORDER          Wednesday, Dec 02, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $     24,439
-  Coverable by transfer .......  $     13,821   (57%)
-  NET BUY from vendors ........  $      7,262   <- the order
+  Gross need (all stores) .....  $     22,457
+  Coverable by transfer .......  $     13,582   (60%)
+  NET BUY from vendors ........  $      5,790   <- the order
 
-  63 items   |   9,097 units to buy   |   3,426 units to rebalance
-  Transfers: 310 moves  -  257 urgent (100 stockouts, 157 under 2wk), 53 routine
+  63 items   |   9,073 units to buy   |   3,492 units to rebalance
+  Transfers: 318 moves  -  268 urgent (106 stockouts, 162 under 2wk), 50 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
   >> 12 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           774u/774cs         $0    774     0   OUT
-   2  Second Harvest Heartland Donation    6422u/6422cs       $0   6422     0   OUT
-   3  Velo Pouch 9mg Wintergreen           75u/15cs         $631     75     0   OUT
-   4  Velo Peppermint 9mg                  55u/11cs         $463     53     0   OUT
-   5  Velo Pouch 9mg Spearmint             30u/6cs          $253     32     0   OUT
-   6  Syx Freeze 20mg                      25u/5cs          $177     23     0   OUT
-   7  Zyn Pouch 6mg Wintergreen            35u/7cs          $294     37     0   OUT
-   8  Velo Smooth 9mg                      10u/2cs           $84      9     0   OUT
-   9  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
-  10  Charm Social Tonic Lemon Ginger 12o  12u/12cs          $29     12     0   OUT
-  11  Velo Dragon Fruit 6mg                5u/1cs            $42      5     0   OUT
-  12  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      4     0   OUT
-  13  Sprite Winter Spiced Cranberry Zero  4u/2cs            $39      4     0   OUT
-  14  Bag Fee                              140u/140cs         $0    140     0   OUT
-  15  Nan's Spicy Bloody Mix 32oz          2u/2cs            $15      2     0   OUT
-  16  Fever Tree Lemon Tonic 4pk 6.7oz bt  1u/1cs             $0      1     0   OUT
-  17  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
-  18  VacuVin Foil cutter                  1u/1cs             $2      1     0   OUT
-  19  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
-  20  Tip Item                             324u/324cs         $0    324     0   OUT
+   1  Non-Refundable Transaction           783u/783cs         $0    783     0   OUT
+   2  Second Harvest Heartland Donation    6526u/6526cs       $0   6526     0   OUT
+   3  Syx Freeze 20mg                      25u/5cs          $177     23     0   OUT
+   4  Velo Smooth 9mg                      10u/2cs           $84      9     0   OUT
+   5  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
+   6  Charm Social Tonic Lemon Ginger 12o  12u/12cs          $29     12     0   OUT
+   7  Velo Dragon Fruit 6mg                5u/1cs            $42      5     0   OUT
+   8  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      4     0   OUT
+   9  Sprite Winter Spiced Cranberry Zero  4u/2cs            $39      4     0   OUT
+  10  Bag Fee                              140u/140cs         $0    140     0   OUT
+  11  Nan's Spicy Bloody Mix 32oz          2u/2cs            $15      2     0   OUT
+  12  Fever Tree Lemon Tonic 4pk 6.7oz bt  1u/1cs             $0      1     0   OUT
+  13  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
+  14  VacuVin Foil cutter                  1u/1cs             $2      1     0   OUT
+  15  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
+  16  Tip Item                             323u/323cs         $0    323     0   OUT
+  17  Velo Peppermint 6mg 20pk             30u/6cs          $258     30     0   0.1
+  18  Winston Gold                         9u/9cs           $110      9     0   0.4
+  19  Minute Maid Fruit Punch 2L           32u/4cs           $97     33     0   0.5
+  20  Sprite Winter Spiced Cranberry Zero  32u/4cs          $103     28     0   0.7
   ...and 43 more in the full list.
 
   NEEDS REVIEW (12 items the system isn't fully sure about - check before ordering):
@@ -42,13 +42,14 @@
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Fever Tree Lemon Tonic 4pk 6.7oz btl      No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
-    MN Ice Shard                              Seasonal - last year ~16/wk vs 10 now, buy ahead?
     Middletons Black & Mild Single            Margin looks off - check retail/cost
+    MN Ice Shard                              Seasonal - last year ~16/wk vs 10 now, buy ahead?
     Barritt's Ginger Beer 6pk 12oz can        Seasonal - last year ~2/wk vs 1 now, buy ahead?
-    MN Ice Rock                               Seasonal - last year ~31/wk vs 20 now, buy ahead?
+    MN Ice Rock                               Seasonal - last year ~31/wk vs 19 now, buy ahead?
     Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
-    Loon Gum Mint 14mg                        Seasonal - last year ~4/wk vs 2 now, buy ahead?
-    Master of Mixes Simple Syrup 375ml        Seasonal - last year ~62/wk vs 38 now, buy ahead?
+    Master of Mixes Simple Syrup 375ml        Seasonal - last year ~64/wk vs 39 now, buy ahead?
+    MN Ice Cylinder                           Seasonal - last year ~7/wk vs 4 now, buy ahead?
 
-  BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
+  BEING REMOVED - DO NOT REORDER (2 discontinued items still selling/low - run down stock):
+    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 15u)
     Jero Cherry Bar Mix Liter                   (would have bought 12u)
