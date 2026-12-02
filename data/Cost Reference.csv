@@ -5736,7 +5736,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 84692303649,Wine,15.43,,
 84692400546,Wine,8.76,,10|11|12
 84692418541,Wine,12.76,,10|11|12
-84692424542,Wine,22.76,Inventory Reduction,10|11|12
+84692424542,Wine,22.76,,10|11|12
 84692449347,Wine,49.43,,
 84692478941,Wine,32.1,,
 84692479047,Wine,23.43,,
@@ -6303,16 +6303,16 @@ upc,Department,Buyer Cost,Deal,Buy Months
 850004208212,Spirits,10.0,Net Down Pricing,
 850004208236,Spirits,10.0,Net Down Pricing,
 850004208250,Spirits,10.0,Net Down Pricing,
-85000426272,Spirits,8.43,Deep Net,5|8
+85000426272,Spirits,8.43,Deep Net,2|5|8|11
 85000426746,Wine,9.52,,
-85000429259,Spirits,8.43,Deep Net,5|8
-85000429266,Spirits,8.43,Deep Net,5|8
-85000429273,Spirits,8.43,Deep Net,5|8
-85000430958,Spirits,8.43,Deep Net,5|8
-85000431375,Spirits,8.43,Deep Net,5|8
-85000432327,Spirits,8.43,Deep Net,5|8
-85000432563,Spirits,8.43,Deep Net,5|8
-85000434260,Spirits,8.43,Deep Net,5|8
+85000429259,Spirits,8.43,Deep Net,2|5|8|11
+85000429266,Spirits,8.43,Deep Net,2|5|8|11
+85000429273,Spirits,8.43,Deep Net,2|5|8|11
+85000430958,Spirits,8.43,Deep Net,2|5|8|11
+85000431375,Spirits,8.43,Deep Net,2|5|8|11
+85000432327,Spirits,8.43,Deep Net,2|5|8|11
+85000432563,Spirits,8.43,Deep Net,2|5|8|11
+85000434260,Spirits,8.43,Deep Net,2|5|8|11
 850004656044,Wine,14.12,,
 850004656051,Wine,22.12,,
 850004656068,Wine,14.12,,
@@ -7504,12 +7504,12 @@ upc,Department,Buyer Cost,Deal,Buy Months
 857552008783,Spirits,33.94,3cs purchase in a month,
 857552008806,Spirits,33.94,3cs purchase in a month,
 857552008936,Spirits,120.19,Case 1,
-857561004004,Spirits,16.61,1 on 10 m/m week solid,
-857561004158,Spirits,23.45,1 on 10 m/m week solid,
-857561004295,Spirits,23.45,1 on 10 m/m week solid,
-857561004370,Spirits,18.45,1 on 10 m/m week solid,
-857561004462,Spirits,18.45,1 on 10 m/m week solid,
-857561004639,Spirits,23.45,1 on 10 m/m week solid,
+857561004004,Spirits,14.65,1 on 10 m/m week solid,
+857561004158,Spirits,27.04,1 on 10 m/m week solid,
+857561004295,Spirits,21.65,1 on 10 m/m week solid,
+857561004370,Spirits,16.65,1 on 10 m/m week solid,
+857561004462,Spirits,16.65,1 on 10 m/m week solid,
+857561004639,Spirits,21.65,1 on 10 m/m week solid,
 857566003019,Spirits,11.97,Case 1,
 857641002104,Spirits,1.8,1 Case 48 pack Chiller free on 25 Chiller 187,
 857641002142,Spirits,1.8,1 Case 48 pack Chiller free on 25 Chiller 187,
