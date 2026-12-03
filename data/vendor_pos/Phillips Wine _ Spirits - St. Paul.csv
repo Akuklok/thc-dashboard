@@ -1,270 +1,45 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Andover,1040322,031259008929,Yellow Tail Chardonnay 750ml,000859006,12,1.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040435,031259008929,Yellow Tail Chardonnay 750ml,000859006,12,1.0,0.0,0.0,Nov Free Goods
-Andover,1040322,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,2.0,0.0,0.0,Nov Free Goods
-Blaine,1040331,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,5.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040350,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040462,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040462,031259009469,Yellow Tail Cab Sauvignon 1.5L,000859066,6,1.0,0.0,0.0,Nov Free Goods
-Bloomington,1040346,031259018492,Yellow Tail Pinot Noir 750ml,000859027,12,0.5,64.0,32.0,Nov Month End
-St. Louis Park,1040441,074806184202,Daily's Strawberry RTD Frozen 10oz,1254818,24,1.0,38.58,38.58,Nov Month End
-Woodbury,1040467,074806184202,Daily's Strawberry RTD Frozen 10oz,1254818,24,1.0,38.58,38.58,Nov Month End
-St. Louis Park,1040441,074806184400,Daily's Pina Colada RTD Frozen 10oz,1629656,24,1.0,38.58,38.58,Nov Month End
-Minneapolis,1040370,074806189405,Daily's Jamaican RTD Frozen 10oz,23862,24,1.0,0.0,0.0,Nov Free Goods
-Ramsey,1040409,074806918999,Daily's Apple Smash 10oz,1625463,24,1.0,38.58,38.58,Nov Month End
-Stillwater,1040449,074806918999,Daily's Apple Smash 10oz,1625463,24,1.0,38.58,38.58,Nov Month End
-Andover,1040516,080686500124,Windsor Canadian 1.75L,4523,6,1.0,92.35,92.35,Phillips Nov Month End
-Blaine,1040500,080686500124,Windsor Canadian 1.75L,4523,6,2.0,92.35,184.7,Phillips Nov Month End
-Bloomington,1040506,080686500124,Windsor Canadian 1.75L,4523,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Chanhassen,1040507,080686500124,Windsor Canadian 1.75L,4523,6,2.0,0.0,0.0,Phillips Nov Free Goods
-Cottage Grove,1040490,080686500124,Windsor Canadian 1.75L,4523,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Osseo,1040492,080686500124,Windsor Canadian 1.75L,4523,6,4.0,0.0,0.0,Phillips Nov Free Goods
-Ramsey,1040494,080686500124,Windsor Canadian 1.75L,4523,6,2.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040498,080686500124,Windsor Canadian 1.75L,4523,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Vadnais Heights,1040588,080686500124,Windsor Canadian 1.75L,4523,6,2.0,0.0,0.0,Phillips Nov Free Goods
-Woodbury,1040551,080686500124,Windsor Canadian 1.75L,4523,6,3.0,0.0,0.0,Phillips Nov Free Goods
-Andover,1040516,080686500193,Windsor Black Cherry 1.75L,20476,6,1.0,92.35,92.35,Phillips Nov Month End
-Rosemount,1040510,080686500193,Windsor Black Cherry 1.75L,20476,6,1.0,92.35,92.35,Phillips Nov Month End
-St. Louis Park,1040503,080686500193,Windsor Black Cherry 1.75L,20476,6,1.0,92.35,92.35,Phillips Nov Month End
-Andover,1040489,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Osseo,1040492,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Plymouth,1040493,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Rosemount,1040495,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040498,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Vadnais Heights,1040588,080686500438,Windsor Canadian Traveler,000004713,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Andover,1040489,080686500902,Windsor Canadian 50ml,000067553,120,2.0,0.0,0.0,Phillips Nov Free Goods
-Cottage Grove,1040490,080686500902,Windsor Canadian 50ml,000067553,120,2.0,0.0,0.0,Phillips Nov Free Goods
-Minneapolis,1040491,080686500902,Windsor Canadian 50ml,000067553,120,1.0,0.0,0.0,Phillips Nov Free Goods
-Minnetonka,1040508,080686500902,Windsor Canadian 50ml,000067553,120,1.0,0.0,0.0,Phillips Nov Free Goods
-Vadnais Heights,1040588,080686500902,Windsor Canadian 50ml,000067553,120,1.0,0.0,0.0,Phillips Nov Free Goods
-Andover,1040327,080887490231,Bogle Phantom Red Blend 750ml,1303193,12,1.0,149.0,149.0,Nov Month End
-Plymouth,1040401,080887490231,Bogle Phantom Red Blend 750ml,1303193,12,1.0,149.0,149.0,Nov Month End
-St. Louis Park,1040441,080887490231,Bogle Phantom Red Blend 750ml,1303193,12,1.0,149.0,149.0,Nov Month End
-Cottage Grove,1040360,080887551017,Bogle Juggernaut Cabernet 750ml,1272724,12,1.0,0.0,0.0,Nov Free Goods
-Plymouth,1040396,080887551017,Bogle Juggernaut Cabernet 750ml,1272724,12,1.0,0.0,0.0,Nov Free Goods
-Roseville,1040424,080887551017,Bogle Juggernaut Cabernet 750ml,1272724,12,1.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040441,080887551062,Bogle Juggernaut Chardonnay 750ml,1767226,12,1.0,132.5,132.5,Nov Month End
-Roseville,1040430,080887551086,Bogle Juggernaut Sauvignon Blanc 750ml,1656720,12,1.0,140.88,140.88,Nov Month End
-St. Louis Park,1040441,080887551086,Bogle Juggernaut Sauvignon Blanc 750ml,1656720,12,1.0,140.88,140.88,Nov Month End
-Vadnais Heights,1040457,080887551086,Bogle Juggernaut Sauvignon Blanc 750ml,1656720,12,1.0,140.88,140.88,Nov Month End
-St. Louis Park,1040441,081584013082,K J Grand Res Chardonnay 750ml,1649514,12,1.0,144.0,144.0,Nov Month End
-Cottage Grove,1040360,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,2.0,0.0,0.0,Nov Free Goods
-Rosemount,1040419,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,2.0,120.37,240.74,Nov Month End
-Roseville,1040430,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,2.0,120.37,240.74,Nov Month End
-St. Louis Park,1040441,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,3.0,120.37,361.11,Nov Month End
-Vadnais Heights,1040457,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,1.0,120.37,120.37,Nov Month End
-Woodbury,1040467,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,2.0,120.37,240.74,Nov Month End
-St. Louis Park,1040441,081584131519,K J Vintner's Pinot Noir 750ml,1140905,12,1.0,120.37,120.37,Nov Month End
-Blaine,1040331,082242010412,Bota Box Cabernet Sauvignon 500ml,1947239,12,1.0,0.0,0.0,Nov Free Goods
-Minneapolis,1040376,082242013253,Bota Box Pinot Grigio 3L Box,001924757,3,1.0,44.0,44.0,Nov Month End
-Minnetonka,1040381,082242013314,Bota Box Pinot Grigio 500ml,001136664,12,1.0,0.0,0.0,Nov Free Goods
-Ramsey,1040405,082242013314,Bota Box Pinot Grigio 500ml,001136664,12,1.0,0.0,0.0,Nov Free Goods
-Roseville,1040424,082242013314,Bota Box Pinot Grigio 500ml,001136664,12,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040462,082242013314,Bota Box Pinot Grigio 500ml,001136664,12,1.0,0.0,0.0,Nov Free Goods
-Blaine,1040336,082242016063,Bota Box Nighthawk Blk Bourbon Cabernet 3L Box,001735130,3,1.0,44.0,44.0,Nov Month End
-Blaine,1040336,082242017657,Bota Box Nighthawk Black Malbec 3L Box,001698146,3,1.0,44.0,44.0,Nov Month End
-Andover,1040327,082242018685,Bota Box Brightside Sauv Blanc/PG 3L Box,1467290,3,1.0,44.0,44.0,Nov Month End
-Chanhassen,1040356,082242018692,Bota Box Brightside Sauv Blanc/PG 500ml,1208007,12,1.0,40.0,40.0,Nov Month End
-Blaine,1040500,084279007403,Windsor Apple 1.75L,1150527,6,1.0,92.35,92.35,Phillips Nov Month End
-Woodbury,1040499,084279007403,Windsor Apple 1.75L,1150527,6,1.0,92.35,92.35,Phillips Nov Month End
-Blaine,1040500,084279009193,Windsor Blackberry 1.75L,1254037,6,1.0,92.35,92.35,Phillips Nov Month End
-Rosemount,1040510,084279009193,Windsor Blackberry 1.75L,1254037,6,1.0,92.35,92.35,Phillips Nov Month End
-Woodbury,1040499,084279009193,Windsor Blackberry 1.75L,1254037,6,1.0,92.35,92.35,Phillips Nov Month End
-Andover,1040327,08500229,Sutter Home Merlot 187ml,000016840,6,1.0,30.0,30.0,Nov Month End
-Andover,1040327,08500520,Sutter Home Cab Sauv 187ml,000055160,6,2.0,30.0,60.0,Nov Month End
-Blaine,1040336,08500520,Sutter Home Cab Sauv 187ml,000055160,6,5.0,30.0,150.0,Nov Month End
-Osseo,1040391,08500520,Sutter Home Cab Sauv 187ml,000055160,6,1.0,30.0,30.0,Nov Month End
-Plymouth,1040401,08500520,Sutter Home Cab Sauv 187ml,000055160,6,1.0,30.0,30.0,Nov Month End
-Ramsey,1040409,08500520,Sutter Home Cab Sauv 187ml,000055160,6,1.0,30.0,30.0,Nov Month End
-Rosemount,1040419,08500520,Sutter Home Cab Sauv 187ml,000055160,6,2.0,30.0,60.0,Nov Month End
-St. Louis Park,1040441,08500520,Sutter Home Cab Sauv 187ml,000055160,6,2.0,30.0,60.0,Nov Month End
-Stillwater,1040449,08500520,Sutter Home Cab Sauv 187ml,000055160,6,2.0,30.0,60.0,Nov Month End
-Woodbury,1040467,08500520,Sutter Home Cab Sauv 187ml,000055160,6,1.0,30.0,30.0,Nov Month End
-Andover,1040327,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Blaine,1040331,08500627,Sutter Home Chardonnay 187ml,000067629,6,6.0,0.0,0.0,Nov Free Goods
-Cottage Grove,1040365,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Minneapolis,1040376,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Plymouth,1040401,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Roseville,1040430,08500627,Sutter Home Chardonnay 187ml,000067629,6,2.0,30.0,60.0,Nov Month End
-St. Louis Park,1040441,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Woodbury,1040467,08500627,Sutter Home Chardonnay 187ml,000067629,6,1.0,30.0,30.0,Nov Month End
-Andover,1040327,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-Minneapolis,1040376,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-St. Louis Park,1040441,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-Stillwater,1040449,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-Vadnais Heights,1040457,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-Woodbury,1040467,08500928,Sutter Home White Zinfandel 187ml,000055608,6,1.0,30.0,30.0,Nov Month End
-Andover,1040327,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,1.0,30.0,30.0,Nov Month End
-Blaine,1040331,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,14.0,0.0,0.0,Nov Free Goods
-Cottage Grove,1040365,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,2.0,30.0,60.0,Nov Month End
-Plymouth,1040401,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,1.0,30.0,30.0,Nov Month End
-Roseville,1040430,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,2.0,30.0,60.0,Nov Month End
-St. Louis Park,1040435,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,4.0,0.0,0.0,Nov Free Goods
-Stillwater,1040449,08501422,Sutter Home Pinot Grigio 187ml,000068890,6,1.0,30.0,30.0,Nov Month End
-Andover,1040327,08501626,Sutter Home Moscato 187ml,000010468,6,4.0,30.0,120.0,Nov Month End
-Minneapolis,1040376,08501626,Sutter Home Moscato 187ml,000010468,6,1.0,30.0,30.0,Nov Month End
-Ramsey,1040409,08501626,Sutter Home Moscato 187ml,000010468,6,1.0,30.0,30.0,Nov Month End
-St. Louis Park,1040441,08501626,Sutter Home Moscato 187ml,000010468,6,1.0,30.0,30.0,Nov Month End
-Stillwater,1040449,08501626,Sutter Home Moscato 187ml,000010468,6,1.0,30.0,30.0,Nov Month End
-Vadnais Heights,1040457,08501626,Sutter Home Moscato 187ml,000010468,6,1.0,30.0,30.0,Nov Month End
-Blaine,1040336,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-Plymouth,1040401,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-Ramsey,1040409,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-Roseville,1040430,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-St. Louis Park,1040441,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-Vadnais Heights,1040457,08509929,Sutter Home Pink Moscato 187ml,000019654,6,1.0,30.0,30.0,Nov Month End
-Minneapolis,1040376,085200005758,SeaGlass Sauvignon Blanc 750ml,000015244,12,1.0,90.32,90.32,Nov Month End
-Stillwater,1040445,085200005758,SeaGlass Sauvignon Blanc 750ml,000015244,12,1.0,0.0,0.0,Nov Free Goods
-Rosemount,1040419,085200005796,SeaGlass Pinot Gris 750ml,000020359,12,1.0,90.32,90.32,Nov Month End
-Blaine,1040336,085200118847,Sutter Home Red Moscato 187ml,000020897,6,2.0,30.0,60.0,Nov Month End
-Blaine,1040336,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,1.0,30.0,30.0,Nov Month End
-Chanhassen,1040356,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,1.0,30.0,30.0,Nov Month End
-Minneapolis,1040376,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,1.0,30.0,30.0,Nov Month End
-Ramsey,1040409,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,1.0,30.0,30.0,Nov Month End
-Roseville,1040424,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,6.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040441,085200718740,Sutter Home Sauvignon Blanc 187ml,000054460,6,1.0,30.0,30.0,Nov Month End
-Minneapolis,1040512,087116011564,Phillips Peach Schnapps Traveler,000031781,12,1.0,88.13,88.13,Phillips Nov Month End
-Osseo,1040492,087116012110,Phillips Peppermint 80pf Traveler,000034108,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Andover,1040489,087116018099,Phillips Vodka 1.75L,000040311,6,2.0,0.0,0.0,Phillips Nov Free Goods
-Blaine,1040505,087116018099,Phillips Vodka 1.75L,000040311,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Ramsey,1040494,087116018099,Phillips Vodka 1.75L,000040311,6,2.0,0.0,0.0,Phillips Nov Free Goods
-Roseville,1040496,087116018099,Phillips Vodka 1.75L,000040311,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040498,087116018099,Phillips Vodka 1.75L,000040311,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Blaine,1040500,087116048614,Phillips Peppermint 60pf 1.75L,000064741,6,1.0,81.23,81.23,Phillips Nov Month End
-Bloomington,1040341,087752005644,Bartenura Moscato 750ml,27656,12,1.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040350,087752005644,Bartenura Moscato 750ml,27656,12,1.0,0.0,0.0,Nov Free Goods
-Minneapolis,1040370,087752005644,Bartenura Moscato 750ml,27656,12,2.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040441,087752005644,Bartenura Moscato 750ml,27656,12,1.0,128.0,128.0,Nov Month End
-Andover,1040516,088004009373,Fireball Whisky 100ml,1403888,48,1.0,65.0,65.0,Phillips Nov Month End
-Blaine,1040500,088004009373,Fireball Whisky 100ml,1403888,48,2.0,65.0,130.0,Phillips Nov Month End
-Chanhassen,1040517,088004009373,Fireball Whisky 100ml,1403888,48,4.0,65.0,260.01,Phillips Nov Month End
-Cottage Grove,1040542,088004009373,Fireball Whisky 100ml,1403888,48,4.0,0.0,0.0,Johnson Nov Free Goods
-Minneapolis,1040543,088004009373,Fireball Whisky 100ml,1403888,48,6.0,0.0,0.0,Johnson Nov Free Goods
-Minnetonka,1040544,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Johnson Nov Free Goods
-Osseo,1040545,088004009373,Fireball Whisky 100ml,1403888,48,4.0,0.0,0.0,Johnson Nov Free Goods
-Plymouth,1040546,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Johnson Nov Free Goods
-Ramsey,1040547,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Johnson Nov Free Goods
-Rosemount,1040548,088004009373,Fireball Whisky 100ml,1403888,48,3.0,0.0,0.0,Johnson Nov Free Goods
-Roseville,1040549,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Johnson Nov Free Goods
-St. Louis Park,1040497,088004009373,Fireball Whisky 100ml,1403888,48,2.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040498,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Phillips Nov Free Goods
-Vadnais Heights,1040550,088004009373,Fireball Whisky 100ml,1403888,48,1.0,0.0,0.0,Johnson Nov Free Goods
-Woodbury,1040551,088004009373,Fireball Whisky 100ml,1403888,48,2.0,0.0,0.0,Phillips Nov Free Goods
-Andover,1040516,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,Phillips Nov Month End
-Bloomington,1040513,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,Phillips Nov Month End
-Minneapolis,1040512,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,2.0,51.45,102.9,Phillips Nov Month End
-Plymouth,1040501,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,Phillips Nov Month End
-St. Louis Park,1040503,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,Phillips Nov Month End
-Stillwater,1040515,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,Phillips Nov Month End
-Blaine,1040500,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,1.0,45.0,45.0,Phillips Nov Month End
-Plymouth,1040501,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,1.0,45.0,45.0,Phillips Nov Month End
-Roseville,1040502,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,1.0,45.0,45.0,Phillips Nov Month End
-St. Louis Park,1040503,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,1.0,45.0,45.0,Phillips Nov Month End
-Vadnais Heights,1040504,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,3.0,45.0,135.0,Phillips Nov Month End
-Woodbury,1040499,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,1.0,45.0,45.0,Phillips Nov Month End
-Blaine,1040500,088004088927,BuzzBallz Chillers Dirty Shirley 187ml,1321470,24,1.0,51.45,51.45,Phillips Nov Month End
-Minneapolis,1040512,088004088927,BuzzBallz Chillers Dirty Shirley 187ml,1321470,24,5.0,51.45,257.26,Phillips Nov Month End
-Blaine,1040500,088004088934,BuzzBallz Biggies Dirty Shirley 1.75L,1588102,3,1.0,45.0,45.0,Phillips Nov Month End
-Bloomington,1040513,088004088934,BuzzBallz Biggies Dirty Shirley 1.75L,1588102,3,1.0,45.0,45.0,Phillips Nov Month End
-Cottage Grove,1040511,088004088934,BuzzBallz Biggies Dirty Shirley 1.75L,1588102,3,1.0,45.0,45.0,Phillips Nov Month End
-Minneapolis,1040512,088004088934,BuzzBallz Biggies Dirty Shirley 1.75L,1588102,3,2.0,45.0,90.0,Phillips Nov Month End
-Blaine,1040500,088004094730,BuzzBallz Chillers Mexican Hot Chocolate 187ml,1039032,24,1.0,51.45,51.45,Phillips Nov Month End
-Blaine,1040331,099988071096,Menage a Trois Red 750ml,000010147,12,2.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040350,099988071096,Menage a Trois Red 750ml,000010147,12,1.0,0.0,0.0,Nov Free Goods
-Cottage Grove,1040360,099988071096,Menage a Trois Red 750ml,000010147,12,1.0,0.0,0.0,Nov Free Goods
-Minneapolis,1040370,099988071096,Menage a Trois Red 750ml,000010147,12,1.0,0.0,0.0,Nov Free Goods
-Vadnais Heights,1040457,188985000038,Joel Gott Chardonnay 750ml,000016455,12,1.0,107.5,107.5,Nov Month End
-Vadnais Heights,1040457,188985000113,Joel Gott Sauv Blanc 750ml,000016453,12,1.0,107.5,107.5,Nov Month End
-Rosemount,1040413,188985000137,Joel Gott Cab Sauvignon 750ml,000016456,12,2.0,0.0,0.0,Nov Free Goods
-Blaine,1040500,616003615167,Zing Zang Margarita Mix 1.75L,001217007,6,1.0,40.12,40.12,Phillips Nov Month End
-Woodbury,1040499,616003615167,Zing Zang Margarita Mix 1.75L,001217007,6,1.0,40.12,40.12,Phillips Nov Month End
-Osseo,1040492,616003708777,Zing Zang Bloody Mary 1.75L,001343631,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Ramsey,1040494,616003708777,Zing Zang Bloody Mary 1.75L,001343631,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Roseville,1040496,616003708777,Zing Zang Bloody Mary 1.75L,001343631,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040515,616003708777,Zing Zang Bloody Mary 1.75L,001343631,6,2.0,40.12,80.24,Phillips Nov Month End
-Vadnais Heights,1040504,616003708777,Zing Zang Bloody Mary 1.75L,001343631,6,1.0,40.12,40.12,Phillips Nov Month End
-Blaine,1040500,616003814225,Zing Zang Bloody Mary Mix 32oz,001616877,12,1.0,44.07,44.07,Phillips Nov Month End
-Roseville,1040502,616003814225,Zing Zang Bloody Mary Mix 32oz,001616877,12,1.0,44.07,44.07,Phillips Nov Month End
-Andover,1040516,616003895644,Zing Zang Blazing Bloody Mary 32oz,1809728,6,1.0,22.04,22.04,Phillips Nov Month End
-Rosemount,1040510,616003945219,Zing Zang Margarita Mix 32oz,001088970,12,1.0,22.04,22.04,Phillips Nov Month End
-Blaine,1040505,850003574042,Two Chicks Citrus Margarita 4pk 12oz can,001515811,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Minnetonka,1040508,850003574042,Two Chicks Citrus Margarita 4pk 12oz can,001515811,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Blaine,1040505,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,0.0,0.0,Phillips Nov Free Goods
-Bloomington,1040506,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,0.0,0.0,Phillips Nov Free Goods
-Minneapolis,1040512,850008153129,Campo Bravo Plata 50ml,1046867,72,3.0,50.0,149.99,Phillips Nov Month End
-Osseo,1040518,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,Phillips Nov Month End
-Ramsey,1040509,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,Phillips Nov Month End
-St. Louis Park,1040503,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,Phillips Nov Month End
-Vadnais Heights,1040504,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,Phillips Nov Month End
-Woodbury,1040499,850008153129,Campo Bravo Plata 50ml,1046867,72,3.0,50.0,149.99,Phillips Nov Month End
-Blaine,1040505,850030494009,Keeper's Heart Irish/American Whiskey 700ml,1932500,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Minneapolis,1040491,850030494009,Keeper's Heart Irish/American Whiskey 700ml,1932500,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Osseo,1040492,850030494009,Keeper's Heart Irish/American Whiskey 700ml,1932500,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Roseville,1040502,850030494009,Keeper's Heart Irish/American Whiskey 700ml,1932500,6,1.0,145.0,145.0,Phillips Nov Month End
-Blaine,1040500,850030494108,Keeper's Heart Irish/Bourbon 700ml,1198591,6,1.0,157.5,157.5,Phillips Nov Month End
-Chanhassen,1040517,850030494108,Keeper's Heart Irish/Bourbon 700ml,1198591,6,1.0,157.5,157.5,Phillips Nov Month End
-Roseville,1040502,850030494108,Keeper's Heart Irish/Bourbon 700ml,1198591,6,1.0,157.5,157.5,Phillips Nov Month End
-Rosemount,1040510,850030494436,Keeper's Heart Old Fashioned  750ml,1239510,6,1.0,137.0,137.0,Phillips Nov Month End
-Roseville,1040502,850030494436,Keeper's Heart Old Fashioned  750ml,1239510,6,1.0,137.0,137.0,Phillips Nov Month End
-Stillwater,1040498,850030494436,Keeper's Heart Old Fashioned  750ml,1239510,6,1.0,0.0,0.0,Phillips Nov Free Goods
-Bloomington,1040513,850042638286,Buzzballz Passionfruit 187ml,1851719,24,1.0,51.45,51.45,Phillips Nov Month End
-Minneapolis,1040512,850042638286,Buzzballz Passionfruit 187ml,1851719,24,3.0,51.45,154.35,Phillips Nov Month End
-Andover,1040516,850044156085,Filthy Foods Paloma Mix 32oz,1322938,8,1.0,53.25,53.25,Phillips Nov Month End
-Woodbury,1040499,850044156085,Filthy Foods Paloma Mix 32oz,1322938,8,1.0,53.25,53.25,Phillips Nov Month End
-Blaine,1040500,851091006224,Buzzballz Biggies Chocolate Tease 1.75L,1020035,3,1.0,45.0,45.0,Phillips Nov Month End
-Cottage Grove,1040511,851091006224,Buzzballz Biggies Chocolate Tease 1.75L,1020035,3,1.0,45.0,45.0,Phillips Nov Month End
-Minneapolis,1040512,851091006224,Buzzballz Biggies Chocolate Tease 1.75L,1020035,3,3.0,45.0,135.0,Phillips Nov Month End
-Andover,1040489,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,3.0,0.0,0.0,Phillips Nov Free Goods
-Blaine,1040505,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,3.0,0.0,0.0,Phillips Nov Free Goods
-Bloomington,1040506,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,2.0,0.0,0.0,Phillips Nov Free Goods
-Chanhassen,1040507,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,0.0,0.0,Phillips Nov Free Goods
-Cottage Grove,1040490,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,2.0,0.0,0.0,Phillips Nov Free Goods
-Minneapolis,1040491,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,9.0,0.0,0.0,Phillips Nov Free Goods
-Minnetonka,1040508,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,0.0,0.0,Phillips Nov Free Goods
-Osseo,1040492,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,0.0,0.0,Phillips Nov Free Goods
-Plymouth,1040501,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-Ramsey,1040509,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-Rosemount,1040510,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-Roseville,1040502,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-St. Louis Park,1040503,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,2.0,45.0,90.0,Phillips Nov Month End
-Vadnais Heights,1040504,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-Woodbury,1040499,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,1.0,45.0,45.0,Phillips Nov Month End
-Minneapolis,1040512,857641002104,Buzzballz Cranberry 187ml,1074426,24,2.0,51.45,102.9,Phillips Nov Month End
-Andover,1040516,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-Blaine,1040500,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-Minneapolis,1040512,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-Plymouth,1040501,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-St. Louis Park,1040503,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-Stillwater,1040515,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,2.0,51.45,102.9,Phillips Nov Month End
-Woodbury,1040499,857641002142,Buzzballz Lime 'Rita Chiller 187ml,1321265,24,1.0,51.45,51.45,Phillips Nov Month End
-Andover,1040516,857641002296,Buzzballz Pineapple Colada Chiller 187ml,1222490,24,1.0,51.45,51.45,Phillips Nov Month End
-Blaine,1040500,857641002296,Buzzballz Pineapple Colada Chiller 187ml,1222490,24,1.0,51.45,51.45,Phillips Nov Month End
-Stillwater,1040515,857641002296,Buzzballz Pineapple Colada Chiller 187ml,1222490,24,1.0,51.45,51.45,Phillips Nov Month End
-Cottage Grove,1040511,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,2.0,51.45,102.9,Phillips Nov Month End
-Minneapolis,1040512,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,Phillips Nov Month End
-Osseo,1040518,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,Phillips Nov Month End
-St. Louis Park,1040503,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,Phillips Nov Month End
-Vadnais Heights,1040504,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,Phillips Nov Month End
-Woodbury,1040499,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,Phillips Nov Month End
-Blaine,1040500,857641002890,Buzzballz Choco Chiller 187ml,1750182,24,1.0,51.45,51.45,Phillips Nov Month End
-Minneapolis,1040512,857641002890,Buzzballz Choco Chiller 187ml,1750182,24,1.0,51.45,51.45,Phillips Nov Month End
-Ramsey,1040509,857641002890,Buzzballz Choco Chiller 187ml,1750182,24,1.0,51.45,51.45,Phillips Nov Month End
-Roseville,1040502,857641002890,Buzzballz Choco Chiller 187ml,1750182,24,1.0,51.45,51.45,Phillips Nov Month End
-Chanhassen,1040517,857674007671,Buzzballz Hazelnut Latte Chiller 187ml,1447614,24,1.0,51.45,51.45,Phillips Nov Month End
-Roseville,1040502,857674007671,Buzzballz Hazelnut Latte Chiller 187ml,1447614,24,1.0,51.45,51.45,Phillips Nov Month End
-Woodbury,1040499,857674007671,Buzzballz Hazelnut Latte Chiller 187ml,1447614,24,1.0,51.45,51.45,Phillips Nov Month End
-Minnetonka,1040514,857674007886,Buzzballz Chili Mango Chiller 187ml,1644618,24,1.0,51.45,51.45,Phillips Nov Month End
-Stillwater,1040515,857674007886,Buzzballz Chili Mango Chiller 187ml,1644618,24,1.0,51.45,51.45,Phillips Nov Month End
-Andover,1040489,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,2.0,0.0,0.0,Phillips Nov Free Goods
-Cottage Grove,1040490,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,2.0,0.0,0.0,Phillips Nov Free Goods
-Minneapolis,1040491,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,5.0,0.0,0.0,Phillips Nov Free Goods
-Osseo,1040492,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,1.0,0.0,0.0,Phillips Nov Free Goods
-Plymouth,1040493,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,2.0,0.0,0.0,Phillips Nov Free Goods
-Ramsey,1040494,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,1.0,0.0,0.0,Phillips Nov Free Goods
-Rosemount,1040495,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,2.0,0.0,0.0,Phillips Nov Free Goods
-Roseville,1040496,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,1.0,0.0,0.0,Phillips Nov Free Goods
-St. Louis Park,1040497,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,1.0,0.0,0.0,Phillips Nov Free Goods
-Stillwater,1040498,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,3.0,0.0,0.0,Phillips Nov Free Goods
-Woodbury,1040499,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,2.0,51.45,102.9,Phillips Nov Month End
-Andover,1040489,899682002286,Filthy Olive Brine 8oz,001580732,12,1.0,0.0,0.0,Phillips Nov Free Goods
-Roseville,1040496,899682002286,Filthy Olive Brine 8oz,001580732,12,1.0,0.0,0.0,Phillips Nov Free Goods
+Minnetonka,1040936,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,1.0,46.33,46.33,
+Ramsey,1040960,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,1.0,46.33,46.33,
+Roseville,1040986,031259008936,Yellow Tail Chardonnay 1.5L,000859072,6,1.0,46.33,46.33,
+Roseville,1040986,031259009469,Yellow Tail Cab Sauvignon 1.5L,000859066,6,1.0,46.33,46.33,
+Roseville,1040986,031259014050,Yellow Tail Cab Merlot 1.5L,000859069,6,1.0,46.33,0.0,
+Stillwater,1040765,072924112046,Cock n Bull Light Ginger Beer 4pk 12oz btl,001874228,6,1.0,29.25,29.25,
+Minnetonka,1040706,080686294030,2 Gingers 50ml,000020104,96,1.0,64.0,64.0,
+Roseville,1040753,080686500124,Windsor Canadian 1.75L,4523,6,1.0,92.35,92.35,
+Stillwater,1041022,080887551017,Bogle Juggernaut Cabernet 750ml,1272724,12,1.0,157.2,157.2,Store Request
+Stillwater,1041022,080887551116,Bogle Juggernaut Red Blend 750ml,1503183,12,1.0,157.2,157.2,Store Request
+Roseville,1040986,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,1.0,120.37,120.37,
+Stillwater,1041018,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,1.0,120.37,120.37,
+Ramsey,1040957,082242010450,Bota Box Cabernet Sauvignon 3L Box,001360875,3,1.0,0.0,0.0,Free Goods
+Roseville,1040979,082242010450,Bota Box Cabernet Sauvignon 3L Box,001360875,3,2.0,0.0,0.0,Free Goods
+Roseville,1040986,082242011051,Bota Box Chardonnay 3L Box,001061230,3,1.0,44.0,44.0,
+Roseville,1040986,082242012935,Bota Box Sauvignon Blanc 3L Box,1608424,3,2.0,44.0,0.0,
+Ramsey,1040960,082242013253,Bota Box Pinot Grigio 3L Box,001924757,3,1.0,44.0,44.0,
+Roseville,1040986,082242013253,Bota Box Pinot Grigio 3L Box,001924757,3,3.0,44.0,132.0,
+Stillwater,1041018,082242013253,Bota Box Pinot Grigio 3L Box,001924757,3,3.0,44.0,132.0,
+Roseville,1040986,082242013741,Bota Box NightHawk Red Blend 3L Box,001365636,3,1.0,44.0,44.0,
+Stillwater,1041018,082242013741,Bota Box NightHawk Red Blend 3L Box,001365636,3,1.0,44.0,44.0,
+Roseville,1040986,082242014373,Bota Box Dry Rose 3L Box,001259514,3,1.0,44.0,44.0,
+Roseville,1040986,082242014380,Bota Box Nighthawk Black Cab Sauv 3L Box,001257054,3,1.0,44.0,44.0,
+Roseville,1040986,082242016049,Bota Box Nighthawk Gold Sauv Blanc 3L Box,001931902,3,1.0,44.0,44.0,
+Stillwater,1041018,082242016056,Bota Box Redvolution 3L Box,001137405,3,2.0,44.0,88.0,
+Ramsey,1040960,082242016063,Bota Box Nighthawk Blk Bourbon Cabernet 3L Box,001735130,3,1.0,44.0,44.0,
+Roseville,1040986,082242016063,Bota Box Nighthawk Blk Bourbon Cabernet 3L Box,001735130,3,1.0,44.0,44.0,
+Ramsey,1040960,082242016780,Bota Box Breeze Pinot Grigio 3L Box,001887584,3,1.0,44.0,44.0,
+Stillwater,1041018,082242016797,Bota Box Breeze Red Blend 3L Box,001312523,3,1.0,44.0,44.0,
+Roseville,1040986,082242017558,Bota Box Merlot 3L Box,001999004,3,1.0,44.0,44.0,
+Stillwater,1041018,082242017558,Bota Box Merlot 3L Box,001999004,3,1.0,44.0,44.0,
+Ramsey,1040963,08507620,Sutter Home Sweet Red 1.5L,000015239,6,1.0,49.6,49.6,Store Request
+Roseville,1040753,087116001992,Prairie Organic Gin 50ml,001225547,120,1.0,80.4,80.4,
+Roseville,1040753,087116011267,Phillips Vodka Traveler,000033126,12,1.0,66.3,66.3,
+Roseville,1040753,087116019126,Prairie Organic Vodka 750ml,001034506,12,1.0,172.22,172.22,
+Stillwater,1041018,099988071362,Menage A Trois Silk 750ml,000026617,12,1.0,84.0,84.0,
+Roseville,1040986,717888510025,Hess Select Cab Sauv 750ml,000056473,12,1.0,109.0,109.0,
+Roseville,1040986,717888520024,Hess Select Chardonnay 750ml,60137,12,1.0,82.5,82.5,
+Minnetonka,1040706,721094199707,Gosling's Ginger Beer 6pk 12oz can,1827689,4,1.0,16.77,16.77,
+Minnetonka,1040706,721094199844,Gosling's Ginger Beer 12pk,001749894,2,1.0,19.57,19.57,
+Roseville,1040753,850003574066,Two Chicks Pear & Elderflower 4pk 12oz can,001991229,6,1.0,49.45,49.45,
+Roseville,1040753,850003574233,Two Chicks Vodka Variety Pack 8pk 12oz can,1430762,3,1.0,45.0,45.0,
+Roseville,1040753,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,
+Stillwater,1041018,861518002647,Rancho La Gloria Lime Maragrita RTD 1.5L,001945801,6,1.0,64.0,0.0,

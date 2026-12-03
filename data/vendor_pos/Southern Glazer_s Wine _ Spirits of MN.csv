@@ -1,455 +1,75 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Blaine,1040337,033293003007,Freixenet Brut 750ml,635168,12,1.0,111.93,111.93,Nov Month End
-Chanhassen,1040357,033293003007,Freixenet Brut 750ml,635168,12,1.0,111.93,111.93,Nov Month End
-Minneapolis,1040377,033293003809,Freixenet Extra Dry 750ml,637015,12,3.0,111.93,335.79,Nov Month End
-Plymouth,1040402,033293003809,Freixenet Extra Dry 750ml,637015,12,1.0,111.93,111.93,Nov Month End
-Blaine,1040337,051497382094,Avaline Sauvignon Blanc 750ml,665429,12,1.0,192.0,192.0,Nov Month End
-Plymouth,1040402,051497382094,Avaline Sauvignon Blanc 750ml,665429,12,1.0,192.0,192.0,Nov Month End
-Andover,1040589,080432500118,Jameson Irish Whiskey Liter,24601,12,6.0,330.12,1980.72,Southern Nov Month End
-Blaine,1040590,080432500118,Jameson Irish Whiskey Liter,24601,12,8.0,330.12,2640.96,Southern Nov Month End
-Bloomington,1040611,080432500118,Jameson Irish Whiskey Liter,24601,12,3.0,330.12,990.36,Southern Nov Month End
-Cottage Grove,1040592,080432500118,Jameson Irish Whiskey Liter,24601,12,4.0,330.12,1320.48,Southern Nov Month End
-Minneapolis,1040593,080432500118,Jameson Irish Whiskey Liter,24601,12,8.0,330.12,2640.96,Southern Nov Month End
-Osseo,1040609,080432500118,Jameson Irish Whiskey Liter,24601,12,4.0,330.12,1320.48,Southern Nov Month End
-Plymouth,1040613,080432500118,Jameson Irish Whiskey Liter,24601,12,3.0,330.12,990.36,Southern Nov Month End
-Ramsey,1040610,080432500118,Jameson Irish Whiskey Liter,24601,12,2.0,330.12,660.24,Southern Nov Month End
-Rosemount,1040594,080432500118,Jameson Irish Whiskey Liter,24601,12,7.0,330.12,2310.84,Southern Nov Month End
-Roseville,1040595,080432500118,Jameson Irish Whiskey Liter,24601,12,3.0,330.12,990.36,Southern Nov Month End
-St. Louis Park,1040596,080432500118,Jameson Irish Whiskey Liter,24601,12,8.0,330.12,2640.96,Southern Nov Month End
-Stillwater,1040597,080432500118,Jameson Irish Whiskey Liter,24601,12,1.0,330.12,330.12,Southern Nov Month End
-Vadnais Heights,1040598,080432500118,Jameson Irish Whiskey Liter,24601,12,4.0,330.12,1320.48,Southern Nov Month End
-Woodbury,1040599,080432500118,Jameson Irish Whiskey Liter,24601,12,6.0,330.12,1980.72,Southern Nov Month End
-Andover,1040589,080432500170,Jameson Irish Whiskey 750ml,24602,12,2.0,276.1,552.2,Southern Nov Month End
-Blaine,1040590,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Bloomington,1040611,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Cottage Grove,1040592,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Minneapolis,1040593,080432500170,Jameson Irish Whiskey 750ml,24602,12,4.0,276.1,1104.4,Southern Nov Month End
-Minnetonka,1040614,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Plymouth,1040613,080432500170,Jameson Irish Whiskey 750ml,24602,12,2.0,276.1,552.2,Southern Nov Month End
-Ramsey,1040610,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Rosemount,1040594,080432500170,Jameson Irish Whiskey 750ml,24602,12,4.0,276.1,1104.4,Southern Nov Month End
-Roseville,1040595,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Stillwater,1040597,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Vadnais Heights,1040598,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Woodbury,1040599,080432500170,Jameson Irish Whiskey 750ml,24602,12,1.0,276.1,276.1,Southern Nov Month End
-Andover,1040589,080432500187,Jameson Irish Whiskey 1.75L,24600,6,17.0,247.5,4207.5,Southern Nov Month End
-Blaine,1040601,080432500187,Jameson Irish Whiskey 1.75L,24600,6,36.0,0.0,0.0,Southern Nov Free Goods
-Bloomington,1040611,080432500187,Jameson Irish Whiskey 1.75L,24600,6,2.0,247.5,495.0,Southern Nov Month End
-Chanhassen,1040591,080432500187,Jameson Irish Whiskey 1.75L,24600,6,6.0,247.5,1485.0,Southern Nov Month End
-Cottage Grove,1040603,080432500187,Jameson Irish Whiskey 1.75L,24600,6,12.0,0.0,0.0,Southern Nov Free Goods
-Minneapolis,1040604,080432500187,Jameson Irish Whiskey 1.75L,24600,6,9.0,0.0,0.0,Southern Nov Free Goods
-Osseo,1040612,080432500187,Jameson Irish Whiskey 1.75L,24600,6,13.0,0.0,0.0,Southern Nov Free Goods
-Plymouth,1040613,080432500187,Jameson Irish Whiskey 1.75L,24600,6,10.0,247.5,2475.0,Southern Nov Month End
-Ramsey,1040610,080432500187,Jameson Irish Whiskey 1.75L,24600,6,10.0,247.5,2475.0,Southern Nov Month End
-Rosemount,1040594,080432500187,Jameson Irish Whiskey 1.75L,24600,6,20.0,247.5,4950.0,Southern Nov Month End
-Roseville,1040595,080432500187,Jameson Irish Whiskey 1.75L,24600,6,11.0,247.5,2722.5,Southern Nov Month End
-St. Louis Park,1040596,080432500187,Jameson Irish Whiskey 1.75L,24600,6,5.0,247.5,1237.5,Southern Nov Month End
-Stillwater,1040597,080432500187,Jameson Irish Whiskey 1.75L,24600,6,3.0,247.5,742.5,Southern Nov Month End
-Vadnais Heights,1040598,080432500187,Jameson Irish Whiskey 1.75L,24600,6,16.0,247.5,3960.0,Southern Nov Month End
-Woodbury,1040599,080432500187,Jameson Irish Whiskey 1.75L,24600,6,10.0,247.5,2475.0,Southern Nov Month End
-Andover,1040328,081308004426,Imagery Cabernet Sauvignon 750ml,664690,12,1.0,112.0,112.0,Nov Month End
-Cottage Grove,1040366,081308004426,Imagery Cabernet Sauvignon 750ml,664690,12,1.0,112.0,112.0,Nov Month End
-St. Louis Park,1040442,081308004426,Imagery Cabernet Sauvignon 750ml,664690,12,1.0,112.0,112.0,Nov Month End
-Cottage Grove,1040366,081308004433,Imagery Pinot Noir 750ml,664973,12,1.0,112.0,112.0,Nov Month End
-Roseville,1040431,081308004433,Imagery Pinot Noir 750ml,664973,12,1.0,112.0,112.0,Nov Month End
-Roseville,1040431,083120014928,Dreaming Tree Cabernet 750ml,620700,12,1.0,112.0,112.0,Nov Month End
-Vadnais Heights,1040458,083120014928,Dreaming Tree Cabernet 750ml,620700,12,1.0,112.0,112.0,Nov Month End
-Andover,1040328,083120014935,Dreaming Tree Crush 750ml,620699,12,1.0,112.0,112.0,Nov Month End
-Minneapolis,1040377,083120014935,Dreaming Tree Crush 750ml,620699,12,1.0,112.0,112.0,Nov Month End
-Andover,1040328,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Blaine,1040337,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Bloomington,1040347,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Chanhassen,1040357,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Cottage Grove,1040366,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Minneapolis,1040377,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,1.0,88.0,88.0,Nov Month End
-Rosemount,1040420,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,3.0,88.0,264.0,Nov Month End
-St. Louis Park,1040442,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,2.0,88.0,176.0,Nov Month End
-Woodbury,1040468,083120015048,Charles Smith Kung Fu Girl Riesling 750ml,602597,12,2.0,88.0,176.0,Nov Month End
-St. Louis Park,1040442,083120015055,Charles Smith Velvet Devil Merlot 750ml,602594,12,1.0,88.0,88.0,Nov Month End
-Woodbury,1040468,083120015055,Charles Smith Velvet Devil Merlot 750ml,602594,12,1.0,88.0,88.0,Nov Month End
-Andover,1040328,083804043152,Cooks Brut 1.5L,040070,6,2.0,61.98,123.96,Nov Month End
-Blaine,1040337,083804043152,Cooks Brut 1.5L,040070,6,2.0,61.98,123.96,Nov Month End
-Chanhassen,1040357,083804043152,Cooks Brut 1.5L,040070,6,1.0,61.98,61.98,Nov Month End
-Cottage Grove,1040366,083804043152,Cooks Brut 1.5L,040070,6,5.0,61.98,309.9,Nov Month End
-Minneapolis,1040377,083804043152,Cooks Brut 1.5L,040070,6,3.0,61.98,185.94,Nov Month End
-Plymouth,1040402,083804043152,Cooks Brut 1.5L,040070,6,1.0,61.98,61.98,Nov Month End
-Roseville,1040431,083804043152,Cooks Brut 1.5L,040070,6,1.0,61.98,61.98,Nov Month End
-St. Louis Park,1040442,083804043152,Cooks Brut 1.5L,040070,6,1.0,61.98,61.98,Nov Month End
-Andover,1040328,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Blaine,1040337,083804043169,Cooks Extra Dry 1.5L,040073,6,5.0,61.98,309.9,Nov Month End
-Cottage Grove,1040366,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Minneapolis,1040377,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Roseville,1040431,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Vadnais Heights,1040458,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Woodbury,1040468,083804043169,Cooks Extra Dry 1.5L,040073,6,1.0,61.98,61.98,Nov Month End
-Blaine,1040337,083804047150,Cooks Grd Resv 750ml,040075,12,1.0,72.0,72.0,Nov Month End
-Andover,1040328,083804047198,Cooks Spumante 750ml,040062,12,2.0,72.0,144.0,Nov Month End
-Blaine,1040337,083804047198,Cooks Spumante 750ml,040062,12,2.0,72.0,144.0,Nov Month End
-Cottage Grove,1040366,083804047198,Cooks Spumante 750ml,040062,12,1.0,72.0,72.0,Nov Month End
-Minneapolis,1040377,083804047198,Cooks Spumante 750ml,040062,12,1.0,72.0,72.0,Nov Month End
-Roseville,1040431,083804047198,Cooks Spumante 750ml,040062,12,1.0,72.0,72.0,Nov Month End
-Stillwater,1040450,083804047198,Cooks Spumante 750ml,040062,12,2.0,72.0,144.0,Nov Month End
-Vadnais Heights,1040458,083804047198,Cooks Spumante 750ml,040062,12,1.0,72.0,72.0,Nov Month End
-Woodbury,1040468,083804047198,Cooks Spumante 750ml,040062,12,1.0,72.0,72.0,Nov Month End
-Andover,1040328,083804047211,Cooks Brut 750ml,931304,12,3.0,72.0,216.0,Nov Month End
-Blaine,1040337,083804047211,Cooks Brut 750ml,931304,12,2.0,72.0,144.0,Nov Month End
-Bloomington,1040347,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Chanhassen,1040357,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Cottage Grove,1040366,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Minneapolis,1040377,083804047211,Cooks Brut 750ml,931304,12,3.0,72.0,216.0,Nov Month End
-Osseo,1040392,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Plymouth,1040402,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Ramsey,1040410,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Rosemount,1040420,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Roseville,1040431,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-St. Louis Park,1040442,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Stillwater,1040450,083804047211,Cooks Brut 750ml,931304,12,1.0,72.0,72.0,Nov Month End
-Woodbury,1040468,083804047211,Cooks Brut 750ml,931304,12,4.0,72.0,288.0,Nov Month End
-Andover,1040328,083804047235,Cooks Extra Dry 750ml,931310,12,1.0,72.0,72.0,Nov Month End
-Blaine,1040337,083804047235,Cooks Extra Dry 750ml,931310,12,2.0,72.0,144.0,Nov Month End
-Cottage Grove,1040366,083804047235,Cooks Extra Dry 750ml,931310,12,1.0,72.0,72.0,Nov Month End
-Plymouth,1040402,083804047235,Cooks Extra Dry 750ml,931310,12,2.0,72.0,144.0,Nov Month End
-Roseville,1040431,083804047235,Cooks Extra Dry 750ml,931310,12,1.0,72.0,72.0,Nov Month End
-St. Louis Park,1040442,083804047235,Cooks Extra Dry 750ml,931310,12,1.0,72.0,72.0,Nov Month End
-Stillwater,1040450,083804047235,Cooks Extra Dry 750ml,931310,12,1.0,72.0,72.0,Nov Month End
-Andover,1040328,084704091328,Korbel Brut 750ml,938679,12,2.0,127.97,255.94,Nov Month End
-Blaine,1040337,084704091328,Korbel Brut 750ml,938679,12,1.0,127.97,127.97,Nov Month End
-Cottage Grove,1040366,084704091328,Korbel Brut 750ml,938679,12,1.0,127.97,127.97,Nov Month End
-Minneapolis,1040377,084704091328,Korbel Brut 750ml,938679,12,1.0,127.97,127.97,Nov Month End
-Ramsey,1040410,084704091328,Korbel Brut 750ml,938679,12,2.0,127.97,255.94,Nov Month End
-Rosemount,1040420,084704091328,Korbel Brut 750ml,938679,12,1.0,127.97,127.97,Nov Month End
-St. Louis Park,1040442,084704091328,Korbel Brut 750ml,938679,12,1.0,127.97,127.97,Nov Month End
-Stillwater,1040450,084704091328,Korbel Brut 750ml,938679,12,3.0,127.97,383.91,Nov Month End
-Minneapolis,1040377,084704097979,Korbel Sweet Rose 750ml,938674,12,1.0,127.97,127.97,Nov Month End
-Blaine,1040337,086003001657,Woodbridge Pinot Grigio 1.5L,638586,6,1.0,56.0,56.0,Nov Month End
-St. Louis Park,1040442,086003001657,Woodbridge Pinot Grigio 1.5L,638586,6,1.0,56.0,56.0,Nov Month End
-Andover,1040323,086003251274,Meiomi Cabernet Sauvignon 750ml,994937,12,1.0,0.0,0.0,Nov Free Goods
-Blaine,1040332,086003255067,The Prisoner Red Blend 750ml,603441,12,1.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040351,086003255067,The Prisoner Red Blend 750ml,603441,12,1.0,0.0,0.0,Nov Free Goods
-Plymouth,1040397,086003255067,The Prisoner Red Blend 750ml,603441,12,1.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040442,086003255067,The Prisoner Red Blend 750ml,603441,12,1.0,400.0,400.0,Nov Month End
-Andover,1040328,086003258006,Saldo Zinfandel 750ml,628438,12,1.0,240.0,240.0,Nov Month End
-Bloomington,1040347,086003258006,Saldo Zinfandel 750ml,628438,12,1.0,240.0,240.0,Nov Month End
-Chanhassen,1040357,086003258006,Saldo Zinfandel 750ml,628438,12,1.0,240.0,240.0,Nov Month End
-Roseville,1040431,086003258006,Saldo Zinfandel 750ml,628438,12,1.0,240.0,240.0,Nov Month End
-Vadnais Heights,1040458,086003258006,Saldo Zinfandel 750ml,628438,12,1.0,240.0,240.0,Nov Month End
-Blaine,1040590,086003267107,High West Old Fashioned 750ml,979485,6,2.0,128.0,256.0,Southern Nov Month End
-Bloomington,1040611,086003267107,High West Old Fashioned 750ml,979485,6,3.0,128.0,384.0,Southern Nov Month End
-Chanhassen,1040591,086003267107,High West Old Fashioned 750ml,979485,6,6.0,128.0,768.0,Southern Nov Month End
-Cottage Grove,1040592,086003267107,High West Old Fashioned 750ml,979485,6,3.0,128.0,384.0,Southern Nov Month End
-Ramsey,1040610,086003267107,High West Old Fashioned 750ml,979485,6,1.0,128.0,128.0,Southern Nov Month End
-Rosemount,1040594,086003267107,High West Old Fashioned 750ml,979485,6,4.0,128.0,512.0,Southern Nov Month End
-Roseville,1040595,086003267107,High West Old Fashioned 750ml,979485,6,8.0,128.0,1024.0,Southern Nov Month End
-St. Louis Park,1040596,086003267107,High West Old Fashioned 750ml,979485,6,2.0,128.0,256.0,Southern Nov Month End
-Stillwater,1040597,086003267107,High West Old Fashioned 750ml,979485,6,1.0,128.0,128.0,Southern Nov Month End
-Vadnais Heights,1040598,086003267107,High West Old Fashioned 750ml,979485,6,1.0,128.0,128.0,Southern Nov Month End
-Woodbury,1040599,086003267107,High West Old Fashioned 750ml,979485,6,2.0,128.0,256.0,Southern Nov Month End
-Blaine,1040590,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Cottage Grove,1040592,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Minneapolis,1040593,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Osseo,1040609,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Ramsey,1040610,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Rosemount,1040594,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Roseville,1040595,086003267121,High West Manhattan 750ml,979489,6,2.0,128.0,256.0,Southern Nov Month End
-St. Louis Park,1040596,086003267121,High West Manhattan 750ml,979489,6,4.0,128.0,512.0,Southern Nov Month End
-Stillwater,1040597,086003267121,High West Manhattan 750ml,979489,6,1.0,128.0,128.0,Southern Nov Month End
-Cottage Grove,1040592,086003267190,High West Bourbon 1.75L,534415,6,1.0,232.14,232.14,Southern Nov Month End
-Blaine,1040332,086003813854,Woodbridge Cab Sauv 1.5L,87007,6,1.0,0.0,0.0,Nov Free Goods
-Cottage Grove,1040361,086003813854,Woodbridge Cab Sauv 1.5L,87007,6,3.0,0.0,0.0,Nov Free Goods
-Roseville,1040425,086003813854,Woodbridge Cab Sauv 1.5L,87007,6,1.0,0.0,0.0,Nov Free Goods
-Blaine,1040332,086003863866,Woodbridge Sauv Blanc 1.5L,638591,6,1.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040351,086003863866,Woodbridge Sauv Blanc 1.5L,638591,6,1.0,0.0,0.0,Nov Free Goods
-Minneapolis,1040371,086003863866,Woodbridge Sauv Blanc 1.5L,638591,6,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040463,086003863866,Woodbridge Sauv Blanc 1.5L,638591,6,1.0,0.0,0.0,Nov Free Goods
-Andover,1040323,086003873889,Woodbridge Chardonnay 1.5L,97438,6,1.0,0.0,0.0,Nov Free Goods
-Blaine,1040332,086003873889,Woodbridge Chardonnay 1.5L,97438,6,1.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040351,086003873889,Woodbridge Chardonnay 1.5L,97438,6,6.0,0.0,0.0,Nov Free Goods
-Cottage Grove,1040361,086003873889,Woodbridge Chardonnay 1.5L,97438,6,2.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040436,086003873889,Woodbridge Chardonnay 1.5L,97438,6,5.0,0.0,0.0,Nov Free Goods
-Blaine,1040337,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,2.0,56.0,112.0,Nov Month End
-Cottage Grove,1040366,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,1.0,56.0,56.0,Nov Month End
-Minneapolis,1040377,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,1.0,56.0,56.0,Nov Month End
-Plymouth,1040402,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,1.0,56.0,56.0,Nov Month End
-Rosemount,1040420,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,1.0,56.0,56.0,Nov Month End
-St. Louis Park,1040442,086003903920,Woodbridge Light Oak Chardonnay 1.5L,191263,6,1.0,56.0,56.0,Nov Month End
-Andover,1040589,088004071240,Svedka Citron Vodka 1.75L,531159,6,1.0,87.74,87.74,Southern Nov Month End
-Blaine,1040590,088004071240,Svedka Citron Vodka 1.75L,531159,6,10.0,87.74,877.4,Southern Nov Month End
-Chanhassen,1040591,088004071240,Svedka Citron Vodka 1.75L,531159,6,2.0,87.74,175.48,Southern Nov Month End
-Cottage Grove,1040592,088004071240,Svedka Citron Vodka 1.75L,531159,6,4.0,87.74,350.96,Southern Nov Month End
-Minneapolis,1040593,088004071240,Svedka Citron Vodka 1.75L,531159,6,6.0,87.74,526.44,Southern Nov Month End
-Roseville,1040595,088004071240,Svedka Citron Vodka 1.75L,531159,6,3.0,87.74,263.22,Southern Nov Month End
-St. Louis Park,1040596,088004071240,Svedka Citron Vodka 1.75L,531159,6,4.0,87.74,350.96,Southern Nov Month End
-Vadnais Heights,1040598,088004071240,Svedka Citron Vodka 1.75L,531159,6,1.0,87.74,87.74,Southern Nov Month End
-Woodbury,1040599,088004071240,Svedka Citron Vodka 1.75L,531159,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,088004071370,Svedka Vodka 100pf 1.75L,659137,6,4.0,87.74,350.96,Southern Nov Month End
-Blaine,1040590,088004071370,Svedka Vodka 100pf 1.75L,659137,6,6.0,87.74,526.44,Southern Nov Month End
-Bloomington,1040611,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Chanhassen,1040591,088004071370,Svedka Vodka 100pf 1.75L,659137,6,2.0,87.74,175.48,Southern Nov Month End
-Cottage Grove,1040592,088004071370,Svedka Vodka 100pf 1.75L,659137,6,4.0,87.74,350.96,Southern Nov Month End
-Minneapolis,1040593,088004071370,Svedka Vodka 100pf 1.75L,659137,6,6.0,87.74,526.44,Southern Nov Month End
-Minnetonka,1040614,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Osseo,1040609,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Plymouth,1040613,088004071370,Svedka Vodka 100pf 1.75L,659137,6,2.0,87.74,175.48,Southern Nov Month End
-Ramsey,1040610,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Rosemount,1040594,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Roseville,1040595,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-St. Louis Park,1040596,088004071370,Svedka Vodka 100pf 1.75L,659137,6,4.0,87.74,350.96,Southern Nov Month End
-Stillwater,1040597,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,Southern Nov Month End
-Vadnais Heights,1040598,088004071370,Svedka Vodka 100pf 1.75L,659137,6,4.0,87.74,350.96,Southern Nov Month End
-Woodbury,1040599,088004071370,Svedka Vodka 100pf 1.75L,659137,6,7.0,87.74,614.18,Southern Nov Month End
-Blaine,1040590,088004071851,Svedka Blackberry Vodka 1.75L,666382,6,1.0,87.74,87.74,Southern Nov Month End
-Bloomington,1040611,088004071851,Svedka Blackberry Vodka 1.75L,666382,6,1.0,87.74,87.74,Southern Nov Month End
-Minneapolis,1040593,088004071851,Svedka Blackberry Vodka 1.75L,666382,6,10.0,87.74,877.4,Southern Nov Month End
-Rosemount,1040594,088004071851,Svedka Blackberry Vodka 1.75L,666382,6,1.0,87.74,87.74,Southern Nov Month End
-Roseville,1040595,088004071851,Svedka Blackberry Vodka 1.75L,666382,6,1.0,87.74,87.74,Southern Nov Month End
-Blaine,1040590,088004071929,Svedka Vanilla Vodka 1.75L,666597,6,4.0,87.74,350.96,Southern Nov Month End
-Minneapolis,1040593,088004071929,Svedka Vanilla Vodka 1.75L,666597,6,20.0,87.74,1754.8,Southern Nov Month End
-Ramsey,1040610,088004071929,Svedka Vanilla Vodka 1.75L,666597,6,1.0,87.74,87.74,Southern Nov Month End
-Roseville,1040595,088004071929,Svedka Vanilla Vodka 1.75L,666597,6,5.0,87.74,438.7,Southern Nov Month End
-St. Louis Park,1040596,088004071929,Svedka Vanilla Vodka 1.75L,666597,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,088004072063,Svedka Strawberry Vodka 1.75L,666352,6,1.0,87.74,87.74,Southern Nov Month End
-Blaine,1040590,088004072063,Svedka Strawberry Vodka 1.75L,666352,6,1.0,87.74,87.74,Southern Nov Month End
-Minneapolis,1040593,088004072063,Svedka Strawberry Vodka 1.75L,666352,6,20.0,87.74,1754.8,Southern Nov Month End
-Minneapolis,1040593,088004072179,Svedka Banana Vodka 1.75L,666602,6,2.0,87.74,175.48,Southern Nov Month End
-Andover,1040589,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Blaine,1040590,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,4.0,87.74,350.96,Southern Nov Month End
-Bloomington,1040611,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Cottage Grove,1040592,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Minneapolis,1040593,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,6.0,87.74,526.44,Southern Nov Month End
-Osseo,1040609,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Plymouth,1040613,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,3.0,87.74,263.22,Southern Nov Month End
-Ramsey,1040610,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Rosemount,1040594,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,3.0,87.74,263.22,Southern Nov Month End
-Roseville,1040595,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,3.0,87.74,263.22,Southern Nov Month End
-St. Louis Park,1040596,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,3.0,87.74,263.22,Southern Nov Month End
-Stillwater,1040597,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Vadnais Heights,1040598,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,2.0,87.74,175.48,Southern Nov Month End
-Woodbury,1040599,088004083441,Svedka Pineapple Vodka 1.75L,700246,6,3.0,87.74,263.22,Southern Nov Month End
-Ramsey,1040406,088415780557,Simi Sonoma Cabernet Sauvignon 750ml,636500,12,1.0,0.0,0.0,Nov Free Goods
-Rosemount,1040420,088415780557,Simi Sonoma Cabernet Sauvignon 750ml,636500,12,1.0,160.0,160.0,Nov Month End
-Roseville,1040431,088415780557,Simi Sonoma Cabernet Sauvignon 750ml,636500,12,1.0,160.0,160.0,Nov Month End
-St. Louis Park,1040442,088415780557,Simi Sonoma Cabernet Sauvignon 750ml,636500,12,1.0,160.0,160.0,Nov Month End
-Andover,1040328,088415784050,Simi Sonoma Chardonnay 750ml,644494,12,2.0,128.0,256.0,Nov Month End
-Chanhassen,1040357,088415784050,Simi Sonoma Chardonnay 750ml,644494,12,1.0,128.0,128.0,Nov Month End
-St. Louis Park,1040442,088415784050,Simi Sonoma Chardonnay 750ml,644494,12,1.0,128.0,128.0,Nov Month End
-Stillwater,1040450,088415784050,Simi Sonoma Chardonnay 750ml,644494,12,1.0,128.0,128.0,Nov Month End
-Woodbury,1040468,088415784050,Simi Sonoma Chardonnay 750ml,644494,12,1.0,128.0,128.0,Nov Month End
-Andover,1040589,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Blaine,1040590,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Osseo,1040609,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Plymouth,1040613,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Rosemount,1040594,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-St. Louis Park,1040596,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Stillwater,1040597,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Woodbury,1040599,089540448978,Malibu Rum Liter,33451,12,1.0,183.48,183.48,Southern Nov Month End
-Andover,1040600,089540449326,Malibu Rum 1.75L,136168,6,1.0,0.0,0.0,Southern Nov Free Goods
-Blaine,1040601,089540449326,Malibu Rum 1.75L,136168,6,5.0,0.0,0.0,Southern Nov Free Goods
-Cottage Grove,1040603,089540449326,Malibu Rum 1.75L,136168,6,1.0,0.0,0.0,Southern Nov Free Goods
-Minneapolis,1040604,089540449326,Malibu Rum 1.75L,136168,6,1.0,0.0,0.0,Southern Nov Free Goods
-Rosemount,1040605,089540449326,Malibu Rum 1.75L,136168,6,1.0,0.0,0.0,Southern Nov Free Goods
-Roseville,1040595,089540449326,Malibu Rum 1.75L,136168,6,1.0,93.3,93.3,Southern Nov Month End
-Stillwater,1040597,089540449326,Malibu Rum 1.75L,136168,6,1.0,93.3,93.3,Southern Nov Month End
-Minneapolis,1040593,089540463124,Malibu Pineapple Rum Liter,68331,12,1.0,183.48,183.48,Southern Nov Month End
-Andover,1040589,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Bloomington,1040611,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Cottage Grove,1040592,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Minneapolis,1040593,089540466446,Malibu Rum Traveler,33452,12,2.0,165.4,330.8,Southern Nov Month End
-Minnetonka,1040614,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Ramsey,1040610,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Rosemount,1040594,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Roseville,1040595,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-St. Louis Park,1040596,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Stillwater,1040597,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Woodbury,1040599,089540466446,Malibu Rum Traveler,33452,12,1.0,165.4,165.4,Southern Nov Month End
-Minneapolis,1040593,089540520155,Malibu Black Rum 1.75L,910775,6,1.0,93.3,93.3,Southern Nov Month End
-Minneapolis,1040593,089540536538,Malibu Pink Rum 1.75L,683792,6,2.0,93.3,186.6,Southern Nov Month End
-Roseville,1040595,089540536538,Malibu Pink Rum 1.75L,683792,6,1.0,93.3,93.3,Southern Nov Month End
-Vadnais Heights,1040598,089540536538,Malibu Pink Rum 1.75L,683792,6,1.0,93.3,93.3,Southern Nov Month End
-Minneapolis,1040593,089540540115,Malibu Rum Strawberry Liter,958175,12,1.0,183.48,183.48,Southern Nov Month End
-Rosemount,1040594,094922381736,High West Campfire Whiskey 750ml,443188,6,1.0,252.0,252.0,Southern Nov Month End
-Blaine,1040590,094922868176,High West Rendezvous Rye 750ml,316367,6,1.0,252.0,252.0,Southern Nov Month End
-Ramsey,1040610,094922868176,High West Rendezvous Rye 750ml,316367,6,1.0,252.0,252.0,Southern Nov Month End
-Vadnais Heights,1040598,094922868176,High West Rendezvous Rye 750ml,316367,6,1.0,252.0,252.0,Southern Nov Month End
-Andover,1040589,617768111055,Svedka Vodka 50ml,669024,120,1.0,80.0,80.0,Southern Nov Month End
-Chanhassen,1040591,617768111055,Svedka Vodka 50ml,669024,120,1.0,80.0,80.0,Southern Nov Month End
-Cottage Grove,1040603,617768111055,Svedka Vodka 50ml,669024,120,1.0,0.0,0.0,Southern Nov Free Goods
-Osseo,1040612,617768111055,Svedka Vodka 50ml,669024,120,1.0,0.0,0.0,Southern Nov Free Goods
-Ramsey,1040617,617768111055,Svedka Vodka 50ml,669024,120,1.0,0.0,0.0,Southern Nov Free Goods
-Rosemount,1040605,617768111055,Svedka Vodka 50ml,669024,120,1.0,0.0,0.0,Southern Nov Free Goods
-Woodbury,1040618,617768111055,Svedka Vodka 50ml,669024,120,1.0,0.0,0.0,Southern Nov Free Goods
-Andover,1040589,617768111178,Svedka Vodka 1.75L,656185,6,120.0,87.74,10528.78,Southern Nov Month End
-Blaine,1040590,617768111178,Svedka Vodka 1.75L,656185,6,180.0,87.74,15793.16,Southern Nov Month End
-Bloomington,1040611,617768111178,Svedka Vodka 1.75L,656185,6,40.0,87.74,3509.59,Southern Nov Month End
-Chanhassen,1040591,617768111178,Svedka Vodka 1.75L,656185,6,64.0,87.74,5615.35,Southern Nov Month End
-Cottage Grove,1040592,617768111178,Svedka Vodka 1.75L,656185,6,79.0,87.74,6931.44,Southern Nov Month End
-Minneapolis,1040593,617768111178,Svedka Vodka 1.75L,656185,6,170.0,87.74,14915.77,Southern Nov Month End
-Minnetonka,1040614,617768111178,Svedka Vodka 1.75L,656185,6,10.0,87.74,877.4,Southern Nov Month End
-Osseo,1040609,617768111178,Svedka Vodka 1.75L,656185,6,80.0,87.74,7019.18,Southern Nov Month End
-Plymouth,1040613,617768111178,Svedka Vodka 1.75L,656185,6,50.0,87.74,4386.99,Southern Nov Month End
-Ramsey,1040610,617768111178,Svedka Vodka 1.75L,656185,6,35.0,87.74,3070.89,Southern Nov Month End
-Rosemount,1040594,617768111178,Svedka Vodka 1.75L,656185,6,95.0,87.74,8335.28,Southern Nov Month End
-Roseville,1040595,617768111178,Svedka Vodka 1.75L,656185,6,50.0,87.74,4386.99,Southern Nov Month End
-St. Louis Park,1040596,617768111178,Svedka Vodka 1.75L,656185,6,75.0,87.74,6580.49,Southern Nov Month End
-Stillwater,1040597,617768111178,Svedka Vodka 1.75L,656185,6,65.0,87.74,5703.09,Southern Nov Month End
-Vadnais Heights,1040598,617768111178,Svedka Vodka 1.75L,656185,6,50.0,87.74,4386.99,Southern Nov Month End
-Woodbury,1040599,617768111178,Svedka Vodka 1.75L,656185,6,50.0,87.74,4386.99,Southern Nov Month End
-Bloomington,1040615,617768112007,Svedka Vodka 200ml,000690828,48,1.0,0.0,0.0,Southern Nov Free Goods
-Andover,1040600,617768113752,Svedka Vodka 375ml,649729,24,1.0,0.0,0.0,Southern Nov Free Goods
-Cottage Grove,1040603,617768113752,Svedka Vodka 375ml,649729,24,1.0,0.0,0.0,Southern Nov Free Goods
-Minnetonka,1040616,617768113752,Svedka Vodka 375ml,649729,24,1.0,0.0,0.0,Southern Nov Free Goods
-Roseville,1040606,617768113752,Svedka Vodka 375ml,649729,24,1.0,0.0,0.0,Southern Nov Free Goods
-Andover,1040600,617768121757,Svedka Vodka Traveler,683121,12,2.0,0.0,0.0,Southern Nov Free Goods
-Blaine,1040601,617768121757,Svedka Vodka Traveler,683121,12,2.0,0.0,0.0,Southern Nov Free Goods
-Bloomington,1040615,617768121757,Svedka Vodka Traveler,683121,12,1.0,0.0,0.0,Southern Nov Free Goods
-Minneapolis,1040604,617768121757,Svedka Vodka Traveler,683121,12,1.0,0.0,0.0,Southern Nov Free Goods
-Minnetonka,1040614,617768121757,Svedka Vodka Traveler,683121,12,1.0,99.0,99.0,Southern Nov Month End
-Rosemount,1040594,617768121757,Svedka Vodka Traveler,683121,12,1.0,99.0,99.0,Southern Nov Month End
-Roseville,1040595,617768121757,Svedka Vodka Traveler,683121,12,2.0,99.0,198.0,Southern Nov Month End
-Minneapolis,1040593,617768122174,Svedka Clementine Vodka 1.75L,666600,6,3.0,87.74,263.22,Southern Nov Month End
-St. Louis Park,1040596,617768122174,Svedka Clementine Vodka 1.75L,666600,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,617768124178,Svedka Raspberry Vodka 1.75L,669447,6,2.0,87.74,175.48,Southern Nov Month End
-Blaine,1040590,617768124178,Svedka Raspberry Vodka 1.75L,669447,6,1.0,87.74,87.74,Southern Nov Month End
-Minneapolis,1040593,617768124178,Svedka Raspberry Vodka 1.75L,669447,6,11.0,87.74,965.14,Southern Nov Month End
-Roseville,1040595,617768124178,Svedka Raspberry Vodka 1.75L,669447,6,1.0,87.74,87.74,Southern Nov Month End
-Woodbury,1040599,617768124178,Svedka Raspberry Vodka 1.75L,669447,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,6.0,87.74,526.44,Southern Nov Month End
-Bloomington,1040611,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,4.0,87.74,350.96,Southern Nov Month End
-Minneapolis,1040593,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,10.0,87.74,877.4,Southern Nov Month End
-Minnetonka,1040614,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,1.0,87.74,87.74,Southern Nov Month End
-Rosemount,1040594,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,1.0,87.74,87.74,Southern Nov Month End
-Roseville,1040595,617768141175,Svedka Strawberry Lemonade Vod 1.75L,532607,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Blaine,1040590,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,2.0,87.74,175.48,Southern Nov Month End
-Bloomington,1040611,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Chanhassen,1040591,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,2.0,87.74,175.48,Southern Nov Month End
-Cottage Grove,1040592,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Minneapolis,1040593,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,9.0,87.74,789.66,Southern Nov Month End
-Osseo,1040609,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,2.0,87.74,175.48,Southern Nov Month End
-Plymouth,1040613,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Ramsey,1040610,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,2.0,87.74,175.48,Southern Nov Month End
-Rosemount,1040594,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Roseville,1040595,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,2.0,87.74,175.48,Southern Nov Month End
-St. Louis Park,1040596,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Woodbury,1040599,617768151174,Svedka Mango Pineapple Vodka 1.75L,354692,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,617768171172,Svedka Peach Vodka 1.75L,666598,6,2.0,87.74,175.48,Southern Nov Month End
-Cottage Grove,1040592,617768171172,Svedka Peach Vodka 1.75L,666598,6,3.0,87.74,263.22,Southern Nov Month End
-Minneapolis,1040593,617768171172,Svedka Peach Vodka 1.75L,666598,6,3.0,87.74,263.22,Southern Nov Month End
-Vadnais Heights,1040598,617768171172,Svedka Peach Vodka 1.75L,666598,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040589,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,3.0,87.74,263.22,Southern Nov Month End
-Bloomington,1040611,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,1.0,87.74,87.74,Southern Nov Month End
-Chanhassen,1040591,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,3.0,87.74,263.22,Southern Nov Month End
-Minneapolis,1040593,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,20.0,87.74,1754.8,Southern Nov Month End
-Minnetonka,1040614,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,1.0,87.74,87.74,Southern Nov Month End
-Plymouth,1040613,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,1.0,87.74,87.74,Southern Nov Month End
-Rosemount,1040594,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,2.0,87.74,175.48,Southern Nov Month End
-St. Louis Park,1040596,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,3.0,87.74,263.22,Southern Nov Month End
-Stillwater,1040597,617768201176,Svedka Blue Raspberry Vodka 1.75L,528766,6,1.0,87.74,87.74,Southern Nov Month End
-Minneapolis,1040593,617768291177,Svedka Cherry Limeade 1.75L,991564,6,21.0,87.74,1842.54,Southern Nov Month End
-Roseville,1040595,617768291177,Svedka Cherry Limeade 1.75L,991564,6,1.0,87.74,87.74,Southern Nov Month End
-Woodbury,1040599,617768291177,Svedka Cherry Limeade 1.75L,991564,6,1.0,87.74,87.74,Southern Nov Month End
-Andover,1040328,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,12.0,128.4,1540.8,Nov Month End
-Blaine,1040337,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,1.0,128.4,128.4,Nov Month End
-Bloomington,1040347,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,9.0,128.4,1155.6,Nov Month End
-Chanhassen,1040357,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,3.0,128.4,385.2,Nov Month End
-Cottage Grove,1040366,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,5.0,128.4,642.0,Nov Month End
-Minneapolis,1040377,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,12.0,128.4,1540.8,Nov Month End
-Minnetonka,1040384,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,9.0,128.4,1155.6,Nov Month End
-Osseo,1040392,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,2.0,128.4,256.8,Nov Month End
-Plymouth,1040402,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,4.0,128.4,513.6,Nov Month End
-Ramsey,1040410,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,1.0,128.4,128.4,Nov Month End
-Rosemount,1040420,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,35.0,128.4,4494.0,Nov Month End
-Roseville,1040431,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,15.0,128.4,1926.0,Nov Month End
-St. Louis Park,1040442,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,53.0,128.4,6805.2,Nov Month End
-Stillwater,1040450,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,9.0,128.4,1155.6,Nov Month End
-Vadnais Heights,1040458,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,4.0,128.4,513.6,Nov Month End
-Woodbury,1040468,689352009611,Kim Crawford Sauvignon Blanc 750ml,14580,12,13.0,128.4,1669.2,Nov Month End
-Woodbury,1040468,689352010082,Kim Crawford Sauvignon Blanc Illuminate 750ml,625292,12,2.0,128.4,256.8,Nov Month End
-Andover,1040328,689352010310,Kim Crawford Pinot Grigio 750ml,669300,12,1.0,128.4,128.4,Nov Month End
-Blaine,1040337,689352010310,Kim Crawford Pinot Grigio 750ml,669300,12,1.0,128.4,128.4,Nov Month End
-Blaine,1040332,727760501638,Mionetto Prosecco Brut 750ml,547075,12,1.0,0.0,0.0,Nov Free Goods
-Bloomington,1040342,727760501638,Mionetto Prosecco Brut 750ml,547075,12,1.0,0.0,0.0,Nov Free Goods
-Minneapolis,1040371,727760501638,Mionetto Prosecco Brut 750ml,547075,12,6.0,0.0,0.0,Nov Free Goods
-Plymouth,1040397,727760501638,Mionetto Prosecco Brut 750ml,547075,12,1.0,0.0,0.0,Nov Free Goods
-Rosemount,1040414,727760501638,Mionetto Prosecco Brut 750ml,547075,12,2.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040436,727760501638,Mionetto Prosecco Brut 750ml,547075,12,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040463,727760501638,Mionetto Prosecco Brut 750ml,547075,12,2.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040357,733952097025,Justin Sauvignon Blanc 750ml,683072,12,1.0,135.0,135.0,Nov Month End
-Plymouth,1040397,733952097025,Justin Sauvignon Blanc 750ml,683072,12,0.5,0.0,0.0,Nov Free Goods
-Roseville,1040431,733952097025,Justin Sauvignon Blanc 750ml,683072,12,1.0,135.0,135.0,Nov Month End
-Roseville,1040425,733952997103,Justin Cabernet Sauvignon 750ml,661189,12,1.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040442,733952997103,Justin Cabernet Sauvignon 750ml,661189,12,1.0,225.0,225.0,Nov Month End
-Woodbury,1040468,733952997103,Justin Cabernet Sauvignon 750ml,661189,12,2.0,225.0,450.0,Nov Month End
-Blaine,1040337,742651107195,Ferrari Carano Chardonnay 750ml,000691200,12,1.0,168.0,168.0,Nov Month End
-Chanhassen,1040357,742651107195,Ferrari Carano Chardonnay 750ml,000691200,12,1.0,168.0,168.0,Nov Month End
-Minnetonka,1040384,742651107195,Ferrari Carano Chardonnay 750ml,000691200,12,2.0,168.0,336.0,Nov Month End
-Roseville,1040431,742651107195,Ferrari Carano Chardonnay 750ml,000691200,12,1.0,168.0,168.0,Nov Month End
-Woodbury,1040468,742651107195,Ferrari Carano Chardonnay 750ml,000691200,12,2.0,168.0,336.0,Nov Month End
-Chanhassen,1040357,742651123102,Ferrari Carano Fume Blanc 750ml,000667576,12,5.0,120.0,600.0,Nov Month End
-Minnetonka,1040384,742651123102,Ferrari Carano Fume Blanc 750ml,000667576,12,1.0,120.0,120.0,Nov Month End
-Rosemount,1040420,742651123102,Ferrari Carano Fume Blanc 750ml,000667576,12,1.0,120.0,120.0,Nov Month End
-St. Louis Park,1040442,742651123102,Ferrari Carano Fume Blanc 750ml,000667576,12,5.0,120.0,600.0,Nov Month End
-Minnetonka,1040384,742651184295,Ferrari Carano Siena 750ml,000682929,12,1.0,184.0,184.0,Nov Month End
-Rosemount,1040420,742651184295,Ferrari Carano Siena 750ml,000682929,12,1.0,184.0,184.0,Nov Month End
-St. Louis Park,1040442,742651184295,Ferrari Carano Siena 750ml,000682929,12,1.0,184.0,184.0,Nov Month End
-Woodbury,1040468,742651184295,Ferrari Carano Siena 750ml,000682929,12,1.0,184.0,184.0,Nov Month End
-Chanhassen,1040357,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,1.0,152.0,152.0,Nov Month End
-Minneapolis,1040377,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,1.0,152.0,152.0,Nov Month End
-Plymouth,1040402,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,1.0,152.0,152.0,Nov Month End
-Rosemount,1040420,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,1.0,152.0,152.0,Nov Month End
-St. Louis Park,1040442,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,2.0,152.0,304.0,Nov Month End
-Woodbury,1040468,812147020083,Bertrand Cote des Roses Rose 750ml,645491,12,1.0,152.0,152.0,Nov Month End
-Rosemount,1040420,816136025349,Avaline Rose 750ml,665428,12,1.0,176.0,176.0,Nov Month End
-St. Louis Park,1040436,816136025363,Avaline White 750ml,665432,12,1.0,0.0,0.0,Nov Free Goods
-Rosemount,1040414,816136025370,Avaline Red 750ml,665425,12,1.0,0.0,0.0,Nov Free Goods
-Blaine,1040337,816253012505,Freixenet Still Pinot Grigio 750ml,618750,12,1.0,103.93,103.93,Nov Month End
-Roseville,1040431,816253012505,Freixenet Still Pinot Grigio 750ml,618750,12,1.0,103.93,103.93,Nov Month End
-Stillwater,1040450,816253012505,Freixenet Still Pinot Grigio 750ml,618750,12,1.0,103.93,103.93,Nov Month End
-Andover,1040589,840202288017,Jameson Irish Whiskey Reserve Distiller Batch 750ml,702240,6,1.0,231.0,231.0,Southern Nov Month End
-Rosemount,1040420,850032189132,Avaline Pinot Noir 750ml,665422,12,1.0,216.0,216.0,Nov Month End
-Andover,1040589,850047003003,Angel's Envy Bourbon 750ml,570898,12,2.0,327.79,655.58,Southern Nov Month End
-Blaine,1040590,850047003003,Angel's Envy Bourbon 750ml,570898,12,1.0,327.79,327.79,Southern Nov Month End
-Chanhassen,1040591,850047003003,Angel's Envy Bourbon 750ml,570898,12,1.0,327.79,327.79,Southern Nov Month End
-Cottage Grove,1040592,850047003003,Angel's Envy Bourbon 750ml,570898,12,1.0,327.79,327.79,Southern Nov Month End
-Minneapolis,1040593,850047003003,Angel's Envy Bourbon 750ml,570898,12,1.0,327.79,327.79,Southern Nov Month End
-Rosemount,1040594,850047003003,Angel's Envy Bourbon 750ml,570898,12,7.0,327.79,2294.53,Southern Nov Month End
-Roseville,1040595,850047003003,Angel's Envy Bourbon 750ml,570898,12,2.0,327.79,655.58,Southern Nov Month End
-St. Louis Park,1040596,850047003003,Angel's Envy Bourbon 750ml,570898,12,4.0,327.79,1311.16,Southern Nov Month End
-Stillwater,1040597,850047003003,Angel's Envy Bourbon 750ml,570898,12,2.0,327.79,655.58,Southern Nov Month End
-Vadnais Heights,1040598,850047003003,Angel's Envy Bourbon 750ml,570898,12,1.0,327.79,327.79,Southern Nov Month End
-Woodbury,1040599,850047003003,Angel's Envy Bourbon 750ml,570898,12,4.0,327.79,1311.16,Southern Nov Month End
-Roseville,1040431,853868006024,Banshee Pinot Noir 750ml,654626,12,1.0,168.0,168.0,Nov Month End
-St. Louis Park,1040442,853868006024,Banshee Pinot Noir 750ml,654626,12,3.0,168.0,504.0,Nov Month End
-Woodbury,1040468,853868006024,Banshee Pinot Noir 750ml,654626,12,1.0,168.0,168.0,Nov Month End
-Blaine,1040337,853868006345,Banshee Paso Cab 750ml,681159,12,1.0,168.0,168.0,Nov Month End
-St. Louis Park,1040442,853868006345,Banshee Paso Cab 750ml,681159,12,1.0,168.0,168.0,Nov Month End
-Vadnais Heights,1040458,853868006345,Banshee Paso Cab 750ml,681159,12,1.0,168.0,168.0,Nov Month End
-Woodbury,1040468,853868006345,Banshee Paso Cab 750ml,681159,12,1.0,168.0,168.0,Nov Month End
-Cottage Grove,1040592,854396005008,High West Double Rye 750ml,443185,6,2.0,128.0,256.0,Southern Nov Month End
-Minneapolis,1040593,854396005008,High West Double Rye 750ml,443185,6,2.0,128.0,256.0,Southern Nov Month End
-Rosemount,1040594,854396005008,High West Double Rye 750ml,443185,6,2.0,128.0,256.0,Southern Nov Month End
-Roseville,1040595,854396005008,High West Double Rye 750ml,443185,6,2.0,128.0,256.0,Southern Nov Month End
-Blaine,1040590,854396005190,High West Midwinter Nights Dram 750ml,470410,6,3.0,525.0,1575.0,Southern Nov Month End
-Chanhassen,1040591,854396005190,High West Midwinter Nights Dram 750ml,470410,6,1.0,525.0,525.0,Southern Nov Month End
-Cottage Grove,1040592,854396005190,High West Midwinter Nights Dram 750ml,470410,6,1.0,525.0,525.0,Southern Nov Month End
-Roseville,1040595,854396005190,High West Midwinter Nights Dram 750ml,470410,6,3.0,525.0,1575.0,Southern Nov Month End
-St. Louis Park,1040596,854396005190,High West Midwinter Nights Dram 750ml,470410,6,4.0,525.0,2100.0,Southern Nov Month End
-Stillwater,1040597,854396005190,High West Midwinter Nights Dram 750ml,470410,6,1.0,525.0,525.0,Southern Nov Month End
-Vadnais Heights,1040598,854396005190,High West Midwinter Nights Dram 750ml,470410,6,1.0,525.0,525.0,Southern Nov Month End
-Woodbury,1040599,854396005190,High West Midwinter Nights Dram 750ml,470410,6,1.0,525.0,525.0,Southern Nov Month End
-Andover,1040600,854396005220,High West Bourbon 750ml,548278,6,2.0,0.0,0.0,Southern Nov Free Goods
-Blaine,1040601,854396005220,High West Bourbon 750ml,548278,6,3.0,0.0,0.0,Southern Nov Free Goods
-Chanhassen,1040602,854396005220,High West Bourbon 750ml,548278,6,1.0,0.0,0.0,Southern Nov Free Goods
-Cottage Grove,1040603,854396005220,High West Bourbon 750ml,548278,6,1.0,0.0,0.0,Southern Nov Free Goods
-Minneapolis,1040604,854396005220,High West Bourbon 750ml,548278,6,2.0,0.0,0.0,Southern Nov Free Goods
-Rosemount,1040605,854396005220,High West Bourbon 750ml,548278,6,3.0,0.0,0.0,Southern Nov Free Goods
-Roseville,1040606,854396005220,High West Bourbon 750ml,548278,6,5.0,0.0,0.0,Southern Nov Free Goods
-St. Louis Park,1040607,854396005220,High West Bourbon 750ml,548278,6,6.0,0.0,0.0,Southern Nov Free Goods
-Vadnais Heights,1040608,854396005220,High West Bourbon 750ml,548278,6,1.0,0.0,0.0,Southern Nov Free Goods
-Andover,1040323,855165005076,Meiomi Pinot Noir 750ml,651303,12,1.0,0.0,0.0,Nov Free Goods
-Rosemount,1040414,855165005076,Meiomi Pinot Noir 750ml,651303,12,3.0,0.0,0.0,Nov Free Goods
-Roseville,1040425,855165005076,Meiomi Pinot Noir 750ml,651303,12,2.0,0.0,0.0,Nov Free Goods
-St. Louis Park,1040436,855165005076,Meiomi Pinot Noir 750ml,651303,12,2.0,0.0,0.0,Nov Free Goods
-Chanhassen,1040351,870661008161,Oyster Bay Pinot Gris 750ml,907369,12,1.0,0.0,0.0,Nov Free Goods
-Plymouth,1040397,870661008161,Oyster Bay Pinot Gris 750ml,907369,12,1.0,0.0,0.0,Nov Free Goods
-Roseville,1040425,870661008161,Oyster Bay Pinot Gris 750ml,907369,12,1.0,0.0,0.0,Nov Free Goods
-Woodbury,1040463,870661008161,Oyster Bay Pinot Gris 750ml,907369,12,1.0,0.0,0.0,Nov Free Goods
+Plymouth,1040718,080432115763,Glenlivet Caribbean Reserve 750ml,963700,6,1.0,181.58,0.0,
+Rosemount,1040723,080432401620,Seagrams Lime Gin Liter,78815,12,1.0,112.44,112.44,
+Rosemount,1040723,080480007379,St Germain Elderflower Liqueur 750ml,175921,6,1.0,131.14,131.14,
+Stillwater,1040738,080480007379,St Germain Elderflower Liqueur 750ml,175921,6,1.0,131.14,131.14,
+Stillwater,1040738,080480015305,Bacardi Superior Light Rum Liter,28728,12,1.0,143.37,143.37,
+Rosemount,1040723,080480280000,Grey Goose Vodka 1.75L,79019,6,2.0,215.96,431.92,
+Rosemount,1040723,080480301002,Bombay Sapphire Gin 1.75L,11290,6,1.0,172.5,172.5,
+Plymouth,1040718,080660010113,99 Butterscotch 50ml,381071,120,1.0,72.1,72.1,
+Minnetonka,1040712,080660010700,99 Pineapples 50ml,395103,120,1.0,72.1,72.1,
+Rosemount,1040723,080660010700,99 Pineapples 50ml,395103,120,1.0,72.1,72.1,
+Minnetonka,1040712,080660620992,99 Bananas 50ml,24031,120,1.0,72.1,72.1,
+Rosemount,1040723,080686001102,Jim Beam Bourbon 1.75L,974463,6,1.0,149.9,149.9,
+Stillwater,1040738,080686001102,Jim Beam Bourbon 1.75L,974463,6,2.0,149.9,299.8,
+Minnetonka,1040712,080686009269,Suntory -196 Vodka Cocktail Variety Pack 8pk 12oz can,648939,3,1.0,45.0,45.0,
+Rosemount,1040723,080686012580,On The Rocks Variety Pack 8pk 12oz can,690386,3,1.0,49.45,49.45,
+Stillwater,1040738,080686016762,Knob Creek Bourbon 750ml,986040,6,1.0,152.98,152.98,
+Plymouth,1040718,080686016793,Knob Creek Smoked Maple 750ml,985824,6,1.0,152.98,152.98,
+Rosemount,1040723,080686016793,Knob Creek Smoked Maple 750ml,985824,6,1.0,152.98,152.98,
+Stillwater,1040738,080686310143,Dekuyper Triple Sec Liter,905299,12,1.0,65.75,65.75,
+Plymouth,1040770,080686339403,Dekuyper C D Menthe Dark 750ml,233644,12,1.0,97.0,97.0,Store Request
+Rosemount,1040723,080686958031,Suntory Roku Gin 750ml,923376,6,1.0,119.55,119.55,
+Rosemount,1040973,081308001326,Cupcake Prosecco 750ml,301166,12,1.0,92.0,92.0,
+Plymouth,1040955,081308003337,Chloe Pinot Grigio 750ml,351385,12,1.0,84.0,84.0,
+Rosemount,1040973,081308003337,Chloe Pinot Grigio 750ml,351385,12,1.0,84.0,84.0,
+Stillwater,1041023,081308011011,Chloe Sauvignon Blanc 750ml,956817,12,1.0,84.0,84.0,Store Request
+Stillwater,1040738,083089660174,Jagermeister 1.75L,40495,6,1.0,180.0,180.0,
+Stillwater,1041020,083120003021,Franzia Moscato 5L Box,664292,4,1.0,56.0,56.0,
+Plymouth,1040955,083120011255,Franzia Bold and Jammy Cab 5L Box,968475,4,1.0,56.0,56.0,
+Stillwater,1041020,083120100393,Franzia Pinot Grigio 5L Box,664272,4,1.0,56.0,56.0,
+Stillwater,1041020,083120101895,Franzia Cab Sauv 5L Box,664276,4,1.0,56.0,56.0,
+Minnetonka,1040937,083120102090,Franzia Chardonnay 5L Box,664270,4,1.0,56.0,56.0,
+Plymouth,1040955,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
+Plymouth,1040955,083120103691,Franzia Sunset Blush 5L Box,664304,4,1.0,47.27,47.27,
+Stillwater,1040738,083120957270,Tribuno Sweet Vermouth 750ml,422226,12,1.0,63.96,63.96,
+Rosemount,1040723,085246139417,Maker's Mark Bourbon 1.75L,9997,6,2.0,242.68,485.36,
+Stillwater,1040738,085246139417,Maker's Mark Bourbon 1.75L,9997,6,1.0,242.68,242.68,
+Stillwater,1040738,085246139431,Maker's Mark Bourbon 750ml,9999,12,1.0,251.67,251.67,
+Stillwater,1041016,086003001657,Woodbridge Pinot Grigio 1.5L,638586,6,1.0,56.0,56.0,Nov Month End
+Rosemount,1040723,086003272002,Mi Campo Tequila Reposado Liter,921562,6,1.0,120.0,120.0,
+Rosemount,1040723,086003272026,Mi Campo Tequila Blanco Liter,921561,6,1.0,108.0,108.0,
+Rosemount,1040968,086003873889,Woodbridge Chardonnay 1.5L,97438,6,1.0,56.0,56.0,Nov Month End
+Rosemount,1040723,086036815474,Christian Brothers Brandy 1.75L,570738,6,2.0,88.68,177.36,
+Stillwater,1040738,086036815474,Christian Brothers Brandy 1.75L,570738,6,1.0,88.68,88.68,
+Minnetonka,1040712,088004023850,99 Root Beer 50ml,442556,120,1.0,72.1,72.1,
+Rosemount,1040723,088004023850,99 Root Beer 50ml,442556,120,1.0,72.1,72.1,
+Plymouth,1040718,088004039653,99 Strawberries Schnapps 50ml,969875,120,1.0,72.1,72.1,
+Rosemount,1040723,088004039653,99 Strawberries Schnapps 50ml,969875,120,1.0,72.1,72.1,
+Rosemount,1040973,088586001895,14 Hands Cabernet Sauvignon 750ml,578950,12,1.0,72.0,72.0,
+Rosemount,1040973,088586003431,Columbia Crest H3 Merlot 750ml,636586,12,1.0,104.0,104.0,
+Stillwater,1040738,096749000067,Elijah Craig BBN Small Batch 94 750ml,409268,12,1.0,222.75,222.75,
+Stillwater,1040738,096749002429,Heaven Hill Bottled-in-Bond 7yr 750ml,000929957,6,1.0,224.96,224.96,
+Plymouth,1040718,096749004010,Black Velvet Peach 50ml,550644,120,1.0,79.5,0.0,
+Rosemount,1040723,096749004010,Black Velvet Peach 50ml,550644,120,1.0,79.5,79.5,
+Plymouth,1040718,096749021147,Evan Williams Bourbon 1.75L,25099,6,1.0,104.36,104.36,
+Rosemount,1040723,096749021147,Evan Williams Bourbon 1.75L,25099,6,1.0,104.36,104.36,
+Stillwater,1040738,096749021147,Evan Williams Bourbon 1.75L,25099,6,2.0,104.36,208.72,
+Rosemount,1040723,096749021178,Evan Williams 100 Proof 1.75L,29860,6,1.0,131.22,131.22,
+Rosemount,1040723,096749021246,Evan Williams Bourbon Liter,1014,12,1.0,134.96,134.96,
+Rosemount,1040723,096749086269,Admiral Nelson's Spiced Rum 1.75L,12732,6,1.0,72.0,72.0,
+Minnetonka,1040712,096749908011,Lunazul Reposado Tequila Liter,186639,12,2.0,183.75,367.5,
+Plymouth,1040718,096749908011,Lunazul Reposado Tequila Liter,186639,12,1.0,183.75,183.75,
+Rosemount,1040723,096749908011,Lunazul Reposado Tequila Liter,186639,12,2.0,183.75,367.5,
+Rosemount,1040723,096749908028,Lunazul Blanco Tequila Liter,186580,12,1.0,183.75,183.75,
+Stillwater,1040738,617768113752,Svedka Vodka 375ml,649729,24,1.0,96.35,96.35,
+Stillwater,1040738,617768121757,Svedka Vodka Traveler,683121,12,1.0,99.0,99.0,
+Plymouth,1040718,721059017503,Skyy Vodka 1.75L,992250,6,1.0,89.96,89.96,
+Rosemount,1040723,721059017503,Skyy Vodka 1.75L,992250,6,1.0,89.96,89.96,
+Plymouth,1040718,721059831000,Skyy Blood Orange Vodka Liter,992493,12,1.0,134.91,0.0,
+Plymouth,1040718,721733000029,Patron Silver Tequila 750ml,328,12,1.0,370.05,370.05,
+Rosemount,1040723,810845030069,Carolans Irish Cream 1.75L,913070,6,1.0,112.48,112.48,
+Minnetonka,1040937,853706002034,Jam Cellars Butter Chardonnay 750ml,397374,12,1.0,144.0,144.0,
+Stillwater,1040738,855880008000,On the Rocks Old Fashioned 100ml,598584,30,1.0,109.41,0.0,
+Stillwater,1040738,855880008024,On the Rocks Old Fashioned 375ml,918254,12,1.0,103.19,103.19,
+Rosemount,1040723,898627001308,Tequila Ocho Plata Tequila 750ml,550053,6,1.0,220.46,220.46,
