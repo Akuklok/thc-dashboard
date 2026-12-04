@@ -1,54 +1,49 @@
 ==========================================================================
-  RECOMMENDED OTHER ORDER          Thursday, Dec 03, 2026
+  RECOMMENDED OTHER ORDER          Friday, Dec 04, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $     22,033
-  Coverable by transfer .......  $     13,527   (61%)
-  NET BUY from vendors ........  $      5,520   <- the order
+  Gross need (all stores) .....  $     22,336
+  Coverable by transfer .......  $     13,475   (60%)
+  NET BUY from vendors ........  $      5,889   <- the order
 
-  61 items   |   9,106 units to buy   |   3,398 units to rebalance
-  Transfers: 311 moves  -  263 urgent (104 stockouts, 159 under 2wk), 48 routine
+  59 items   |   9,449 units to buy   |   3,359 units to rebalance
+  Transfers: 304 moves  -  258 urgent (101 stockouts, 157 under 2wk), 46 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 12 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 10 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           794u/794cs         $0    794     0   OUT
-   2  Second Harvest Heartland Donation    6649u/6649cs       $0   6649     0   OUT
-   3  Syx Freeze 20mg                      25u/5cs          $177     23     0   OUT
-   4  Velo Smooth 9mg                      10u/2cs           $84      9     0   OUT
-   5  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
-   6  Charm Social Tonic Lemon Ginger 12o  12u/12cs          $29     12     0   OUT
-   7  Velo Dragon Fruit 6mg                5u/1cs            $42      5     0   OUT
-   8  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      4     0   OUT
-   9  Sprite Winter Spiced Cranberry Zero  4u/2cs            $39      4     0   OUT
-  10  Bag Fee                              121u/121cs         $0    121     0   OUT
+   1  Non-Refundable Transaction           840u/840cs         $0    840     0   OUT
+   2  Second Harvest Heartland Donation    6827u/6827cs       $0   6827     0   OUT
+   3  Sprite Winter Spiced Cranberry Zero  4u/2cs            $39      5     0   OUT
+   4  Syx Freeze 20mg                      25u/5cs          $177     23     0   OUT
+   5  Velo Smooth 9mg                      10u/2cs           $84      9     0   OUT
+   6  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
+   7  Charm Social Tonic Lemon Ginger 12o  12u/12cs          $29     12     0   OUT
+   8  Velo Dragon Fruit 6mg                5u/1cs            $42      5     0   OUT
+   9  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      4     0   OUT
+  10  Bag Fee                              159u/159cs         $0    159     0   OUT
   11  Fever Tree Lemon Tonic 4pk 6.7oz bt  1u/1cs             $0      1     0   OUT
-  12  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
-  13  Nan's Spicy Bloody Mix 32oz          1u/1cs             $8      1     0   OUT
-  14  VacuVin Foil cutter                  1u/1cs             $2      1     0   OUT
-  15  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
-  16  Tip Item                             328u/328cs         $0    328     0   OUT
-  17  Velo Peppermint 6mg 20pk             30u/6cs          $258     29     0   0.1
-  18  Winston Gold                         9u/9cs           $110      9     0   0.4
-  19  Minute Maid Fruit Punch 2L           32u/4cs           $96     35     0   0.4
-  20  MTN Dew Baja Blast 2L                8u/1cs            $22      6     0   0.6
-  ...and 41 more in the full list.
+  12  MTN Dew Baja Blast 2L                8u/1cs            $22      7     0   OUT
+  13  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
+  14  Nan's Spicy Bloody Mix 32oz          1u/1cs             $8      1     0   OUT
+  15  VacuVin Foil cutter                  1u/1cs             $2      1     0   OUT
+  16  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
+  17  Tip Item                             323u/323cs         $0    323     0   OUT
+  18  Velo Peppermint 6mg 20pk             30u/6cs          $258     29     0   0.1
+  19  Sprite Winter Spiced Cranberry Zero  32u/4cs          $103     32     0   0.3
+  20  Minute Maid Fruit Punch 2L           40u/5cs          $118     37     0   0.3
+  ...and 39 more in the full list.
 
-  NEEDS REVIEW (12 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (10 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Fever Tree Lemon Tonic 4pk 6.7oz btl      No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
     Middletons Black & Mild Single            Margin looks off - check retail/cost
-    MN Ice Shard                              Seasonal - last year ~19/wk vs 9 now, buy ahead?
-    Barritt's Ginger Beer 6pk 12oz can        Seasonal - last year ~2/wk vs 1 now, buy ahead?
-    MN Ice Rock                               Seasonal - last year ~32/wk vs 20 now, buy ahead?
+    MN Ice Shard                              Seasonal - last year ~18/wk vs 9 now, buy ahead?
+    MN Ice Rock                               Seasonal - last year ~33/wk vs 19 now, buy ahead?
     Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
     MN Ice Cylinder                           Seasonal - last year ~8/wk vs 4 now, buy ahead?
-    Master of Mixes Simple Syrup 375ml        Seasonal - last year ~74/wk vs 40 now, buy ahead?
-
-  BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
-    Jero Cherry Bar Mix Liter                   (would have bought 12u)
