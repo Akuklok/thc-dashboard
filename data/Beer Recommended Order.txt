@@ -2,16 +2,14 @@
   RECOMMENDED BEER ORDER          Saturday, Dec 05, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 04 - refreshes automatically)
+  Gross need (all stores) .....  $    380,854
+  Coverable by transfer .......  $    171,481   (45%)
+  NET BUY from vendors ........  $    184,702   <- the order
 
-  Gross need (all stores) .....  $    354,057
-  Coverable by transfer .......  $    163,856   (46%)
-  NET BUY from vendors ........  $    164,890   <- the order
-
-  450 items   |   14,148 units to buy   |   15,297 units to rebalance
-  Transfers: 1,420 moves  -  1177 urgent (529 stockouts, 648 under 2wk), 243 routine
+  481 items   |   15,900 units to buy   |   15,947 units to rebalance
+  Transfers: 1,434 moves  -  1179 urgent (521 stockouts, 658 under 2wk), 255 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 67 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 68 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
@@ -22,29 +20,30 @@
    4  Guinness Zero 15oz can               2u/2cs             $0      1     0   OUT
    5  Fulton Brewing Chill City 6pk 12oz   1u/1cs             $5      1     0   OUT
    6  Tucher Festbier 4pk 16oz can         4u/4cs            $37      4     0   OUT
-   7  Cutwater Grapefruit Tequila Paloma   24u/1cs            $0     21     0   OUT
+   7  Cutwater Grapefruit Tequila Paloma   24u/1cs            $0     24     0   OUT
    8  Miller High Life 24pk 16oz can       7u/7cs           $107      7     0   OUT
    9  Wooden Hill Kold Shoulder            3u/3cs            $22      3     0   OUT
-  10  Bent Paddle Light Lager  12pk 12oz   42u/42cs         $491     42     0   OUT
-  11  Tucher Brau Dunkles Hefe Weizen      1u/1cs             $8      1     0   OUT
+  10  Tucher Brau Dunkles Hefe Weizen      1u/1cs             $8      1     0   OUT
+  11  Bent Paddle Light Lager  12pk 12oz   45u/45cs         $526     45     0   OUT
   12  Schilling Grapefruit and Chill 6pk   2u/2cs            $17      2     0   OUT
-  13  Lagunitas Hazy IPA 12pk 12oz can     32u/16cs         $384     32     0   OUT
-  14  Summit Saga Variety 12pk 12oz can    68u/34cs         $898     69     0   OUT
-  15  Toppling Goliath Hazy Day Sue 6pk 1  28u/7cs          $280     27     0   OUT
+  13  Cutwater Peach Margerita 12oz can    24u/1cs           $59     13     0   OUT
+  14  Lagunitas Hazy IPA 12pk 12oz can     34u/17cs         $408     34     0   OUT
+  15  Summit Saga Variety 12pk 12oz can    68u/34cs         $898     67     0   OUT
   16  Downeast Cider Seasonal 2 4pk 12oz   36u/6cs          $333     34     0   OUT
   17  Stella Artois                        1u/1cs           $156      1     0   OUT
-  18  Cutwater Peach Margerita 4pk 12oz c  30u/5cs          $296     29     0   OUT
-  19  Headflyer What What Hazy IPA 4pk 16  12u/2cs          $137      9     0   OUT
+  18  Toppling Goliath Hazy Day Sue 6pk 1  32u/8cs          $320     30     0   OUT
+  19  Cutwater Peach Margerita 4pk 12oz c  30u/5cs          $296     31     0   OUT
   20  Dogfish Head Raison D Extra          1u/1cs            $31      1     0   OUT
-  ...and 430 more in the full list.
+  ...and 461 more in the full list.
 
-  NEEDS REVIEW (67 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (68 items the system isn't fully sure about - check before ordering):
     Guinness Zero 15oz can                    No cost data - verify price; Margin over 95% - check retail
     Cutwater Grapefruit Tequila Paloma 12oz   No cost data - verify price; Margin over 95% - check retail
-    Downeast Cider Seasonal 2 4pk 12oz can    Seasonal - last year ~21/wk vs 10 now, buy ahead?
+    Wooden Hill Kold Shoulder                 Seasonal - last year ~2/wk vs 1 now, buy ahead?
+    Downeast Cider Seasonal 2 4pk 12oz can    Seasonal - last year ~20/wk vs 10 now, buy ahead?
+    Fair State Pils 6pk 12oz can              No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Margarita                     No cost data - verify price; Margin over 95% - check retail
     Tucher Helles Lager                       No cost data - verify price; Margin over 95% - check retail
-    BlackStack Cash Only 4pk 16oz can         No cost data - verify price; Margin over 95% - check retail
     Gluek Golden Pilsner                      No cost data - verify price; Margin over 95% - check retail
     Alaskan Amber 6pk 12oz btl                Seasonal - last year ~2/wk vs 1 now, buy ahead?
     Four Loko                                 No cost data - verify price; Margin over 95% - check retail
@@ -53,8 +52,7 @@
     Bud Light 16oz can                        No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Cuban Mojito                  No cost data - verify price; Margin over 95% - check retail
     War Pigs Foggy Geezer 16 Gallon           Margin looks off - check retail/cost
-    Mystery Beer 24pk                         Large buy ($6,273) - confirm
-    ...and 52 more (see Needs Review tab).
+    ...and 53 more (see Needs Review tab).
 
   BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
-    Aspall Dry Cider 17oz btl                   (would have bought 5u)
+    Aspall Dry Cider 17oz btl                   (would have bought 4u)
