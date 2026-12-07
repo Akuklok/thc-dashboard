@@ -2,52 +2,48 @@
   RECOMMENDED OTHER ORDER          Monday, Dec 07, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 06 - refreshes automatically)
+  Gross need (all stores) .....  $     25,609
+  Coverable by transfer .......  $     15,019   (59%)
+  NET BUY from vendors ........  $      7,582   <- the order
 
-  Gross need (all stores) .....  $     26,397
-  Coverable by transfer .......  $     15,172   (57%)
-  NET BUY from vendors ........  $      8,013   <- the order
-
-  75 items   |   10,895 units to buy   |   3,771 units to rebalance
-  Transfers: 314 moves  -  277 urgent (104 stockouts, 173 under 2wk), 37 routine
+  71 items   |   10,515 units to buy   |   3,655 units to rebalance
+  Transfers: 310 moves  -  264 urgent (100 stockouts, 164 under 2wk), 46 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 12 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 10 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           939u/939cs         $0    939     0   OUT
-   2  Second Harvest Heartland Donation    7452u/7452cs       $0   7452     0   OUT
+   1  Non-Refundable Transaction           965u/965cs         $0    965     0   OUT
+   2  Second Harvest Heartland Donation    7218u/7218cs       $0   7218     0   OUT
    3  Sprite Winter Spiced Cranberry Zero  8u/4cs            $77      8     0   OUT
-   4  Minute Maid Fruit Punch 2L           40u/5cs          $108     43     0   OUT
-   5  Sprite Winter Spiced Cranberry Zero  40u/5cs          $128     37     0   OUT
-   6  Syx Freeze 20mg                      20u/4cs          $142     18     0   OUT
+   4  Minute Maid Fruit Punch 2L           40u/5cs          $108     42     0   OUT
+   5  Sprite Winter Spiced Cranberry Zero  32u/4cs          $103     34     0   OUT
+   6  Syx Freeze 20mg                      10u/2cs           $71     12     0   OUT
    7  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
    8  Charm Social Tonic Lemon Ginger 12o  13u/13cs          $31     13     0   OUT
    9  Velo Smooth 9mg                      5u/1cs            $42      7     0   OUT
   10  True Party Colorful Straws (Set of   12u/1cs           $24      7     0   OUT
   11  Velo Dragon Fruit 6mg                5u/1cs            $42      5     0   OUT
-  12  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      4     0   OUT
-  13  Bag Fee                              203u/203cs         $0    203     0   OUT
+  12  Bag Fee                              214u/214cs         $0    214     0   OUT
+  13  Coke Holiday Creamy Vanilla Zero 12  4u/2cs            $39      3     0   OUT
   14  Fever Tree Lemon Tonic 4pk 6.7oz bt  1u/1cs             $0      1     0   OUT
   15  MTN Dew Baja Blast 2L                8u/1cs            $22      7     0   OUT
   16  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
   17  Nan's Spicy Bloody Mix 32oz          1u/1cs             $8      1     0   OUT
-  18  VacuVin Foil cutter                  1u/1cs             $2      1     0   OUT
-  19  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
-  20  Tip Item                             335u/335cs         $0    335     0   OUT
-  ...and 55 more in the full list.
+  18  Cherry Coke Float 20ozbtl            2u/2cs             $4      2     0   OUT
+  19  Tip Item                             333u/333cs         $0    333     0   OUT
+  20  16 oz Red Party Cups, 50 pack by Tr  42u/42cs          $23     42     0   0.1
+  ...and 51 more in the full list.
 
-  NEEDS REVIEW (12 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (10 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Fever Tree Lemon Tonic 4pk 6.7oz btl      No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
-    MN Ice Shard                              Seasonal - last year ~18/wk vs 10 now, buy ahead?
+    MN Ice Shard                              Seasonal - last year ~17/wk vs 10 now, buy ahead?
     Middletons Black & Mild Single            Margin looks off - check retail/cost
-    MN Ice Rock                               Seasonal - last year ~33/wk vs 19 now, buy ahead?
+    MN Ice Rock                               Seasonal - last year ~32/wk vs 18 now, buy ahead?
     MN Ice Cylinder                           Seasonal - last year ~9/wk vs 5 now, buy ahead?
-    MN Ice Sphere                             Seasonal - last year ~22/wk vs 14 now, buy ahead?
     Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
-    Master of Mixes Simple Syrup 375ml        Seasonal - last year ~72/wk vs 46 now, buy ahead?
