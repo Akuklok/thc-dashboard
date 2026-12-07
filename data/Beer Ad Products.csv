@@ -66,7 +66,6 @@ upc,kind,target_wos,week,item
 856306005832,weekly,4.5,2026-11-12,Castle Danger Cooler by the Lake 12pk 12oz can
 856306005856,weekly,4.5,2026-11-12,Castle Danger Sea Salt Lime 6pk 12oz can
 855352008989,weekly,4.5,2026-11-12,Athletic Brewing Cerveza N/A 6pk 12oz can
-083820567939,weekly,4.5,2026-11-12,Red Stripe 6pk 12oz btl
 071990001131,weekly,4.5,2026-11-12,Blue Moon Light 19.2oz can
 850034657097,weekly,4.5,2026-11-12,Indeed Real Magic Seltzer Variety Pack 12pk 12oz can
 082000796244,weekly,4.5,2026-11-12,Crown Royal Whisky & Cola 12oz can
@@ -80,5 +79,183 @@ upc,kind,target_wos,week,item
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
 094922681836,weekly,4.5,2026-11-12,Weston O'Malley's Irish Cream
-652682129151,weekly,4.5,2026-11-12,3 Floyds Interstellar Bonanza 6pk 16oz can
+071990301286,weekly,4.5,2026-11-12,Coors Light 24pk 16oz can
+034100576530,weekly,4.5,2026-11-12,Miller Lite
+5543400014,weekly,4.5,2026-11-12,Coors Banquet 24pk 16oz can
+087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
+087692020295,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Lemonade 4pk 12oz can
+087692020301,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 8pk 12oz can
+087692021049,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Peach 4pk 12oz can
+087692021414,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 8pk 12oz can
+087692021544,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade Variety 8pk 12oz can
+087692021926,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 700ml can
+087692021933,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 700ml can
+087692022107,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade 700ml can
+087692023074,weekly,4.5,2026-11-12,Sun Cruiser Vodka Pink Lemonade 8pk 12oz can
+087692024026,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade 19.2oz can
+087692024132,weekly,4.5,2026-11-12,Sun Cruiser Blue Lemonade 8pk 12oz can
+087692024194,weekly,4.5,2026-11-12,Sun Cruiser Blue Lemonade 19.2oz can
+087692024286,weekly,4.5,2026-11-12,Sun Cruiser Pink Lemonade 4pk 12oz can
+087692024309,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade 8pk 12oz can
+087692023630,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Variety 12pk 12oz can
+087692022510,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Variety 12pk 12oz can
+087692024415,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 12pk 12oz can
+087692024293,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade 4pk 12oz can
+087692024040,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea 19.2oz can
+087692023982,weekly,4.5,2026-11-12,Sun Cruiser Vodak Pink Lemonade 19.2oz can
+087692024002,weekly,4.5,2026-11-12,Sun Cruiser Half and Half 19.2oz can
+860010894408,weekly,4.5,2026-11-12,Carbliss Cranberry 12pk 12oz can
+860009819597,weekly,4.5,2026-11-12,Carbliss Black Raspberry 12pk 12oz can
+860001338539,weekly,4.5,2026-11-12,Carbliss Lemon 4pk 12oz can
+860007988882,weekly,4.5,2026-11-12,Carbliss Cocktail Variety 8pk 12oz can
+86000981953,weekly,4.5,2026-11-12,Carbliss Peach 4pk 12oz can
+860009819580,weekly,4.5,2026-11-12,Carbliss Margarita Variety 8pk 12oz can
+860010894415,weekly,4.5,2026-11-12,Carbliss Lemon Lime 12pk 12oz can
+860010894422,weekly,4.5,2026-11-12,Carbliss Pineapple 12pk 12oz can
+860010894477,weekly,4.5,2026-11-12,Carbliss Mango 4pk 12oz can
+860012130122,weekly,4.5,2026-11-12,Carbliss Tropical Variety 8pk 12oz can
+860012130191,weekly,4.5,2026-11-12,Carbliss Watermelon 4pk 12oz can
+860013475734,weekly,4.5,2026-11-12,Carbliss Backyard Bliss Variety Pack 8pk 12oz can
+860007988837,weekly,4.5,2026-11-12,Carbliss Variety Pack 8pk 12oz can
+850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
+860001338553,weekly,4.5,2026-11-12,Carbliss Black Raspberry 4pk 12oz can
+860001338560,weekly,4.5,2026-11-12,Carbliss Cranberry 4pk 12oz can
+860001338546,weekly,4.5,2026-11-12,Carbliss Lemon Lime 4pk 12oz can
+860001988826,weekly,4.5,2026-11-12,Carbliss Black Cherry 4pk 12oz can
+860013475727,weekly,4.5,2026-11-12,Carbliss Grapefruit 4pk 12oz can
+860001338584,weekly,4.5,2026-11-12,Carbliss Passion Fruit 4pk 12oz can
+338515,weekly,4.5,2026-11-12,Carbliss Lemon Lime 12oz can
+850076378028,weekly,4.5,2026-11-12,Carbliss Lemon Iced Tea 4pk 12oz can
+850076378110,weekly,4.5,2026-11-12,Carbliss Cocktail Blackberry Moscow Mule 4pk 12oz can
+850076378127,weekly,4.5,2026-11-12,Carbliss Cocktail Margarita 4pk 12oz can
+850076378134,weekly,4.5,2026-11-12,Carbliss Cocktail Mango Margarita 4pk 12oz can
+850076378141,weekly,4.5,2026-11-12,Carbliss Cocktail Mai Tai 4pk 12oz can
+860007988844,weekly,4.5,2026-11-12,Carbliss Margarita 4pk 12oz can
+860007988875,weekly,4.5,2026-11-12,Carbliss Pineapple 4pk 12oz can
+860013475710,weekly,4.5,2026-11-12,Carbliss Blonde Orange 4pk 12oz can
+860012130139,weekly,4.5,2026-11-12,Carbliss Black Cherry 19.2oz can
+860012130153,weekly,4.5,2026-11-12,Carbliss Cherry Limeade 19.2oz can
+860013475758,weekly,4.5,2026-11-12,Carbliss Artic Blue Raspberry 19.2oz can
+860013475765,weekly,4.5,2026-11-12,Carbliss Kiwi Strawberry 19.2oz can
+723830200180,weekly,4.5,2026-11-12,Lagunitas Uncensored Punch 19.2oz can
+723830000148,weekly,4.5,2026-11-12,Lagunitas Seasonal 6pk 12oz btl
+723830005891,weekly,4.5,2026-11-12,Lagunitas Maximus 12pk 12oz can
+723830054127,weekly,4.5,2026-11-12,Lagunitas Maximus 6pk 12oz can
+014121,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12oz can
+0345569,weekly,4.5,2026-11-12,*LAGUNITAS CITRUSINENSIS
+055125557274,weekly,4.5,2026-11-12,Lagunitas Ruben & The Jets
+551255557363,weekly,4.5,2026-11-12,Lagunitas Lucky 13 22oz btl
+5541608192015,weekly,4.5,2026-11-12,Lagunitas IPA 8 gallon Keg
+723830000018,weekly,4.5,2026-11-12,Lagunitas Hop Stoopid 22oz btl
+723830000025,weekly,4.5,2026-11-12,Lagunitas Imperial Stout 22oz btl
+723830000032,weekly,4.5,2026-11-12,Lagunitas Seasonal 22oz btl
+723830000063,weekly,4.5,2026-11-12,Lagunitas Pale Ale 6pk 12oz btl
+723830000094,weekly,4.5,2026-11-12,Lagunitas IPA 6pk 12oz btl
+723830000117,weekly,4.5,2026-11-12,Lagunitas Pils 6pk 12oz btl
+723830000179,weekly,4.5,2026-11-12,Lagunitas Maximus 6pk 12oz btl
+723830000209,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 6pk 12oz btl
+723830000223,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 6pk 12oz btl
+723830000247,weekly,4.5,2026-11-12,Lagunitas One-Hitter Series 22oz btl
+723830000254,weekly,4.5,2026-11-12,Lagunitas One-Hitter Series 6pk 12oz btl
+723830000261,weekly,4.5,2026-11-12,Lagunitas One-Hitter Series 12oz btl
+723830000346,weekly,4.5,2026-11-12,Lagunitas Sucks 6pk 12oz btl
+723830011922,weekly,4.5,2026-11-12,Lagunitas IPA 19.2oz can
+723830014060,weekly,4.5,2026-11-12,Lagunitas Little Sumpin 6pk 12oz can
+723830014190,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Sumpin' Ale 19.2oz can
+723830046122,weekly,4.5,2026-11-12,Lagunitas IPA 6pk 12oz can
+723830051928,weekly,4.5,2026-11-12,Lagunitas Maximus IPA 19.2oz can
+723830095014,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher 12oz btl
+723830095045,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher 4pk 12oz btl
+723830095670,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher 6pk 12oz can
+723830100015,weekly,4.5,2026-11-12,Lagunitas Hop Stoopid 6pk 12oz btl
+723830100091,weekly,4.5,2026-11-12,Lagunitas IPA 12pk 12oz btl
+723830100114,weekly,4.5,2026-11-12,Lagunitas Pils 12pk 12oz btl
+723830100121,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12pk 12oz btl
+723830100350,weekly,4.5,2026-11-12,Lagunitas Seasonal 12pk 12oz can
+723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
+723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
+723830116122,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher Variety 12pk 12oz can
+723830130128,weekly,4.5,2026-11-12,Lagunitas Hazy Wonder IPA 12pk 12oz can
 850034657400,weekly,4.5,2026-11-12,Indeed Peaches and Cream 4pk 16oz can
+025569142107,weekly,4.5,2026-11-12,Summit NA Amber 6pk 12oz can
+816751021238,weekly,4.5,2026-11-12,Cutwater Lime Margarita 4pk 12oz can
+635985000440,weekly,4.5,2026-11-12,White Claw Pineapple 6pk 12oz can
+635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
+635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
+635985801948,weekly,4.5,2026-11-12,White Claw Vodka Soda Pineapple 4pk 12oz can
+635985000211,weekly,4.5,2026-11-12,White Claw 70 Pineapple 6pk 12oz can
+635985000020,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 16oz can
+635985801931,weekly,4.5,2026-11-12,White Claw Vodka Soda Peach 4pk 12oz can
+635985801955,weekly,4.5,2026-11-12,White Claw Vodka Soda Wild Cherry 4pk 12oz can
+635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
+635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
+100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
+100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
+635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
+635985000198,weekly,4.5,2026-11-12,White Claw 70 Clementine 6pk 12oz can
+635985000624,weekly,4.5,2026-11-12,White Claw Surge Grape 19.2oz can
+635985025986,weekly,4.5,2026-11-12,White Claw Natural Lime 6pk 12oz can
+635985100140,weekly,4.5,2026-11-12,White Claw 70 Variety Pack 12pk 12oz can
+635985100249,weekly,4.5,2026-11-12,White Claw Variety Pack 24pk 12oz can
+635985100331,weekly,4.5,2026-11-12,White Claw Mango 12pk 12oz can
+635985200253,weekly,4.5,2026-11-12,White Claw Black Cherry 6pk 12oz can
+635985200284,weekly,4.5,2026-11-12,White Claw Ruby Grapefruit 6pk 12oz can
+635985260660,weekly,4.5,2026-11-12,White Claw Raspberry 6pk 12oz can
+635985260868,weekly,4.5,2026-11-12,White Claw Mango 12oz can
+635985260875,weekly,4.5,2026-11-12,White Claw Mango 6pk 12oz can
+635985260899,weekly,4.5,2026-11-12,White Claw Black Cherry 12pk 12oz can
+635985500018,weekly,4.5,2026-11-12,White Claw Black Cherry 12oz can
+635985500025,weekly,4.5,2026-11-12,White Claw Ruby Grapefruit 12oz can
+635985500049,weekly,4.5,2026-11-12,White Claw Natural Lime
+635985548904,weekly,4.5,2026-11-12,White Claw Variety Pack #1 12pk 12oz can
+635985800064,weekly,4.5,2026-11-12,White Claw Variety Pack #2 12pk 12oz can
+635985800088,weekly,4.5,2026-11-12,White Claw Lemon 12oz can
+635985800095,weekly,4.5,2026-11-12,White Claw Watermelon 12oz can
+635985800262,weekly,4.5,2026-11-12,White Claw Variety Pack #3 12pk 12oz can
+635985800293,weekly,4.5,2026-11-12,White Claw Iced Tea Variety Pack 12pk 12oz can
+635985800347,weekly,4.5,2026-11-12,White Claw Watermelon 6pk 12oz can
+635985800361,weekly,4.5,2026-11-12,White Claw Watermelon 12pk 12oz can
+635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
+635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
+635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
+635985800811,weekly,4.5,2026-11-12,White Claw Passion Fruit
+082000729082,sunday,4.5,2026-12-13,Smirnoff Twisted Ice Sampler 12pk 12oz btl
+082000789703,sunday,4.5,2026-12-13,Smirnoff Ice Fun Pack 12pk 12oz can
+082000782490,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 12oz btl
+082000791294,sunday,4.5,2026-12-13,Smirnoff Ice Zero sugar 6pk 12oz can
+082000006800,sunday,4.5,2026-12-13,Smirnoff Ice Seasonal 12oz btl
+082000007296,sunday,4.5,2026-12-13,"Smirnoff Ice Red, White & Berry shorties 200ml"
+082000007302,sunday,4.5,2026-12-13,Smirnoff Ice Pink Lemonade shorties 200ml
+082000723851,sunday,4.5,2026-12-13,Smirnoff Ice 6pk 12oz btl
+082000725183,sunday,4.5,2026-12-13,Smirnoff Ice 12pk 12oz btl
+082000726074,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black
+082000726081,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black 6pk 12oz btl
+082000726111,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black 24oz btl
+082000727514,sunday,4.5,2026-12-13,Smirnoff Ice Green Apple 6pk 12oz btl
+082000727545,sunday,4.5,2026-12-13,Smirnoff Ice Raspberry 6pk 12oz btl
+082000732136,sunday,4.5,2026-12-13,Smirnoff Ice Wild Grape
+082000732143,sunday,4.5,2026-12-13,Smirnoff Ice Wild Grape 6pk 12oz btl
+082000736813,sunday,4.5,2026-12-13,Smirnoff Ice Pomegranate
+082000740094,sunday,4.5,2026-12-13,Smirnoff Ice Light
+082000740278,sunday,4.5,2026-12-13,Smirnoff Ice Light
+082000743460,sunday,4.5,2026-12-13,Smirnoff Ice Passion Fruit
+082000757481,sunday,4.5,2026-12-13,Smirnoff Ice Screwdriver 6pk 12oz btl
+082000766285,sunday,4.5,2026-12-13,Smirnoff Ice 12oz can
+082000776925,sunday,4.5,2026-12-13,Smirnoff Spiked Ice Screwdrive 24oz can
+082000782506,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 6pk 11oz btl
+082000782636,sunday,4.5,2026-12-13,Smirnoff Ice Strawberry 6pk 12oz btl
+082000786337,sunday,4.5,2026-12-13,Smirnoff Ice Smash Strawberry 24oz can
+082000791102,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 12pk 12oz can
+082000791652,sunday,4.5,2026-12-13,Smirnoff Ice Smash Blue Raz Blackberry 24oz can
+082000792574,sunday,4.5,2026-12-13,Smirnoff Ice Red White and Berry Zero Sugar 12pk 12oz can
+082000795223,sunday,4.5,2026-12-13,Smirnoff Ice Smash Red White and Berry 23oz can
+082000796367,sunday,4.5,2026-12-13,Smirnoff Ice Black Cherry Zero sugar 6pk 12oz btl
+082000796411,sunday,4.5,2026-12-13,Smirnoff Ice Zero Sugar Variety Pack 12pk 11oz can
+082000797043,sunday,4.5,2026-12-13,Smirnoff Ice Spicy Tamarind
+082000798767,sunday,4.5,2026-12-13,Smirnoff Ice Neon lemonade variety pack 12pk 12oz can
+082000803324,sunday,4.5,2026-12-13,Smirnoff Ice Blue Rasp Lemonade 6pk 12oz btl
+082000813047,sunday,4.5,2026-12-13,Smirnoff Ice Icy Island 12pk 12oz can
+082000813026,sunday,4.5,2026-12-13,Smirnoff Ice Strawberry 6pk 12oz btl
+082000776918,sunday,4.5,2026-12-13,Smirnoff Ice Smash Lemon Lime 23oz can
+082000786290,sunday,4.5,2026-12-13,Smirnoff Ice Smash Pineapple Coconut 24oz can
+087692015185,sunday,4.5,2026-12-13,Twisted Tea Light Peach 6pk 12oz can
