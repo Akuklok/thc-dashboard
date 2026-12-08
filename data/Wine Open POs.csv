@@ -1,15 +1,4 @@
 ﻿Source,Product Code,Description,Supplier,Location,Ref #,Status,Cases Ordered,Cases Received,Case Discrepancy,Dept,Category,Notes,Line Notes,Date Created
-Receiving,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Minneapolis,1040929,Receiving,3.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,842094171217,"16 oz Red Party Cups, 50 pack by True","True Brands, Inc.",Minneapolis,1040929,Receiving,21.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,842094171897,Truetap: Double-Hinged Corkscrew in Red,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,842094182374,"True Party: 2.5 oz Jello Shot Cups with Lids, set of 25","True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,842094182381,Neon Bomber Cups (20),"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,876718006791,Soar - Winged Corkscrew,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,876718022258,Truetap: Double-Hinged Waiters Corkscrew,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,876718030413,Shoot Ping Pong Balls,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,876718039232,Beer Pong Kit,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Receiving,876718048074,Shotski Classic Shot Glass by True,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
 Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Osseo,1040187,Receiving,1.0,,,Wine,Cabernet,,,2026-11-22T00:00:00
 Receiving,084692424542,Louis Jadot Pouilly Fuisse 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1040958,Receiving,1.0,1.0,0.0,Wine,Chardonnay,Inv Red,,2026-12-01T00:00:00
 Receiving,086929800020,J Friederich Zeller Schwarze 750ml,Paustis Wine,Roseville,1038797-11.22.26,Receiving,1.0,,,Wine,Other Whites,Store Request,,2026-11-02T00:00:00
@@ -67,8 +56,6 @@ Discrepancy,739958974001,Coppola Diamond Claret 750ml,Johnson Brothers - St. Pau
 Discrepancy,857744001318,Josh Cellars Cabernet Sauvignon 750ml,Johnson Brothers - St. Paul,St. Louis Park,1040432,Inventory Received,4.0,1.0,-3.0,Wine,Cabernet,Nov Free Goods,,2026-11-27T00:00:00
 Discrepancy,088254758724,Seghesio Zinfandel 750ml,Oxford Street Merchants,St. Louis Park,1040433,Inventory Received,1.0,0.0,-1.0,Wine,Zinfandel,Nov Free Goods,mi,2026-11-27T00:00:00
 Discrepancy,049331002222,La Crema Sonoma Chardonnay 750ml,Johnson Brothers - St. Paul,St. Louis Park,1040438,Inventory Received,4.0,1.0,-3.0,Wine,Chardonnay,Nov Month End,missing 3 cases,2026-11-27T00:00:00
-Discrepancy,185554000529,Pizzolato Rosso 750ml,Oxford Street Merchants,St. Louis Park,1040439,Inventory Received,1.0,0.0,-1.0,Wine,Other Reds,Nov Month End,mi,2026-11-27T00:00:00
-Discrepancy,856036001074,Underwood Rose 375ml,Oxford Street Merchants,St. Louis Park,1040439,Inventory Received,1.0,0.0,-1.0,Wine,Rose,Nov Month End,mi,2026-11-27T00:00:00
 Discrepancy,853868006345,Banshee Paso Cab 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1040442,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Nov Month End,mi,2026-11-27T00:00:00
 Discrepancy,074806918999,Daily's Apple Smash 10oz,Phillips Wine & Spirits - St. Paul,Stillwater,1040449,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,Nov Month End,dnr backorder ,2026-11-27T00:00:00
 Discrepancy,018341151053,Barefoot Chardonnay 1.5L,Johnson Brothers - St. Paul,Vadnais Heights,1040451,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,Nov Free Goods,mi ,2026-11-27T00:00:00
@@ -116,17 +103,8 @@ Discrepancy,099988071362,Menage A Trois Silk 750ml,Phillips Wine & Spirits - St.
 Discrepancy,083120193616,Franzia Sunset Blush 3L Box,Southern Glazer's Wine & Spirits of MN,Minneapolis,1040927,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,MI,2026-12-01T00:00:00
 Discrepancy,086003861862,Woodbridge Sauv Blanc 750ml,Southern Glazer's Wine & Spirits of MN,Minneapolis,1040927,Inventory Received,1.0,0.0,-1.0,Wine,Sauvignon Blanc,,BO,2026-12-01T00:00:00
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Minneapolis,1040927,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,BO,2026-12-01T00:00:00
-Discrepancy,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Minneapolis,1040929,Receiving,3.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,842094171217,"16 oz Red Party Cups, 50 pack by True","True Brands, Inc.",Minneapolis,1040929,Receiving,21.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,842094171897,Truetap: Double-Hinged Corkscrew in Red,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,842094182374,"True Party: 2.5 oz Jello Shot Cups with Lids, set of 25","True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,842094182381,Neon Bomber Cups (20),"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,876718006791,Soar - Winged Corkscrew,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,876718022258,Truetap: Double-Hinged Waiters Corkscrew,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,876718030413,Shoot Ping Pong Balls,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,876718039232,Beer Pong Kit,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
-Discrepancy,876718048074,Shotski Classic Shot Glass by True,"True Brands, Inc.",Minneapolis,1040929,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-01T00:00:00
+Discrepancy,842094171897,Truetap: Double-Hinged Corkscrew in Red,"True Brands, Inc.",Minneapolis,1040929,Inventory Received,1.0,0.0,-1.0,Miscellaneous,Accessories,,mi,2026-12-01T00:00:00
+Discrepancy,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Minneapolis,1040929,Inventory Received,1.0,0.0,-1.0,Miscellaneous,Accessories,,mi,2026-12-01T00:00:00
 Discrepancy,8809018211796,Han Jan Strawberry 375ml,"Vinocopia, Inc",Minneapolis,1040930,Inventory Received,1.0,0.0,-1.0,Wine,Fortified,,bo,2026-12-01T00:00:00
 Discrepancy,607054190215,Sweet Bitch Mango Moscato 750ml,"Vinocopia, Inc",Osseo,1040946,Receiving,1.0,,,Wine,Other Whites,,,2026-12-01T00:00:00
 Discrepancy,084692655342,Louis Jadot Chablis 1Er Cru 23 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Plymouth,1040948,Inventory Received,0.5,0.0,-0.5,Wine,Chardonnay,Inv Red,mi,2026-12-01T00:00:00
