@@ -185,7 +185,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 17224560128,Wine,6.22,,
 17224710011,Wine,22.59,,
 17224710202,Wine,12.09,,
-17224710219,Wine,20.59,3 free cases of Bonanza on 24 mix and match any wine from the Wagner Portfolio (Lowest SRP $34.99),
+17224710219,Wine,20.59,,
 17224710226,Wine,11.34,,
 17224712107,Wine,55.59,,
 17224713104,Wine,33.59,,
@@ -290,7 +290,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 185554000963,Wine,9.63,,
 185554000987,Wine,9.63,,
 185961000327,Wine,8.12,,
-185961000983,Wine,8.19,Buyer's Select,
+185961000983,Wine,8.19,,
 185977000014,Wine,28.8,,
 185977000021,Wine,12.07,,4|5|8|9|12
 185977000038,Wine,13.4,,
@@ -384,10 +384,10 @@ upc,Department,Buyer Cost,Deal,Buy Months
 198168773420,THC,6.3,,
 198168851333,THC,11.2,,
 198168881026,THC,11.2,,
-19855112004,Wine,30.43,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-19855132002,Wine,26.47,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-19855272005,Wine,15.81,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-19855282004,Wine,15.81,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
+19855112004,Wine,30.43,,12
+19855132002,Wine,26.47,,12
+19855272005,Wine,15.81,,12
+19855282004,Wine,15.81,,12
 198593202034,Spirits,15.44,Case1,
 198593266012,Spirits,15.44,Case1,
 198715066937,THC,9.0,,
@@ -1002,6 +1002,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 40951375116,Wine,14.76,,
 40951675117,Wine,12.76,,
 41409000062,Spirits,1.03,,
+41760029320,Spirits,4.25,case 1,
+41760029368,Spirits,6.12,case 1,
 41985310043,Wine,7.12,,
 41985310142,Wine,7.12,,
 41985310340,Wine,7.12,,
@@ -1144,8 +1146,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 51497240240,Spirits,33.69,Case 1,
 51497298371,Spirits,13.5,CASE 1,
 51497308322,Spirits,0.68,CASE 1,
-51497320782,Wine,15.62,"1 free Red, Rose, White on 6",
-51497320799,Wine,13.62,"1 free Red, Rose, White on 6",
+51497320782,Wine,15.62,,
+51497320799,Wine,13.62,,
 51497327149,Spirits,5.67,,
 51497359386,THC,10.0,Yellow,
 51497359393,THC,10.0,Purple,
@@ -1453,7 +1455,6 @@ upc,Department,Buyer Cost,Deal,Buy Months
 617768291054,Spirits,0.58,"1 on 6, free 80pf",
 617768291108,Spirits,9.81,,2|5|8|11
 617768291177,Spirits,14.76,"Buy Deep Every Month, EO Months Listed",2|5|8|11
-618109287514,Wine,8.42,,
 618397020015,Spirits,30.84,,
 618397200929,Spirits,30.13,,
 618397201902,Spirits,57.13,,
@@ -1549,11 +1550,11 @@ upc,Department,Buyer Cost,Deal,Buy Months
 638171083012,Wine,19.12,,
 638171823014,Wine,26.92,,
 638362696403,Spirits,13.54,,
-638729001000,Wine,6.18,Buyer's Select,
-638729001017,Wine,6.63,Buyer's Select,
-638729001024,Wine,6.18,Buyer's Select,
-638729001031,Wine,6.06,Buyer's Select,
-638729001338,Wine,6.59,Buyer's Select,
+638729001000,Wine,6.18,,
+638729001017,Wine,6.63,,
+638729001024,Wine,6.18,,
+638729001031,Wine,6.06,,
+638729001338,Wine,6.59,,
 63927787721,Spirits,0.11,,
 640656000131,Wine,10.09,,
 640656000148,Wine,12.09,,
@@ -1746,8 +1747,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 669185541045,THC,1.33,60 Day Reorder Time,
 669185541052,THC,1.33,60 Day Reorder Time,
 669185541069,THC,1.33,60 Day Reorder Time,
-669576018125,Wine,18.76,15cs purchase in month,
-669576018842,Wine,53.52,15cs purchase in month,
+669576018125,Wine,18.76,,
+669576018842,Wine,53.52,,
 669576018897,Wine,18.76,,
 669576019184,Wine,12.1,,3|4|7|8|10|11|12
 669576019207,Wine,13.43,,3|4|7|8|10|11|12
@@ -1757,10 +1758,10 @@ upc,Department,Buyer Cost,Deal,Buy Months
 669576019245,Wine,11.43,,3|4|7|8|10|11|12
 669576019252,Wine,13.43,,3|4|7|8|10|11|12
 669576019269,Wine,13.43,,3|4|7|8|10|11|12
-669576019283,Wine,35.43,15cs purchase in month,
-669576019344,Wine,40.1,15cs purchase in month,
+669576019283,Wine,35.43,,
+669576019344,Wine,40.1,,
 669576020449,Wine,16.1,,3|4|7|8|10|11|12
-669576020548,Wine,23.43,15cs purchase in month,
+669576020548,Wine,23.43,,
 669576020784,Wine,16.1,,3|4|7|8|10|11|12
 669576030042,Wine,12.1,,
 669576040430,Wine,12.1,,
@@ -2188,12 +2189,12 @@ upc,Department,Buyer Cost,Deal,Buy Months
 719973998503,Spirits,18.67,,
 719973999203,Spirits,3.71,,
 719973999302,Spirits,3.71,,
-720815042230,Wine,15.43,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-720815042339,Wine,13.43,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-720815042438,Wine,13.43,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-720815042537,Wine,15.1,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-720815110632,Wine,12.1,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
-720815120730,Wine,10.76,"Mix and Match 50cs, get 18cs Tito's 1.75L at $5/cs",12
+720815042230,Wine,15.43,,12
+720815042339,Wine,13.43,,12
+720815042438,Wine,13.43,,12
+720815042537,Wine,15.1,,12
+720815110632,Wine,12.1,,12
+720815120730,Wine,10.76,,12
 720815270039,Spirits,22.63,,
 720815270138,Spirits,34.63,,
 720815280038,Spirits,22.63,,2|3|5|7|9|11
@@ -2979,8 +2980,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 784585008834,Wine,6.67,,
 784585010479,Wine,6.67,,
 784585019113,Wine,16.79,,
-785214190753,Wine,53.42,3 case Buy within the chain - no support if not full cases,3|5|6|9|11|12
-785214290750,Wine,113.42,3 case Buy within the chain - no support if not full cases,3|5|6|9|11|12
+785214190753,Wine,53.42,,3|5|6|9|11|12
+785214290750,Wine,113.42,,3|5|6|9|11|12
 785214490754,Wine,37.59,,
 785214590751,Wine,20.73,,
 785214690758,Wine,37.59,,
@@ -3041,8 +3042,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 791930001457,Wine,14.83,,
 791930001495,Wine,13.5,,
 791930002508,Wine,15.5,,
-792468203016,Wine,6.31,Buyer's Select,
-792468203030,Wine,8.71,Buyer's Select,
+792468203016,Wine,7.33,,
+792468203030,Wine,8.71,,
 792468203078,Wine,6.48,,
 793150669189,Wine,9.42,,
 793150669196,Wine,9.42,,
@@ -3084,6 +3085,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 8000679000730,Spirits,35.58,,
 8000679000754,Spirits,34.58,,
 8000942012156,Wine,10.88,,
+8001291927511,Wine,8.42,,
 8001487001100,Wine,11.48,,
 8001487001148,Wine,11.48,,
 8001487006549,Wine,11.48,,
@@ -3498,7 +3500,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 80516135144,Wine,5.43,,
 80516160849,Wine,15.43,,
 80516160856,Wine,11.43,,9|10|11|12
-80516749341,Wine,14.86,Case 1,
+80516749341,Wine,14.86,,
 8051684350013,Wine,14.81,,
 8052049650533,Wine,6.24,,
 8052049651592,Wine,6.24,,
@@ -4631,7 +4633,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 816529020173,Spirits,24.08,,
 816805021405,Wine,5.27,,
 816805021696,Wine,6.58,,
-816805021948,Wine,9.08,Buyer's Select,
+816805021948,Wine,10.38,,
 817036010602,Wine,6.97,,
 817469010101,Spirits,19.67,,
 817469010309,Spirits,20.5,,
@@ -4712,8 +4714,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 81932049534,Spirits,18.67,,
 819451000053,Wine,10.57,,
 819451005003,Wine,10.57,,
-819451006000,Wine,90.28,Case 1,
-819451006505,Wine,33.85,Case 1,
+819451006000,Wine,90.28,,
+819451006505,Wine,33.85,,
 819451007007,Wine,9.46,,
 819588011786,Spirits,36.42,Rewards sale pricing,
 819588013179,Spirits,15.21,Rewards sale pricing,
@@ -5066,7 +5068,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 8253202,Spirits,0.67,Case 1,
 82544009046,Wine,8.39,,
 82544990047,Wine,8.39,,
-82544990474,Wine,8.39,1 free on 8,
+82544990474,Wine,8.39,,
 82544990528,Wine,8.39,,
 82544990719,Wine,8.39,,
 82544991266,Wine,8.39,,
@@ -6142,7 +6144,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000029626,Spirits,9.09,Deep Net,
 85000029749,Wine,3.43,,
 85000029756,Wine,3.43,,
-85000029862,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
+85000029862,Spirits,22.2,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
 85000029886,Wine,7.56,,1|3|6|9|10
 85000029893,Wine,7.56,,1|3|6|9|10
 85000029909,Wine,7.56,,1|3|6|9|10
@@ -7227,9 +7229,9 @@ upc,Department,Buyer Cost,Deal,Buy Months
 855439000691,Spirits,3.96,,
 855439000738,Spirits,3.96,,
 8556006,Wine,6.18,,
-855622000019,Wine,31.31,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,5|7|10|12
+855622000019,Wine,31.31,,5|7|10|12
 855622000118,Wine,31.31,,4|6|8
-855622000811,Wine,31.31,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,5|7|10|12
+855622000811,Wine,31.31,,5|7|10|12
 855622000910,Wine,12.65,,4|6|8
 855622000996,Wine,31.31,,4|6|8
 855675002299,Spirits,14.37,,
@@ -10373,7 +10375,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 98709670150,Wine,9.0,,
 98709670204,Wine,9.0,,
 98709972551,Spirits,25.75,,
-98709973008,Wine,15.0,Minnetonka,
+98709973008,Wine,15.0,,
 987116008991,Spirits,0.87,Case 1,
 990012961812,Spirits,40.4,,
 99988071058,Wine,5.92,,
