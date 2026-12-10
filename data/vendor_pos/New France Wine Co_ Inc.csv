@@ -1,12 +1,16 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Woodbury,1041046,083648000182,Pike Road Willamette Valley Pinot Noir 750ml,PikeRoadPN23,12,1.0,144.0,144.0,
-Bloomington,1040702,3760315310481,Rozelieures Organic Single Malt Whisky 700ml,RozelieuresOrganic,6,1.0,336.0,336.0,Store Request
-Bloomington,1040702,5016878600971,Adnams Single Malt Whisky 750ml,AdnamsSingleMalt,12,0.5,630.0,315.0,Store Request
-Bloomington,1040702,5060537700670,IWBC Chancer Peated Irish Whiskey 700ml,IrishChancer,12,0.5,426.0,213.0,Store Request
-Bloomington,1040702,664841021176,Ibar 3 Year Single Malt Whisky 700ml,Ibar3Yr,6,1.0,144.0,144.0,Store Request
-Stillwater,1040780,698450103466,Dos Amigos Tequila Blanco 750ml,DosAmigosBlanco,12,1.0,229.74,229.74,Store Request
-Woodbury,1040783,698450104463,Dos Amigos Tequila Reposado 750ml,DosAmigosReposado,12,2.0,275.63,551.26,
-Bloomington,1040702,819588015616,The Matsui Single Malt Mizunara Cask 700ml,MatsuiSingleMizunara,12,0.5,950.0,475.0,Store Request
-Bloomington,1040702,852955008163,10000 Drops Dem Apples Rum 750ml,10KDropsDem Apples,6,1.0,117.0,117.0,Store Request
-Bloomington,1040702,852955008187,"10,000 Drops Single Barrel Bourbon 750ml",10KDropsSingleBourbon,6,1.0,256.5,256.5,Store Request
-Bloomington,1040702,899119002452,Corsair Tennessee Single Malt Whiskey 750ml,CorsairTennesseeMalt,6,1.0,288.0,288.0,Store Request
+Bloomington,1041544,021037010190,Jeppson's Malort 750ml,JeppsonMalort,12,1.0,228.0,228.0,
+Woodbury,1041542,021037010190,Jeppson's Malort 750ml,JeppsonMalort,12,0.5,228.0,114.0,
+Bloomington,1041209,3113943204101,Billecart-Salmon Le Blanc de Blancs 750ml,BillecartGCBdB,12,0.5,1072.0,536.0,Store Request
+Bloomington,1041209,3760072420126,J Laurens Demoiselles Brut 750ml,LaurensDemoiselles,12,1.0,224.0,224.0,Store Request
+Roseville,1041330,761503313478,Pierre Guillemot Bourgogne Hautes-Cotes de Beaune Le Mont et Foret 750ml,GuillemotBourgogneHCB,12,0.25,440.0,110.0,Store Request
+Woodbury,1041404,810005380113,Kyro Pink Gin 750ml,KyroPinkGin,6,1.0,153.0,153.0,Store Request
+Blaine,PO0000004948,819588015616,The Matsui Single Malt Mizunara Cask 700ml,MatsuiSingleMizunara,12,0.5,950.0,0.0,
+Blaine,PO0000004948,837027009422,Jean Cave Trois Etoiles Armagnac 700ml,CaveTroisEtoiles,6,1.0,168.0,0.0,
+Woodbury,1041542,850995005753,"Jeppson's Malort 50ml
+",JeppsonMalort50,120,1.0,180.0,180.0,
+Chanhassen,1041555,852955008118,Lokal Vodka Liter,LokalVodka,12,1.0,126.0,126.0,
+Cottage Grove,1041556,852955008118,Lokal Vodka Liter,LokalVodka,12,1.0,126.0,126.0,
+Osseo,1041557,852955008118,Lokal Vodka Liter,LokalVodka,12,1.0,126.0,126.0,
+Blaine,1041554,852955008125,Lokal Vodka 1.75L,LokalVodka1.75,6,1.0,108.0,108.0,
+Woodbury,1041404,852955008187,"10,000 Drops Single Barrel Bourbon 750ml",10KDropsSingleBourbon,6,1.0,256.5,256.5,Store Request

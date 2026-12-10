@@ -1,9 +1,10 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Chanhassen,1040773,3274510003807,Dolin Dry Vermouth 375ml,50122,12,1.0,112.0,112.0,
-St. Louis Park,1040774,3274510003906,Dolin Rouge Vermouth 375ml,50124,12,1.0,112.0,112.0,
-Minnetonka,1040938,604331008386,Kuranui Sauvignon Blanc 750ml,PLUME_RIDGE_CA:Kuran,12,1.0,100.0,100.0,Store Request
-St. Louis Park,1041000,678113000158,Ercole Bianco DOC  Liter,90525,12,1.0,136.0,136.0,
-Minnetonka,1040938,678113000165,Ercole Monferratto Rosso Liter,90500,12,1.0,136.0,136.0,Store Request
-St. Louis Park,1041000,678113000172,Ercole Rose DOC Liter,TPG_NJ:ErcoleRose_23,12,1.0,136.0,136.0,
-Roseville,1040825,853396007180,King's County Straight Bourbon 750ml,97100,6,2.0,316.0,632.0,Store Request
-St. Louis Park,1041000,854657002937,Piazza Grande Lambrusco Spuman 750ml,CANTINA_DI_CARPI_DI:,12,1.0,112.0,112.0,
+St. Louis Park,1041502,3274510003791,Dolin Dry Vermouth 750ml,50120,12,1.0,152.0,152.0,
+Chanhassen,1041501,3274510003807,Dolin Dry Vermouth 375ml,50122,12,1.0,112.0,0.0,
+St. Louis Park,1041502,3274510003807,Dolin Dry Vermouth 375ml,50122,12,1.0,112.0,112.0,
+St. Louis Park,1041343,678113000165,Ercole Monferratto Rosso Liter,90500,12,1.0,136.0,136.0,
+St. Louis Park,1041343,8052740494580,Terre Dei Buth Frizzante Rosato 750ml,31801,12,1.0,120.0,120.0,
+St. Louis Park,1041343,853868006680,Pavette Pinot Noir 750ml,16012,12,1.0,116.0,116.0,
+Woodbury,1041394,854657002937,Piazza Grande Lambrusco Spuman 750ml,CANTINA_DI_CARPI_DI:,12,1.0,112.0,112.0,
+St. Louis Park,1041343,860001082616,Tembo Pinot Noir 750ml,ENOS_CA:TemboPinotNo,12,1.0,128.0,128.0,
+Chanhassen,1041501,860003233306,Old Louisville Kentucky Series Bourbon 750ml,860003233306,6,1.0,264.0,0.0,
