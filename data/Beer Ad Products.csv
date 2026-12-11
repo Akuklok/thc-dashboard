@@ -79,9 +79,9 @@ upc,kind,target_wos,week,item
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
 094922681836,weekly,4.5,2026-11-12,Weston O'Malley's Irish Cream
-071990301286,weekly,4.5,2026-11-12,Coors Light 24pk 16oz can
+071990301033,weekly,4.5,2026-11-12,Coors Light 16oz can
 034100576530,weekly,4.5,2026-11-12,Miller Lite
-5543400014,weekly,4.5,2026-11-12,Coors Banquet 24pk 16oz can
+071990386429,weekly,4.5,2026-11-12,Coors Banquet 15pk 16oz can
 087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
 087692020295,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Lemonade 4pk 12oz can
 087692020301,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 8pk 12oz can
@@ -117,13 +117,14 @@ upc,kind,target_wos,week,item
 860012130191,weekly,4.5,2026-11-12,Carbliss Watermelon 4pk 12oz can
 860013475734,weekly,4.5,2026-11-12,Carbliss Backyard Bliss Variety Pack 8pk 12oz can
 860007988837,weekly,4.5,2026-11-12,Carbliss Variety Pack 8pk 12oz can
-850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
 860001338553,weekly,4.5,2026-11-12,Carbliss Black Raspberry 4pk 12oz can
+850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
 860001338560,weekly,4.5,2026-11-12,Carbliss Cranberry 4pk 12oz can
 860001338546,weekly,4.5,2026-11-12,Carbliss Lemon Lime 4pk 12oz can
 860001988826,weekly,4.5,2026-11-12,Carbliss Black Cherry 4pk 12oz can
 860013475727,weekly,4.5,2026-11-12,Carbliss Grapefruit 4pk 12oz can
 860001338584,weekly,4.5,2026-11-12,Carbliss Passion Fruit 4pk 12oz can
+860007988875,weekly,4.5,2026-11-12,Carbliss Pineapple 4pk 12oz can
 338515,weekly,4.5,2026-11-12,Carbliss Lemon Lime 12oz can
 850076378028,weekly,4.5,2026-11-12,Carbliss Lemon Iced Tea 4pk 12oz can
 850076378110,weekly,4.5,2026-11-12,Carbliss Cocktail Blackberry Moscow Mule 4pk 12oz can
@@ -131,7 +132,6 @@ upc,kind,target_wos,week,item
 850076378134,weekly,4.5,2026-11-12,Carbliss Cocktail Mango Margarita 4pk 12oz can
 850076378141,weekly,4.5,2026-11-12,Carbliss Cocktail Mai Tai 4pk 12oz can
 860007988844,weekly,4.5,2026-11-12,Carbliss Margarita 4pk 12oz can
-860007988875,weekly,4.5,2026-11-12,Carbliss Pineapple 4pk 12oz can
 860013475710,weekly,4.5,2026-11-12,Carbliss Blonde Orange 4pk 12oz can
 860012130139,weekly,4.5,2026-11-12,Carbliss Black Cherry 19.2oz can
 860012130153,weekly,4.5,2026-11-12,Carbliss Cherry Limeade 19.2oz can
