@@ -2,83 +2,79 @@
   RECOMMENDED SPIRITS ORDER          Friday, Dec 11, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 10 - refreshes automatically)
+  Gross need (all stores) .....  $    261,624
+  Coverable by transfer .......  $    103,858   (40%)
+  NET BUY from vendors ........  $    445,356   <- the order
 
-  Gross need (all stores) .....  $    281,388
-  Coverable by transfer .......  $    111,871   (40%)
-  NET BUY from vendors ........  $    451,047   <- the order
-
-  219 items   |   34,194 units to buy   |   18,035 units to rebalance
-  Transfers: 985 moves  -  787 urgent (257 stockouts, 530 under 2wk), 198 routine
+  217 items   |   33,716 units to buy   |   17,515 units to rebalance
+  Transfers: 964 moves  -  721 urgent (215 stockouts, 506 under 2wk), 243 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 153 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 151 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Kessler Blended Whiskey 1.75L        12u/2cs            $0     13     0   OUT
-   2  Austin Cocktails Orange Margarita 4  18u/3cs          $156     20     0   OUT
-   3  Jim Beam Bowling Pin 750ml           2u/2cs           $160      2     0   OUT
-   4  Fleischmanns Blended Whiskey 1.75L   6u/1cs            $73      4     0   OUT
-   5  Bombay Gin 750ml                     12u/1cs          $156      2     0   OUT
+   1  Austin Cocktails Orange Margarita 4  18u/3cs          $156     20     0   OUT
+   2  Jim Beam Bowling Pin 750ml           2u/2cs           $160      2     0   OUT
+   3  Kessler Blended Whiskey 1.75L        12u/2cs          $161     13     0   OUT
+   4  Smirnoff Orange Vodka Liter          12u/1cs          $131      5     0   OUT
+   5  Fleischmanns Blended Whiskey 1.75L   6u/1cs            $73      4     0   OUT
    6  Cabin Still Bourbon 1.75L            6u/1cs            $86      1     0   OUT
    7  Deep Eddy Orange Vodka Liter         12u/1cs          $193      1     0   OUT
    8  Carolans Salted Caramel Irish Cream  6u/1cs            $63      1     0   OUT
    9  Proper Twelve Irish Whiskey 1.75L    6u/1cs           $189      7     0   0.5
   10  Ole Smoky Advent Calendar 50ml Pack  24u/6cs          $630     26     0   0.6
-  11  99 Bananas 50ml                      1320u/11cs       $793   1297    19   0.9
-  12  Austin Cocktails Ruby Red 4pk 8oz c  6u/1cs            $10      6     0   1.0
-  13  Chica Chida Peanut Butter Tequila 7  24u/4cs          $414     21     0   1.3
-  14  Merrys Irish Cream Liter             12u/1cs          $172      8     0   1.5
-  15  Phillips Vodka 1.75L                 234u/39cs      $2,029    239     7   1.7
-  16  New Amsterdam Lemon 1.75L            198u/33cs      $3,097     15     4   1.7
-  17  Evan Williams Bourbon 1.75L          204u/34cs      $3,548    173     0   1.8
-  18  New Amsterdam Peach Vodka 750ml      24u/2cs          $216     27     0   1.8
-  19  Eagle Rare Single Barrel 750ml       246u/41cs     $12,172    209    14   2.0
-  20  Grey Goose Vodka Liter               48u/8cs          $933     63    14   2.0
-  ...and 199 more in the full list.
+  11  Admiral Nelson's Cherry Spiced 1.75  12u/2cs          $128     11     0   0.7
+  12  99 Bananas 50ml                      1320u/11cs       $793   1289    17   0.8
+  13  Chica Chida Peanut Butter Tequila 7  24u/4cs          $414     24     0   0.9
+  14  Austin Cocktails Ruby Red 4pk 8oz c  6u/1cs            $10      6     0   1.0
+  15  New Amsterdam Apple Vodka 1.75L      414u/69cs      $6,343     28     0   1.4
+  16  Merrys Irish Cream Liter             12u/1cs          $172      8     0   1.5
+  17  Kinky Liqueur Party Bucket 50ml 20p  6u/1cs            $80      7     0   1.6
+  18  New Amsterdam Lemon 1.75L            198u/33cs      $3,097     15     4   1.7
+  19  Evan Williams Bourbon 1.75L          204u/34cs      $3,548    169     0   1.9
+  20  New Amsterdam Peach Vodka 750ml      24u/2cs          $216     24     0   1.9
+  ...and 197 more in the full list.
 
-  NEEDS REVIEW (153 items the system isn't fully sure about - check before ordering):
-    Kessler Blended Whiskey 1.75L             No cost data - verify price; Margin over 95% - check retail
-    Bombay Gin 750ml                          Buy-month stock-up ($156 to next deal) - confirm
+  NEEDS REVIEW (151 items the system isn't fully sure about - check before ordering):
+    Smirnoff Orange Vodka Liter               Buy-month stock-up ($131 to next deal) - confirm
     Deep Eddy Orange Vodka Liter              Buy-month stock-up ($193 to next deal) - confirm
     Carolans Salted Caramel Irish Cream 750m  Buy-month stock-up ($63 to next deal) - confirm
+    New Amsterdam Apple Vodka 1.75L           Large buy ($6,343) - confirm; Buy-month stock-up ($6,343 to next deal) - confirm
     New Amsterdam Lemon 1.75L                 Buy-month stock-up ($3,097 to next deal) - confirm
     Evan Williams Bourbon 1.75L               Buy-month stock-up ($3,548 to next deal) - confirm
-    Eagle Rare Single Barrel 750ml            Large buy ($12,172) - confirm
-    New Amsterdam Apple Vodka 1.75L           Large buy ($5,764) - confirm; Buy-month stock-up ($5,764 to next deal) - confirm
-    Windsor Canadian 1.75L                    Margin looks off - check retail/cost; Large buy ($7,142) - confirm; Buy-month stock-up ($7,142 to next deal) - confirm
-    Jim Beam Bourbon 1.75L                    Large buy ($23,384) - confirm; Buy-month stock-up ($23,384 to next deal) - confirm
     Blackheart Spiced Rum 750ml               Buy-month stock-up ($215 to next deal) - confirm
     Basil Hayden Red Wine Cask Finish 750ml   Buy-month stock-up ($270 to next deal) - confirm
-    E&J Brandy 1.75L                          Large buy ($6,042) - confirm; Buy-month stock-up ($6,042 to next deal) - confirm
-    Svedka Vodka Traveler                     Large buy ($4,835) - confirm; Buy-month stock-up ($4,835 to next deal) - confirm
+    Svedka Vodka Traveler                     Large buy ($4,931) - confirm; Buy-month stock-up ($4,931 to next deal) - confirm
     New Amsterdam Passionfruit 1.75L          Buy-month stock-up ($2,250 to next deal) - confirm
-    ...and 138 more (see Needs Review tab).
+    Lunazul Reposado Tequila Liter            Large buy ($8,269) - confirm
+    Buffalo Trace 750ml                       Large buy ($10,343) - confirm
+    Jim Beam Bourbon 1.75L                    Large buy ($22,485) - confirm; Buy-month stock-up ($22,485 to next deal) - confirm
+    New Amsterdam Vodka 1.75L                 Large buy ($33,072) - confirm; Buy-month stock-up ($33,072 to next deal) - confirm
+    E&J Brandy 1.75L                          Large buy ($5,724) - confirm; Buy-month stock-up ($5,724 to next deal) - confirm
+    ...and 136 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (51 discontinued items still selling/low - run down stock):
-    Bailey's Irish Cream Liter                  (would have bought 12u)
+  BEING REMOVED - DO NOT REORDER (52 discontinued items still selling/low - run down stock):
+    Absolut Vodka 1.75L                         (would have bought 6u)
     Bailey's Vanilla Mint Shake 750ml           (would have bought 12u)
     Buffalo Trace 1.75L                         (would have bought 90u)
-    Buffalo Trace Bourbon Liter                 (would have bought 108u)
-    Captain Morgan Silver Rum 1.75L             (would have bought 36u)
+    Buffalo Trace Bourbon Liter                 (would have bought 120u)
+    Captain Morgan Silver Rum 1.75L             (would have bought 30u)
     Cazadores Blanco Tequila 750ml              (would have bought 12u)
-    Cazadores Reposado Tequila 750ml            (would have bought 108u)
+    Cazadores Reposado Tequila 750ml            (would have bought 96u)
     Clase Azul Reposado Tequila 750ml           (would have bought 6u)
     Crystal head Vodka 750ml                    (would have bought 36u)
     Dekuyper Anisette 750ml                     (would have bought 1u)
     Don Julio Anejo Tequila 750ml               (would have bought 12u)
     Don Julio Blanco Tequila 750ml              (would have bought 6u)
-    Don Julio Reposado Tequila 750ml            (would have bought 384u)
+    Don Julio Reposado Tequila 750ml            (would have bought 366u)
     Evan Williams 100 Proof Liter               (would have bought 12u)
     Fris Vodka 1.75L                            (would have bought 162u)
-    ...and 36 more (see Being Removed tab).
+    ...and 37 more (see Being Removed tab).
 
-  WAIT FOR BUY-MONTH (7 routine deal items out of their buy month - $2,181 cheaper to buy in-month):
+  WAIT FOR BUY-MONTH (5 routine deal items out of their buy month - $1,645 cheaper to buy in-month):
     Angel's Envy Bourbon 375ml                  Wait for buy-month (Feb, May, Jul, Sep, Nov)
-    Bulleit Bourbon 1.75L                       Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Canadian Club 1.75L                         Wait for buy-month (Feb, May, Aug, Nov)
-    Redwood Empire Pipe Dream Bourbon 750ml     Wait for buy-month (Mar, Apr, Sep, Oct)
     Smirnoff Red White and Berry 1.75L          Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Smirnoff Vodka Traveler                     Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     St Germain Elderflower Liqueur 750ml        Wait for buy-month (Feb, May, Jul, Sep, Nov)
