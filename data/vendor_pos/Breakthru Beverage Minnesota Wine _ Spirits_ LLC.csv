@@ -1,153 +1,55 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Minnetonka,1041253,012354001046,Penfold's Max's Shiraz/Cab 750ml,9237991,6,1.0,72.0,72.0,
-Plymouth,1041277,012354004290,19 Crimes Cali Red 750ml,9439503,12,1.0,88.0,88.0,
-St. Louis Park,1041339,019855132002,Schramsberg Brut Rose 750ml,9788346,12,1.0,384.0,384.0,Distro Deal
-Minneapolis,1041243,019855272005,Mirabelle by Schramsberg Brut 750ml,1973148,12,1.0,256.0,256.0,Distro Deal
-Plymouth,1041280,019855272005,Mirabelle by Schramsberg Brut 750ml,1973148,12,1.0,256.0,256.0,Distro Deal
-St. Louis Park,1041339,019855272005,Mirabelle by Schramsberg Brut 750ml,1973148,12,1.0,256.0,256.0,Distro Deal
-Minneapolis,1041243,019855282004,Mirabelle by Schramsberg Brut Rose 750ml,1973247,12,1.0,256.0,256.0,Distro Deal
-Plymouth,1041280,019855282004,Mirabelle by Schramsberg Brut Rose 750ml,1973247,12,1.0,256.0,256.0,Distro Deal
-St. Louis Park,1041339,019855282004,Mirabelle by Schramsberg Brut Rose 750ml,1973247,12,1.0,256.0,256.0,Distro Deal
 Cottage Grove,1041487,070655910054,Mr & Mrs T Sweet & Sour 1.75L,9245839,6,1.0,45.0,45.0,
 Ramsey,1041480,070655910078,Mr & Mrs T Margarita 1.75L,9161035,6,1.0,45.0,45.0,
 Cottage Grove,1041487,070655912300,Mr & Mrs T Sweet & Sour Liter,9004811,6,1.0,26.05,26.05,
-Woodbury,1041450,070655912300,Mr & Mrs T Sweet & Sour Liter,9004811,6,1.0,26.05,26.05,
-Woodbury,1041450,074993024770,Barritt's Ginger Beer 6pk 12oz can,9021845,4,1.0,27.0,27.0,
 Minneapolis,1041151,080244009212,Buffalo Trace 1.75L,9031300,6,1.0,225.0,225.0,2027 BTAC Allocations
 Cottage Grove,1041154,080244009229,Buffalo Trace Bourbon Liter,9031302,12,1.0,255.0,255.0,2027 BTAC Allocations
 Minneapolis,1041151,080244009229,Buffalo Trace Bourbon Liter,9031302,12,2.0,255.0,510.0,2027 BTAC Allocations
-Woodbury,1041155,080244009229,Buffalo Trace Bourbon Liter,9031302,12,1.0,255.0,255.0,2027 BTAC Allocations
 Minneapolis,1041151,080660001159,1792 Full Proof 750ml,9243619,6,1.0,221.0,221.0,2027 BTAC Allocations
 Minneapolis,1041151,083089004046,Corazon Anejo Tequila Buffalo Trace Finish,9806127,6,1.0,175.5,175.5,2027 BTAC Allocations
-St. Louis Park,1041481,083664107360,Glenfiddich 12 Year 750ml,9001621,12,1.0,405.0,405.0,
-Plymouth,1041482,083664868735,Sailor Jerry Spiced Rum 1.75L,9001703,6,1.0,112.5,112.5,
-Woodbury,1041450,083664868735,Sailor Jerry Spiced Rum 1.75L,9001703,6,1.0,112.5,112.5,
-St. Louis Park,1041481,083664868919,Milagro Silver Tequila 750ml,9001700,6,1.0,107.0,107.0,
 Minneapolis,1041503,083664868940,Milagro Reposado Tequila 750ml,9001701,6,1.0,107.0,107.0,
 Cottage Grove,1041487,083664869282,Reyka Vodka Liter,9001706,6,1.0,108.0,0.0,
-St. Louis Park,1041481,083664869282,Reyka Vodka Liter,9001706,6,1.0,108.0,108.0,
 Cottage Grove,1041487,083664869725,Reyka Vodka 1.75L,9019698,6,1.0,157.5,157.5,
-Plymouth,1041482,083664869725,Reyka Vodka 1.75L,9019698,6,1.0,157.5,157.5,
 Cottage Grove,1041487,083664872497,Tullamore Dew Irish Whiskey 1.75L,9027858,6,1.0,202.5,202.5,
 Minneapolis,1041503,083664872497,Tullamore Dew Irish Whiskey 1.75L,9027858,6,1.0,202.5,202.5,
-Woodbury,1041450,083664872497,Tullamore Dew Irish Whiskey 1.75L,9027858,6,1.0,202.5,202.5,
-St. Louis Park,1041337,084692400546,Louis Jadot Beaujolais Village 750ml,9750767,12,1.0,104.0,0.0,
-Woodbury,1041388,086785000039,Cavit Pinot Grigio 1.5L,9735200,6,1.0,52.0,52.0,
-St. Louis Park,1041337,086785750613,Callia Bella Syrah Malbec 750ml,9736192,12,1.0,112.0,0.0,
-Cottage Grove,1041222,087872630931,Stella Rosa Blueberry 750ml,9746454,12,1.0,96.0,96.0,
-Minneapolis,1041241,087872632232,Stella Rosa Pink 750ml,9747145,12,1.0,96.0,96.0,
 Minneapolis,1041503,088004000073,Taaka Vodka 375ml,9031610,24,1.0,57.94,57.94,
 Cottage Grove,1041487,08800400033,Rich & Rare Canadian Whiskey 1.75L,9220008,6,1.0,58.5,58.5,
 Minneapolis,1041151,088004004880,Caribou Crossing Canadian Whisky 750ml,9186980,3,1.0,128.25,128.25,2027 BTAC Allocations
 Cottage Grove,1041154,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,2.0,247.5,495.0,2027 BTAC Allocations
 Minneapolis,1041151,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,6.0,247.5,1485.0,2027 BTAC Allocations
-Minnetonka,1041158,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,1.0,247.5,247.5,2027 BTAC Allocations
-Plymouth,1041160,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,1.0,247.5,247.5,2027 BTAC Allocations
 Ramsey,1041161,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,1.0,247.5,247.5,2027 BTAC Allocations
-St. Louis Park,1041164,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,2.0,247.5,495.0,2027 BTAC Allocations
-Woodbury,1041155,088004005498,E.H. Taylor Small Batch 750ml,9184186,6,1.0,247.5,247.5,2027 BTAC Allocations
 Ramsey,1041480,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,
 Cottage Grove,1041564,088004010126,Taaka Vodka 1.75L,9031608,6,2.0,52.71,105.42,Store Request
-Minneapolis,1041503,088004010126,Taaka Vodka 1.75L,9031608,6,2.0,52.71,105.42,
+Minneapolis,1041503,088004010126,Taaka Vodka 1.75L,9031608,6,2.0,52.71,52.71,
 Ramsey,1041480,088004010126,Taaka Vodka 1.75L,9031608,6,1.0,52.71,52.71,
-St. Louis Park,1041481,088004010126,Taaka Vodka 1.75L,9031608,6,1.0,52.71,52.71,
-Woodbury,1041450,088004010126,Taaka Vodka 1.75L,9031608,6,1.0,52.71,52.71,
 Ramsey,1041480,088004010133,Taaka Vodka Liter,9031606,12,1.0,72.0,72.0,
-Woodbury,1041450,088004010133,Taaka Vodka Liter,9031606,12,1.0,72.0,72.0,
 Minneapolis,1041503,088004011543,Taaka Vodka 750ml,9031611,12,1.0,54.0,54.0,
-Plymouth,1041482,088004011543,Taaka Vodka 750ml,9031611,12,1.0,54.0,54.0,
-Plymouth,1041482,088004012755,Platinum Vodka 750ml,9220002,12,1.0,67.33,67.33,
 Cottage Grove,1041564,088004022754,Platinum Vodka Liter,9231167,12,1.0,99.0,99.0,Store Request
 Ramsey,1041480,088004022754,Platinum Vodka Liter,9231167,12,1.0,99.0,99.0,
 Minneapolis,1041503,088004026141,Fris Vodka 1.75L,9612242,6,10.0,42.5,425.0,
-St. Louis Park,1041481,088004026141,Fris Vodka 1.75L,9612242,6,2.0,42.5,85.0,
-Minneapolis,1041151,088004027841,George T Stagg Bourbon 750ml,9812542,3,0.33,349.75,116.57,2027 BTAC Allocations
+Minneapolis,1041151,088004027841,George T Stagg Bourbon 750ml,9812542,3,0.33,349.75,0.0,2027 BTAC Allocations
 Minneapolis,1041151,088004029029,Corazon Tequila Reposado Weller Finish Barrel 750ml,9799996,6,1.0,180.0,180.0,2027 BTAC Allocations
-Minneapolis,1041503,088004029296,Fireball Party Bucket,9295393,6,2.0,71.05,142.1,
+Minneapolis,1041503,088004029296,Fireball Party Bucket,9295393,6,2.0,71.05,23.68,
 Ramsey,1041480,088004035785,Yukon Jack 50ml,9408478,120,1.0,71.05,71.05,
-Plymouth,1041482,088004048273,Canadian Mist 1.75L,30221,6,1.0,45.0,45.0,
 Minneapolis,1041151,088004064068,Sazerac Rye Single Barrel 750ml,9772516,6,1.0,121.5,121.5,2027 BTAC Allocations
-Plymouth,1041482,088004069148,Fireball Blazin' Apple 750ml,9768706,12,1.0,99.0,99.0,
 Minneapolis,1041503,088004069155,Fireball Blazin' Apple 50ml,9768707,120,2.0,71.05,142.1,
-Minnetonka,1041525,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,1.0,99.0,99.0,
 Minneapolis,1041503,088004086954,Fireball Torch'd Vanilla 50ml,9802240,120,1.0,71.05,71.05,
-Minneapolis,1041503,088004144449,Dr McGillicuddys Mentholmint Traveler,9227389,12,1.0,117.0,117.0,
+Minneapolis,1041503,088004144449,Dr McGillicuddys Mentholmint Traveler,9227389,12,1.0,117.0,0.0,
 Cottage Grove,1041487,088004144708,Fireball Whisky 50ml,9220188,120,2.0,71.05,142.1,
 Minneapolis,1041503,088004144708,Fireball Whisky 50ml,9220188,120,6.0,71.05,426.31,
-Plymouth,1041482,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
 Ramsey,1041480,088004144708,Fireball Whisky 50ml,9220188,120,6.0,71.05,426.31,
-St. Louis Park,1041481,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
-Woodbury,1041450,088004144708,Fireball Whisky 50ml,9220188,120,3.0,71.05,213.16,
 Minneapolis,1041503,088004148218,Dr McGillicuddys Cherry Liter,9031400,12,1.0,153.0,153.0,
 Cottage Grove,1041487,088004148225,Dr McGillicuddys Cherry Traveler,9031405,12,1.0,117.0,0.0,
 Ramsey,1041480,088004700256,Canadian Hunter 1.75L,9031311,6,1.0,76.5,76.5,
-St. Louis Park,1041481,088004700256,Canadian Hunter 1.75L,9031311,6,1.0,76.5,76.5,
-Minnetonka,1041525,088544018910,Southern Comfort 1.75L,9007726,6,1.0,90.0,90.0,
-Plymouth,1041277,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,
-Cottage Grove,1041222,089121850022,Ariel Cabernet Sauvignon N/A 750ml,9014996,12,1.0,104.0,104.0,
 Cottage Grove,1041154,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,0.0,2027 BTAC Allocations
-Minneapolis,1041151,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,127.7,2027 BTAC Allocations
-Plymouth,1041160,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,127.7,2027 BTAC Allocations
+Minneapolis,1041151,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,0.0,2027 BTAC Allocations
 Ramsey,1041161,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,0.0,2027 BTAC Allocations
-St. Louis Park,1041164,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,127.7,2027 BTAC Allocations
-Woodbury,1041155,089319123679,Old Rip Van Winkle 10yr 750ml,9186989,3,0.33,383.15,127.7,2027 BTAC Allocations
-Minneapolis,1041151,089319123723,Pappy Van Winkle's 15yr 750ml,9186992,3,0.33,677.25,225.73,2027 BTAC Allocations
+Minneapolis,1041151,089319123723,Pappy Van Winkle's 15yr 750ml,9186992,3,0.33,677.25,0.0,2027 BTAC Allocations
 Cottage Grove,1041154,089319123730,Van Winkle Special Reserve 12yr 750ml,9186991,3,0.33,450.0,0.0,2027 BTAC Allocations
-Minneapolis,1041241,089819042401,Stags' Leap Cabernet Sauvignon Napa 750ml,9764918,12,0.5,464.0,232.0,
-Plymouth,1041277,089819042401,Stags' Leap Cabernet Sauvignon Napa 750ml,9764918,12,0.5,464.0,232.0,
-St. Louis Park,1041337,089819042401,Stags' Leap Cabernet Sauvignon Napa 750ml,9764918,12,1.0,464.0,0.0,
-Cottage Grove,1041222,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,1.0,160.0,160.0,
-Plymouth,1041289,669576019344,Duckhorn Napa Cab Sauvignon 750ml,9769148,12,1.0,480.0,480.0,Store Request
 Cottage Grove,1041487,682131859995,Kickled Mary Extra Spicy 32oz,9695395,12,1.0,88.75,88.75,
-St. Louis Park,1041481,682131859995,Kickled Mary Extra Spicy 32oz,9695395,12,1.0,88.75,88.75,
-Plymouth,1041482,682131860038,Kickled Mary Bloody Mary Mix 32oz,9776733,12,1.0,88.75,88.75,
-Cottage Grove,1041224,720815042230,Routestock Cabernet Sauvignon 750ml,9793344,12,1.0,184.0,184.0,Distro Deal
-Minneapolis,1041243,720815042230,Routestock Cabernet Sauvignon 750ml,9793344,12,1.0,184.0,184.0,Distro Deal
-Minnetonka,1041255,720815042230,Routestock Cabernet Sauvignon 750ml,9793344,12,1.0,184.0,184.0,Distro Deal
-Plymouth,1041280,720815042230,Routestock Cabernet Sauvignon 750ml,9793344,12,1.0,184.0,184.0,Distro Deal
-Ramsey,1041296,720815042230,Routestock Cabernet Sauvignon 750ml,9793344,12,1.0,184.0,184.0,Distro Deal
-Cottage Grove,1041224,720815042339,Routestock Chardonnay 750ml,9777437,12,1.0,144.0,144.0,Distro Deal
-Minneapolis,1041243,720815042339,Routestock Chardonnay 750ml,9777437,12,1.0,144.0,144.0,Distro Deal
-Plymouth,1041280,720815042339,Routestock Chardonnay 750ml,9777437,12,1.0,144.0,144.0,Distro Deal
-Ramsey,1041296,720815042339,Routestock Chardonnay 750ml,9777437,12,1.0,144.0,144.0,Distro Deal
-Woodbury,1041391,720815042339,Routestock Chardonnay 750ml,9777437,12,1.0,144.0,144.0,Distro Deal
-Cottage Grove,1041224,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-Minneapolis,1041243,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-Plymouth,1041280,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-Ramsey,1041296,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-St. Louis Park,1041339,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-Woodbury,1041391,720815042438,Routestock Sauvignon Blanc 750ml,9787094,12,1.0,144.0,144.0,Distro Deal
-Cottage Grove,1041224,720815042537,Routestock Pinot Noir 750ml,9749114,12,1.0,164.0,164.0,Distro Deal
-Minneapolis,1041243,720815042537,Routestock Pinot Noir 750ml,9749114,12,1.0,164.0,164.0,Distro Deal
-Plymouth,1041280,720815042537,Routestock Pinot Noir 750ml,9749114,12,1.0,164.0,164.0,Distro Deal
-Ramsey,1041296,720815042537,Routestock Pinot Noir 750ml,9749114,12,1.0,164.0,164.0,Distro Deal
-Cottage Grove,1041224,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,1.0,128.0,128.0,Distro Deal
-Minneapolis,1041243,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,1.0,128.0,128.0,Distro Deal
-Minnetonka,1041255,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,1.0,128.0,128.0,Distro Deal
-Plymouth,1041280,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,2.0,128.0,256.0,Distro Deal
-Ramsey,1041296,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,1.0,128.0,128.0,Distro Deal
-St. Louis Park,1041339,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,2.0,128.0,256.0,Distro Deal
-Woodbury,1041391,720815110632,Bisol Jeio Prosecco DOC 750ml,9244336,12,1.0,128.0,128.0,Distro Deal
-Cottage Grove,1041224,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-Minneapolis,1041243,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-Minnetonka,1041255,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-Plymouth,1041280,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-Ramsey,1041296,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-St. Louis Park,1041339,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-Woodbury,1041391,720815120730,Frenzy Sauvignon Blanc 750ml,9773427,12,1.0,112.0,112.0,Distro Deal
-St. Louis Park,1041337,769611500384,Sonoma Cutrer Pinot Noir 750ml,9784325,12,1.0,200.0,0.0,
 Minneapolis,1041503,812066020553,Macallan 12 Yr Sherry Oak 750ml,9047048,12,1.0,800.0,800.0,
 Ramsey,1041480,812066020553,Macallan 12 Yr Sherry Oak 750ml,9047048,12,1.0,800.0,800.0,
-Minnetonka,1041525,812066021598,Macallan Double Cask 12yr 750ml,9234321,12,0.5,683.0,341.5,
 Ramsey,1041480,812066021598,Macallan Double Cask 12yr 750ml,9234321,12,1.0,683.0,683.0,
-Plymouth,1041277,847159002024,Creamery Chardonnay 750ml,9295405,12,1.0,91.0,91.0,
 Minneapolis,PO0000004945,850033600049,XXI RTD Chocolate Peppermint Martini 750ml,9801992,6,1.83,0.0,0.0,Free Goods
-St. Louis Park,1041337,850040686029,Une Femme Red Blend Can 250ml,9752207,24,1.0,72.0,0.0,
-St. Louis Park,1041337,850040686166,Une Femme Chardonnay Can 250ml,9752195,24,1.0,72.0,0.0,
-Plymouth,1041277,853086008008,Fit Vine Cabernet Sauvignon 750ml,9326987,12,1.0,120.0,120.0,
 Minneapolis,1041151,88004063702,Buffalo Trace Single Barrel 750ml,9730991,12,1.0,252.0,252.0,2027 BTAC Allocations
-St. Louis Park,1041337,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,1.0,208.0,0.0,
-Woodbury,1041388,890409002794,Daou Pessimist Red Blend 750ml,9746216,12,1.0,144.0,144.0,
 Cottage Grove,1041487,898563002506,Carpano Antica Formula 375ml,9158655,12,1.0,180.0,180.0,
-Plymouth,1041482,898563002506,Carpano Antica Formula 375ml,9158655,12,1.0,180.0,180.0,
-Cottage Grove,1041222,898756001477,Line 39 Pinot Noir 750ml,9179063,12,1.0,80.0,80.0,
