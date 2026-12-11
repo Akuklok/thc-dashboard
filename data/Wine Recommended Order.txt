@@ -2,83 +2,81 @@
   RECOMMENDED WINE ORDER          Friday, Dec 11, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 10 - refreshes automatically)
+  Gross need (all stores) .....  $    162,335
+  Coverable by transfer .......  $     75,554   (47%)
+  NET BUY from vendors ........  $    191,956   <- the order
 
-  Gross need (all stores) .....  $    168,833
-  Coverable by transfer .......  $     77,865   (46%)
-  NET BUY from vendors ........  $    187,452   <- the order
-
-  216 items   |   21,729 units to buy   |   9,647 units to rebalance
-  Transfers: 1,025 moves  -  838 urgent (313 stockouts, 525 under 2wk), 187 routine
+  222 items   |   22,076 units to buy   |   9,291 units to rebalance
+  Transfers: 968 moves  -  780 urgent (252 stockouts, 528 under 2wk), 188 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 152 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 156 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  90+ Cellars DOC Prosecco Lot 50 (si  480u/20cs      $1,303    474     0   OUT
-   2  Vieux Telegraphe CDP 16              12u/1cs          $702     11     0   OUT
-   3  Moet & Chandon Imperial Ice 750ml    1u/1cs             $0      1     0   OUT
-   4  La Vieille Ferme Rouge 3L Box        6u/1cs           $112      5     0   OUT
-   5  Barefoot Butter Chard 1.5L           6u/1cs            $31      4     0   OUT
-   6  Provisions Chardonnay 3L Box         4u/1cs            $52      4     0   OUT
-   7  Mainova Verdelho 750ml               12u/1cs          $176      7     0   OUT
-   8  LaMarca Prosecco 187ml               24u/1cs           $95      7     0   OUT
-   9  Staglin Estate Chardonnay 750ml      1u/1cs            $59      1     0   OUT
-  10  Quinta Seara d'Ordens Tawny 750ml    1u/1cs             $9      1     0   OUT
-  11  Indian Island Wita-Pa/ D             3u/3cs            $32      3     0   OUT
-  12  Pigro Trentino Pinot Grigio          2u/2cs            $17      2     0   OUT
-  13  Barefoot Pinot Noir 250ml            18u/3cs          $108     20     0   0.8
-  14  G Duboeuf Beaujolais Nouveau         228u/19cs      $2,724    215    20   0.9
-  15  Barefoot Rose 1.5L                   6u/1cs            $52      4     0   0.9
-  16  Barefoot Blueberry Moscato 1.5L      42u/7cs          $320     40     0   1.1
-  17  Graham's 20 Yr Tawny Port 750ml      6u/1cs           $278      4     0   1.1
-  18  Shania White 3L Box                  12u/4cs          $125     12     0   1.5
-  19  Bota Box Sauvignon Blanc 3L Box      183u/61cs      $2,684    183     0   1.6
-  20  Fat Bastard Chardonnay 750ml         12u/1cs          $108     23     9   1.6
-  ...and 196 more in the full list.
+   1  Papi Sauvignon Blanc 750ml Case      1u/1cs             $0      1     0   OUT
+   2  90+ Cellars DOC Prosecco Lot 50 (si  456u/19cs      $1,238    454     0   OUT
+   3  Vieux Telegraphe CDP 16              12u/1cs          $702     11     0   OUT
+   4  Moet & Chandon Imperial Ice 750ml    1u/1cs             $0      1     0   OUT
+   5  La Vieille Ferme Rouge 3L Box        6u/1cs           $112      5     0   OUT
+   6  Barefoot Butter Chard 1.5L           6u/1cs            $31      4     0   OUT
+   7  Provisions Chardonnay 3L Box         4u/1cs            $52      4     0   OUT
+   8  Mainova Verdelho 750ml               12u/1cs          $176      7     0   OUT
+   9  LaMarca Prosecco 187ml               24u/1cs           $95      7     0   OUT
+  10  Staglin Estate Chardonnay 750ml      1u/1cs            $59      1     0   OUT
+  11  Quinta Seara d'Ordens Tawny 750ml    1u/1cs             $9      1     0   OUT
+  12  Indian Island Wita-Pa/ D             3u/3cs            $32      3     0   OUT
+  13  Pigro Trentino Pinot Grigio          2u/2cs            $17      2     0   OUT
+  14  G Duboeuf Beaujolais Nouveau         228u/19cs      $2,724    216    20   0.8
+  15  Barefoot Pinot Noir 250ml            18u/3cs          $108     20     0   0.8
+  16  Barefoot Blueberry Moscato 1.5L      42u/7cs          $314     44     0   0.9
+  17  Barefoot Rose 1.5L                   6u/1cs            $52      4     0   0.9
+  18  Graham's 20 Yr Tawny Port 750ml      6u/1cs           $278      4     0   1.1
+  19  Barefoot Mango Moscato 1.5L          24u/4cs          $201     23     0   1.5
+  20  Barefoot Pink Moscato 1.5L           174u/29cs      $1,556    179     5   1.7
+  ...and 202 more in the full list.
 
-  NEEDS REVIEW (152 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (156 items the system isn't fully sure about - check before ordering):
+    Papi Sauvignon Blanc 750ml Case           No cost data - verify price; Margin over 95% - check retail
     Moet & Chandon Imperial Ice 750ml         No cost data - verify price; Margin over 95% - check retail
     Barefoot Butter Chard 1.5L                Off buy-month - confirm timing
     LaMarca Prosecco 187ml                    Off buy-month - confirm timing
-    Barefoot Rose 1.5L                        Off buy-month - confirm timing
     Barefoot Blueberry Moscato 1.5L           Off buy-month - confirm timing
-    19 Crimes Cali Gold 750ml                 Buy-month stock-up ($208 to next deal) - confirm
+    Barefoot Rose 1.5L                        Off buy-month - confirm timing
     Barefoot Mango Moscato 1.5L               Off buy-month - confirm timing
-    Bota Box Pinot Grigio 3L Box              Margin looks off - check retail/cost
     Barefoot Pink Moscato 1.5L                Off buy-month - confirm timing
+    19 Crimes Cali Gold 750ml                 Buy-month stock-up ($208 to next deal) - confirm
+    Barefoot Moscato 1.5L                     Off buy-month - confirm timing
     90+ Cellars Lot 193 Pinot Noir, Eola-Ami  Seasonal - last year ~14/wk vs 3 now, buy ahead?
-    Bota Box Redvolution 3L Box               Margin looks off - check retail/cost
+    Bota Box Pinot Grigio 3L Box              Margin looks off - check retail/cost
     Gallo White Zinfandel 1.5L                Seasonal - last year ~2/wk vs 1 now, buy ahead?
+    Bota Box Redvolution 3L Box               Margin looks off - check retail/cost
     Bota Box Cabernet Sauvignon 3L Box        Margin looks off - check retail/cost
-    LaMarca Prosecco 750ml                    Large buy ($16,547) - confirm; Buy-month stock-up ($16,547 to next deal) - confirm; Seasonal - last year ~480/wk vs 296 now, buy ahead?
-    La Vieille Ferme Blanc 3L Box             Seasonal - last year ~2/wk vs 1 now, buy ahead?
-    ...and 137 more (see Needs Review tab).
+    ...and 141 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (31 discontinued items still selling/low - run down stock):
-    Cavit Pinot Grigio 1.5L                     (would have bought 6u)
+  BEING REMOVED - DO NOT REORDER (29 discontinued items still selling/low - run down stock):
     Cavit Pinot Grigio 750ml                    (would have bought 24u)
     Cavit Riesling 1.5L                         (would have bought 6u)
-    Franzia Cab Sauv 5L Box                     (would have bought 16u)
+    Franzia Cab Sauv 5L Box                     (would have bought 20u)
     Franzia Chardonnay 5L Box                   (would have bought 56u)
     Franzia Crisp White 5L Box                  (would have bought 40u)
     Franzia Moscato 5L Box                      (would have bought 48u)
-    Franzia Pink Moscato 5L Box                 (would have bought 24u)
+    Franzia Pink Moscato 5L Box                 (would have bought 32u)
     Franzia Pinot Grigio 5L Box                 (would have bought 96u)
     Franzia Sauvignon Blanc 5L Box              (would have bought 16u)
-    Franzia Sunset Blush 5L Box                 (would have bought 52u)
-    Franzia White Zinfandel 5L Box              (would have bought 32u)
+    Franzia Sunset Blush 5L Box                 (would have bought 60u)
+    Franzia White Zinfandel 5L Box              (would have bought 20u)
     Freixenet Brut 750ml                        (would have bought 12u)
     High Valley Sauvignon Blanc 750ml           (would have bought 12u)
-    Louis Jadot Beaujolais Village 750ml        (would have bought 612u)
-    ...and 16 more (see Being Removed tab).
+    Louis Jadot Beaujolais Village 750ml        (would have bought 624u)
+    Louis Jadot Macon Village 750ml             (would have bought 156u)
+    ...and 14 more (see Being Removed tab).
 
-  WAIT FOR BUY-MONTH (19 routine deal items out of their buy month - $17,417 cheaper to buy in-month):
+  WAIT FOR BUY-MONTH (18 routine deal items out of their buy month - $13,791 cheaper to buy in-month):
     Barefoot Apple Moscato 1.5L                 Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
-    Barefoot Moscato 1.5L                       Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Peach Moscato 1.5L                 Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Pear Moscato 1.5L                  Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Pineapple Moscato 1.5L             Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Pinot Grigio 1.5L                  Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Riesling 1.5L                      Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Strawberry Moscato 1.5L            Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
@@ -90,4 +88,4 @@
     Black Box Pinot Grigio 3L Box               Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Black Box Pinot Noir 3L Box                 Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Black Box Red Elegance 3L Box               Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    ...and 4 more (see Buy-Month Wait tab).
+    ...and 3 more (see Buy-Month Wait tab).
