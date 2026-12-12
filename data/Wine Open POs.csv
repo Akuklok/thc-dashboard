@@ -1,143 +1,34 @@
 ﻿Source,Product Code,Description,Supplier,Location,Ref #,Status,Cases Ordered,Cases Received,Case Discrepancy,Dept,Category,Notes,Line Notes,Date Created
-Receiving,842094105076,Mason Jar Shot Glass Set of 6,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094109456,No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094109456,No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094113408,True Party Colorful Straws (Set of 100),"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Minneapolis,1041251,Receiving,2.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094171217,"16 oz Red Party Cups, 50 pack by True","True Brands, Inc.",Minneapolis,1041251,Receiving,15.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094177585,True Party 16 Oz Blue Party Cups (Set of 50),"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718002298,Elegant Black and White Wine Bag,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718007309,Monarch: Bottle Stopper,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718022524,Cone Silicone Bottle Stoppers,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718022715,Rogue: 16 Oz Plastic Flask,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718030420,"16 oz Red Party Cups, 24 pack by True","True Brands, Inc.",Minneapolis,1041251,Receiving,6.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718032745,Assorted Retro Drinking Icon Wine Bags,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718032745,Assorted Retro Drinking Icon Wine Bags,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718034756,Assorted Herringbone Wine Bags,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,876718036163,Pop Fizz Clink Liquor Bag by Cakewalk,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Receiving,051497320782,Avaline Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,051497320782,Avaline Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,083120101895,Franzia Cab Sauv 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,084444100205,Jordan Cabernet Sauvignon Alexander Valley 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041292,Receiving,0.17,0.08,-0.08,Wine,Cabernet,Store Request,,2026-12-07T00:00:00
-Receiving,088586003448,Columbia Crest H3 Cabernet 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,088593700200,Stag's Leap WC Artemis Cab Sauv 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,089121850022,Ariel Cabernet Sauvignon N/A 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041222,Receiving,1.0,1.0,0.0,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,089819042401,Stags' Leap Cabernet Sauvignon Napa 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041241,Receiving,0.5,0.5,0.0,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Andover,1041173,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Vadnais Heights,1041374,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Woodbury,1041392,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
 Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Osseo,1040187,Receiving,1.0,,,Wine,Cabernet,,,2026-11-22T00:00:00
-Receiving,669576019269,Decoy Cabernet Sauvignon 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041222,Receiving,1.0,1.0,0.0,Wine,Cabernet,,,2026-12-07T00:00:00
-Receiving,720815042230,Routestock Cabernet Sauvignon 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Cabernet,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042230,Routestock Cabernet Sauvignon 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Cabernet,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042230,Routestock Cabernet Sauvignon 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Cabernet,Distro Deal,,2026-12-07T00:00:00
-Receiving,051497320799,Avaline Chardonnay 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Chardonnay,,,2026-12-07T00:00:00
-Receiving,051497320799,Avaline Chardonnay 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Receiving,083120102090,Franzia Chardonnay 5L Box,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Receiving,084692424542,Louis Jadot Pouilly Fuisse 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1040958,Receiving,1.0,1.0,0.0,Wine,Chardonnay,Inv Red,,2026-12-01T00:00:00
-Receiving,086003873889,Woodbridge Chardonnay 1.5L,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Chardonnay,,,2026-12-07T00:00:00
+Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Andover,1041173,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
+Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Woodbury,1041392,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
+Receiving,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Vadnais Heights,1041374,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
 Receiving,698565012875,J Moreau & Fils Chablis 750ml,"Vinocopia, Inc",St. Louis Park,1041356,Receiving,0.5,0.0,-0.5,Wine,Chardonnay,,,2026-12-07T00:00:00
-Receiving,720815042339,Routestock Chardonnay 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Chardonnay,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042339,Routestock Chardonnay 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Chardonnay,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042339,Routestock Chardonnay 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Chardonnay,Distro Deal,,2026-12-07T00:00:00
-Receiving,853706002034,Jam Cellars Butter Chardonnay 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,2.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Receiving,083120014690,Franzia Spiked Lemonade 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Flavored,,,2026-12-07T00:00:00
-Receiving,083120015239,Franzia Wine Cocktail Margarita 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Flavored,,,2026-12-07T00:00:00
-Receiving,087872630931,Stella Rosa Blueberry 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041222,Receiving,1.0,1.0,0.0,Wine,Flavored,,,2026-12-07T00:00:00
-Receiving,087872632232,Stella Rosa Pink 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041241,Receiving,1.0,1.0,0.0,Wine,Flavored,,,2026-12-07T00:00:00
-Receiving,094799010081,Graham's 10 Yr Tawny 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
-Receiving,094799010081,Graham's 10 Yr Tawny 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,0.5,,,Wine,Fortified,,,2026-12-07T00:00:00
 Receiving,5603616110054,Quinta Santa Eufemia Tawny Port 750ml,Rue 38 LLC,Vadnais Heights,1041379,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
 Receiving,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Fortified,Store Request,,2026-12-07T00:00:00
 Receiving,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix Vineyards,Roseville,1041332,Receiving,1.0,,,Wine,Fortified,Store Request,,2026-12-07T00:00:00
-Receiving,728817199129,Gekkeikan Sake 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
 Receiving,747846020013,Hakutsuru Sayuri Nigori Sake 300ml,The Wine Company,Vadnais Heights,1041386,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
 Receiving,098709670150,Tilia Malbec 750ml,"Grape Beginnings, Inc.",Osseo,1041270,Receiving,0.5,,,Wine,Malbec,,,2026-12-07T00:00:00
-Receiving,874390001035,Antigal Uno Malbec 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Malbec,,,2026-12-07T00:00:00
-Receiving,874390001035,Antigal Uno Malbec 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Malbec,,,2026-12-07T00:00:00
-Receiving,088586607912,CSM Indian Wells Merlot 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Merlot,,,2026-12-07T00:00:00
-Receiving,842094117536,Dehydrated Orange by Collins 1.3 oz,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Misc Other,,,2026-12-07T00:00:00
-Receiving,842094119653,Collins 12.7 Oz Glitter Simple Syrup,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Misc Other,,,2026-12-07T00:00:00
 Receiving,015643875687,Il Valore Chianti DOCG 750ml,Rue 38 LLC,Bloomington,1041206,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
-Receiving,085904015503,Mogen David Concord 1.5L,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,1.0,0.0,Wine,Other Reds,,,2026-12-07T00:00:00
 Receiving,669835224144,St Croix Vineyards Marquette 750ml,Saint Croix Vineyards,Roseville,1041327,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
-Receiving,678113000165,Ercole Monferratto Rosso Liter,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
-Receiving,087000102705,B&G Vouvray,Southern Glazer's Wine & Spirits of MN,Ramsey,1039632-12.7.26,Receiving,1.0,,,Wine,Other Whites,Store Request,,2026-11-16T00:00:00
-Receiving,088586642890,Chateau Ste Michelle Dry Riesling 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Other Whites,,,2026-12-07T00:00:00
 Receiving,669835222256,St Croix Vineyards La Crescent 750ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Other Whites,Store Request,,2026-12-07T00:00:00
-Receiving,750625653012,Clean Slate Riesling 750ml,"Grape Beginnings, Inc.",Plymouth,1041282,Receiving,1.0,,,Wine,Other Whites,,,2026-12-07T00:00:00
-Receiving,792468203030,Contessa Silver Sky Rose 750ml,Bellboy Corporation,Ramsey,1041295,Receiving,1.0,1.0,0.0,Wine,Other Whites,Buyer's Select,,2026-12-07T00:00:00
 Receiving,792468203030,Contessa Silver Sky Rose 750ml,Bellboy Corporation,Stillwater,1041358,Receiving,1.0,1.0,0.0,Wine,Other Whites,Buyer's Select,,2026-12-07T00:00:00
-Receiving,081308003337,Chloe Pinot Grigio 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
-Receiving,083120100393,Franzia Pinot Grigio 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,1.0,0.0,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
-Receiving,083120100393,Franzia Pinot Grigio 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
-Receiving,083120100393,Franzia Pinot Grigio 5L Box,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
 Receiving,086003001657,Woodbridge Pinot Grigio 1.5L,Southern Glazer's Wine & Spirits of MN,Minneapolis,1038719-12.7.26,Receiving,1.0,,,Wine,Pinot Grigio/Gris,Free Goods,,2026-11-02T00:00:00
 Receiving,792468203016,Contessa Annalisa Pinot Grigio 750ml,Bellboy Corporation,Stillwater,1041358,Receiving,2.0,2.0,0.0,Wine,Pinot Grigio/Gris,Buyer's Select,,2026-12-07T00:00:00
-Receiving,792468203016,Contessa Annalisa Pinot Grigio 750ml,Bellboy Corporation,Ramsey,1041295,Receiving,2.0,2.0,0.0,Wine,Pinot Grigio/Gris,Buyer's Select,,2026-12-07T00:00:00
 Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",St. Louis Park,1039694-12.7.26,Receiving,1.0,0.0,-1.0,Wine,Pinot Noir,Store Request,mi,2026-11-16T00:00:00
 Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
 Receiving,015643565380,The Little Sheep Pinot Noir 750ml,Rue 38 LLC,Cottage Grove,1041236,Receiving,1.0,,,Wine,Pinot Noir,Store Request,,2026-12-07T00:00:00
 Receiving,040232243646,Three Otters Pinot Noir 750ml,Rue 38 LLC,Andover,1041179,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,040232243646,Three Otters Pinot Noir 750ml,Rue 38 LLC,Blaine,1041193,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,720815042537,Routestock Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Pinot Noir,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042537,Routestock Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Pinot Noir,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042537,Routestock Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,0.08,-0.92,Wine,Pinot Noir,Distro Deal,,2026-12-07T00:00:00
-Receiving,850032189132,Avaline Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,853868006680,Pavette Pinot Noir 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,860001082616,Tembo Pinot Noir 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,892931000347,A to Z Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,892931000347,A to Z Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,898756001477,Line 39 Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041222,Receiving,1.0,1.0,0.0,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Receiving,081308004266,Cocobon DARK Red Blend 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Receiving,083120003359,Franzia Dark Red 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,1.0,0.0,Wine,Red Blends,,,2026-12-07T00:00:00
-Receiving,086003820449,Woodbridge Red Blend 1.5L,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,2.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Receiving,086003904064,Robert Mondavi PS Heritage Red 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Receiving,088586009198,14 Hands Run Wild Red Blend 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
 Receiving,657891702423,Troublemaker 750ml,"Grape Beginnings, Inc.",Cottage Grove,1041226,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
 Receiving,669835225219,St Croix Vineyards Sunset Red 750ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Red Blends,Store Request,,2026-12-07T00:00:00
 Receiving,855708006669,"Piattelli Res Malbec + Tannat, Cafayate 750ml","Vinocopia, Inc",St. Louis Park,1041356,Receiving,1.0,1.0,0.0,Wine,Red Blends,,,2026-12-07T00:00:00
-Receiving,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,0.0,-1.0,Wine,Rose,,,2026-12-07T00:00:00
-Receiving,812147021004,Hampton Water Rose 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Rose,,,2026-12-07T00:00:00
 Receiving,890095000630,Stolpman So Fresh Love You Bunches Rose 750ml,"Maverick Beverage Co., LLC - MN",Minnetonka,1041257,Receiving,1.0,,,Wine,Rose,,,2026-12-07T00:00:00
-Receiving,051497382094,Avaline Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,086003251397,Meiomi Sauvignon Blanc Calif 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
 Receiving,606179210006,Sun Goddess Sauvignon Blanc 750ml,"Vinocopia, Inc",St. Louis Park,1041356,Receiving,1.0,0.0,-1.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,720815042438,Routestock Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042438,Routestock Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815042438,Routestock Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815120730,Frenzy Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815120730,Frenzy Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815120730,Frenzy Sauvignon Blanc 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,Distro Deal,,2026-12-07T00:00:00
-Receiving,836575000066,Grove Mill Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,836575000066,Grove Mill Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,870661008024,Oyster Bay Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,870661008024,Oyster Bay Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
 Receiving,871752001016,Kono Sauvignon Blanc 750ml,"Vinocopia, Inc",St. Louis Park,1041356,Receiving,1.0,1.0,0.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Receiving,011034500053,Martini & Rossi Asti 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,019855272005,Mirabelle by Schramsberg Brut 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,12.0,11.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Receiving,019855282004,Mirabelle by Schramsberg Brut Rose 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Receiving,3113943204101,Billecart-Salmon Le Blanc de Blancs 750ml,"New France Wine Co, Inc",Bloomington,1041209,Receiving,0.5,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
-Receiving,3760072420126,J Laurens Demoiselles Brut 750ml,"New France Wine Co, Inc",Bloomington,1041209,Receiving,1.0,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
-Receiving,701253002000,Gruet Brut 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041287,Receiving,1.0,1.0,0.0,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,716898964415,Acinum Prosecco 750ml,"Maverick Beverage Co., LLC - MN",Vadnais Heights,1041383,Receiving,2.0,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
 Receiving,716898964415,Acinum Prosecco 750ml,"Maverick Beverage Co., LLC - MN",Woodbury,1041395,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,720815110632,Bisol Jeio Prosecco DOC 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,1.0,0.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815110632,Bisol Jeio Prosecco DOC 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Ramsey,1041296,Receiving,1.0,1.0,0.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Receiving,720815110632,Bisol Jeio Prosecco DOC 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Cottage Grove,1041224,Receiving,1.0,1.0,0.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Receiving,8052740494580,Terre Dei Buth Frizzante Rosato 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,816253012628,Mionetto Alcohol Removed Sparkling N/A 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,816805021948,Dacci Prosecco 750ml,Bellboy Corporation,Ramsey,1041295,Receiving,5.0,5.0,0.0,Wine,Sparkling,Buyer's Select,,2026-12-07T00:00:00
+Receiving,716898964415,Acinum Prosecco 750ml,"Maverick Beverage Co., LLC - MN",Vadnais Heights,1041383,Receiving,2.0,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
 Receiving,816805021948,Dacci Prosecco 750ml,Bellboy Corporation,Stillwater,1041358,Receiving,1.0,1.0,0.0,Wine,Sparkling,Buyer's Select,,2026-12-07T00:00:00
-Receiving,852832000150,Mumm Napa Brut Prestige 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
 Receiving,854657002937,Piazza Grande Lambrusco Spuman 750ml,Libation Project,Woodbury,1041394,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Receiving,083120102892,Franzia Crisp White 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,0.0,-1.0,Wine,White Blends,,,2026-12-07T00:00:00
-Receiving,086003258006,Saldo Zinfandel 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Zinfandel,,,2026-12-07T00:00:00
 Discrepancy,657891720915,Austin Cabernet Sauvignon 750ml,"Grape Beginnings, Inc.",Andover,1040118,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,not received yet ,2026-11-22T00:00:00
 Discrepancy,728028087185,Carlos Creek You Betcha Blush 750ml,Phillips Wine & Spirits - St. Paul,Andover,1040122,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,WI,2026-11-22T00:00:00
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Blaine,1040135,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,mi,2026-11-22T00:00:00
@@ -194,11 +85,8 @@ Discrepancy,856036001074,Underwood Rose 375ml,Oxford Street Merchants,St. Louis 
 Discrepancy,853868006345,Banshee Paso Cab 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1040442,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Nov Month End,mi,2026-11-27T00:00:00
 Discrepancy,086891077666,Santa Margherita Chianti Clas,Oxford Street Merchants,Stillwater,1040447,Inventory Received,1.0,0.0,-1.0,Wine,Other Reds,Nov Month End,WI,2026-11-27T00:00:00
 Discrepancy,074806918999,Daily's Apple Smash 10oz,Phillips Wine & Spirits - St. Paul,Stillwater,1040449,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,Nov Month End,dnr backorder ,2026-11-27T00:00:00
-Discrepancy,018341151053,Barefoot Chardonnay 1.5L,Johnson Brothers - St. Paul,Vadnais Heights,1040451,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,Nov Free Goods,mi ,2026-11-27T00:00:00
-Discrepancy,081434000033,Black Box Cab Sauv 3L Box,Johnson Brothers - St. Paul,Vadnais Heights,1040451,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Nov Free Goods,mi,2026-11-27T00:00:00
+Discrepancy,018341151053,Barefoot Chardonnay 1.5L,Johnson Brothers - St. Paul,Vadnais Heights,1040451,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,Nov Free Goods,wi,2026-11-27T00:00:00
 Discrepancy,085000018682,Barefoot Sweet Red 1.5L,Johnson Brothers - St. Paul,Vadnais Heights,1040454,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,Nov Month End,mi,2026-11-27T00:00:00
-Discrepancy,188985000038,Joel Gott Chardonnay 750ml,Phillips Wine & Spirits - St. Paul,Vadnais Heights,1040457,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,Nov Month End,mi,2026-11-27T00:00:00
-Discrepancy,188985000113,Joel Gott Sauv Blanc 750ml,Phillips Wine & Spirits - St. Paul,Vadnais Heights,1040457,Inventory Received,1.0,0.0,-1.0,Wine,Sauvignon Blanc,Nov Month End,mi,2026-11-27T00:00:00
 Discrepancy,083120014928,Dreaming Tree Cabernet 750ml,Southern Glazer's Wine & Spirits of MN,Vadnais Heights,1040458,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Nov Month End,bo,2026-11-27T00:00:00
 Discrepancy,853868006345,Banshee Paso Cab 750ml,Southern Glazer's Wine & Spirits of MN,Vadnais Heights,1040458,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Nov Month End,bo,2026-11-27T00:00:00
 Discrepancy,733952997103,Justin Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,Woodbury,1040468,Inventory Received,2.0,1.0,-1.0,Wine,Cabernet,Nov Month End,1 MI,2026-11-27T00:00:00
@@ -306,74 +194,43 @@ Discrepancy,8001291927511,Ricasoli Antico Rosso Toscana 750ml,Oxford Street Merc
 Discrepancy,081584013105,K J Vintner's Chardonnay 750ml,Phillips Wine & Spirits - St. Paul,Blaine,1041192,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,,mi,2026-12-07T00:00:00
 Discrepancy,082242017633,Bota Box Breeze Chardonnay 3L Box,Phillips Wine & Spirits - St. Paul,Blaine,1041192,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,,not on truck ,2026-12-07T00:00:00
 Discrepancy,9316475001925,Bleasdale Bremerview Shiraz 750ml,Phillips Wine & Spirits - St. Paul,Blaine,1041192,Inventory Received,1.0,0.0,-1.0,Wine,Syrah/Shiraz,,mi,2026-12-07T00:00:00
-Discrepancy,040232243646,Three Otters Pinot Noir 750ml,Rue 38 LLC,Blaine,1041193,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
+Discrepancy,040232243646,Three Otters Pinot Noir 750ml,Rue 38 LLC,Blaine,1041193,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Noir,,not delivered yet ,2026-12-07T00:00:00
 Discrepancy,083120003540,Franzia Pink Moscato 5L Box,Southern Glazer's Wine & Spirits of MN,Blaine,1041195,Inventory Received,1.0,0.0,-1.0,Wine,Other Whites,,OOS,2026-12-07T00:00:00
 Discrepancy,086003000094,Woodbridge Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,Blaine,1041195,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,OOS,2026-12-07T00:00:00
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Blaine,1041195,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,OOS,2026-12-07T00:00:00
 Discrepancy,852832000310,Mumm Sparkling Cuvee M 750ml,Southern Glazer's Wine & Spirits of MN,Blaine,1041195,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,OOS,2026-12-07T00:00:00
-Discrepancy,842094117536,Dehydrated Orange by Collins 1.3 oz,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Misc Other,,,2026-12-07T00:00:00
-Discrepancy,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718007309,Monarch: Bottle Stopper,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718022715,Rogue: 16 Oz Plastic Flask,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Blaine,1041197,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
+Discrepancy,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Blaine,1041197,Inventory Received,1.0,0.0,-1.0,Miscellaneous,Accessories,,mi,2026-12-07T00:00:00
 Discrepancy,011699019150,Bouchard VDF Pinot Noir Rose 750ml,"Vinocopia, Inc",Blaine,1041198,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,mi,2026-12-07T00:00:00
 Discrepancy,085000037522,Black Box Cabernet Liter Tetra,Johnson Brothers - St. Paul,Bloomington,1041203,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,BO,2026-12-07T00:00:00
 Discrepancy,085000037539,Black Box Chardonnay Liter Tetra,Johnson Brothers - St. Paul,Bloomington,1041203,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,,BO,2026-12-07T00:00:00
 Discrepancy,876153004093,Castello del Poggio Prosecco 750ml,Phillips Wine & Spirits - St. Paul,Bloomington,1041205,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,BO,2026-12-07T00:00:00
 Discrepancy,015643875687,Il Valore Chianti DOCG 750ml,Rue 38 LLC,Bloomington,1041206,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
-Discrepancy,3113943204101,Billecart-Salmon Le Blanc de Blancs 750ml,"New France Wine Co, Inc",Bloomington,1041209,Receiving,0.5,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
-Discrepancy,3760072420126,J Laurens Demoiselles Brut 750ml,"New France Wine Co, Inc",Bloomington,1041209,Receiving,1.0,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
-Discrepancy,842094109456,No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718032745,Assorted Retro Drinking Icon Wine Bags,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718034756,Assorted Herringbone Wine Bags,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718036163,Pop Fizz Clink Liquor Bag by Cakewalk,"True Brands, Inc.",Bloomington,1041210,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,083120014690,Franzia Spiked Lemonade 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Flavored,,,2026-12-07T00:00:00
-Discrepancy,083120015239,Franzia Wine Cocktail Margarita 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Flavored,,,2026-12-07T00:00:00
-Discrepancy,083120100393,Franzia Pinot Grigio 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
-Discrepancy,083120101895,Franzia Cab Sauv 5L Box,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Discrepancy,086003904064,Robert Mondavi PS Heritage Red 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Discrepancy,094799010081,Graham's 10 Yr Tawny 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,0.5,,,Wine,Fortified,,,2026-12-07T00:00:00
-Discrepancy,874390001035,Antigal Uno Malbec 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Malbec,,,2026-12-07T00:00:00
-Discrepancy,892931000347,A to Z Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
+Discrepancy,086003904064,Robert Mondavi PS Heritage Red 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Inventory Received,1.0,0.0,-1.0,Wine,Red Blends,,MI,2026-12-07T00:00:00
 Discrepancy,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
 Discrepancy,657891702423,Troublemaker 750ml,"Grape Beginnings, Inc.",Cottage Grove,1041226,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
 Discrepancy,080887494017,Bogle Pinot Grigio 750ml,Johnson Brothers - St. Paul,Cottage Grove,1041227,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Grigio/Gris,,mi,2026-12-07T00:00:00
 Discrepancy,085000037522,Black Box Cabernet Liter Tetra,Johnson Brothers - St. Paul,Cottage Grove,1041227,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,bo,2026-12-07T00:00:00
 Discrepancy,082544990474,Old Soul Pinot Noir 750ml,Oxford Street Merchants,Cottage Grove,1041228,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Noir,,mi,2026-12-07T00:00:00
 Discrepancy,015643565380,The Little Sheep Pinot Noir 750ml,Rue 38 LLC,Cottage Grove,1041236,Receiving,1.0,,,Wine,Pinot Noir,Store Request,,2026-12-07T00:00:00
-Discrepancy,019855272005,Mirabelle by Schramsberg Brut 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,12.0,11.0,Wine,Sparkling,Distro Deal,,2026-12-07T00:00:00
-Discrepancy,720815042537,Routestock Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Receiving,1.0,0.08,-0.92,Wine,Pinot Noir,Distro Deal,,2026-12-07T00:00:00
+Discrepancy,720815042537,Routestock Pinot Noir 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minneapolis,1041243,Inventory Received,1.0,0.08,-0.92,Wine,Pinot Noir,Distro Deal,,2026-12-07T00:00:00
 Discrepancy,763955010004,XXL Blackberry 750ml,Paustis Wine,Minneapolis,1041248,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,,MI,2026-12-07T00:00:00
 Discrepancy,086003861862,Woodbridge Sauv Blanc 750ml,Southern Glazer's Wine & Spirits of MN,Minneapolis,1041250,Inventory Received,1.0,0.0,-1.0,Wine,Sauvignon Blanc,,bo,2026-12-07T00:00:00
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Minneapolis,1041250,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,bo,2026-12-07T00:00:00
-Discrepancy,842094105076,Mason Jar Shot Glass Set of 6,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094109456,No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094113408,True Party Colorful Straws (Set of 100),"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094119653,Collins 12.7 Oz Glitter Simple Syrup,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Misc Other,,,2026-12-07T00:00:00
-Discrepancy,842094150915,20 Red Shot Glasses,"True Brands, Inc.",Minneapolis,1041251,Receiving,2.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094171217,"16 oz Red Party Cups, 50 pack by True","True Brands, Inc.",Minneapolis,1041251,Receiving,15.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,842094177585,True Party 16 Oz Blue Party Cups (Set of 50),"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718002298,Elegant Black and White Wine Bag,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718022524,Cone Silicone Bottle Stoppers,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718025310,Wine Stain Gift Bag,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718030420,"16 oz Red Party Cups, 24 pack by True","True Brands, Inc.",Minneapolis,1041251,Receiving,6.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
-Discrepancy,876718032745,Assorted Retro Drinking Icon Wine Bags,"True Brands, Inc.",Minneapolis,1041251,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-07T00:00:00
+Discrepancy,876718030420,"16 oz Red Party Cups, 24 pack by True","True Brands, Inc.",Minneapolis,1041251,Inventory Received,6.0,0.0,-6.0,Miscellaneous,Accessories,,MI,2026-12-07T00:00:00
 Discrepancy,8809018211796,Han Jan Strawberry 375ml,"Vinocopia, Inc",Minneapolis,1041252,Inventory Received,1.0,0.0,-1.0,Wine,Fortified,,bo,2026-12-07T00:00:00
 Discrepancy,012354001046,Penfold's Max's Shiraz/Cab 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minnetonka,1041253,Inventory Received,1.0,0.0,-1.0,Wine,Syrah/Shiraz,,MI,2026-12-07T00:00:00
 Discrepancy,720815042230,Routestock Cabernet Sauvignon 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Minnetonka,1041255,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,Distro Deal,WI,2026-12-07T00:00:00
 Discrepancy,890095000630,Stolpman So Fresh Love You Bunches Rose 750ml,"Maverick Beverage Co., LLC - MN",Minnetonka,1041257,Receiving,1.0,,,Wine,Rose,,,2026-12-07T00:00:00
 Discrepancy,098709670150,Tilia Malbec 750ml,"Grape Beginnings, Inc.",Osseo,1041270,Receiving,0.5,,,Wine,Malbec,,,2026-12-07T00:00:00
 Discrepancy,717071913701,Willamette Valley Riesling 750ml,Bellboy Corporation,Plymouth,1041276,Inventory Received,1.0,0.0,-1.0,Wine,Other Whites,,mi,2026-12-07T00:00:00
-Discrepancy,750625653012,Clean Slate Riesling 750ml,"Grape Beginnings, Inc.",Plymouth,1041282,Receiving,1.0,,,Wine,Other Whites,,,2026-12-07T00:00:00
+Discrepancy,750625653012,Clean Slate Riesling 750ml,"Grape Beginnings, Inc.",Plymouth,1041282,Inventory Received,1.0,0.0,-1.0,Wine,Other Whites,,mi,2026-12-07T00:00:00
 Discrepancy,084279002958,Yes Way Rose Cans 4pk 250ml,Johnson Brothers - St. Paul,Plymouth,1041283,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,mi,2026-12-07T00:00:00
 Discrepancy,861518002647,Rancho La Gloria Lime Maragrita RTD 1.5L,Phillips Wine & Spirits - St. Paul,Plymouth,1041291,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,Store Request,mi,2026-12-07T00:00:00
-Discrepancy,084444100205,Jordan Cabernet Sauvignon Alexander Valley 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041292,Receiving,0.17,0.08,-0.08,Wine,Cabernet,Store Request,,2026-12-07T00:00:00
+Discrepancy,084444100205,Jordan Cabernet Sauvignon Alexander Valley 750ml,Southern Glazer's Wine & Spirits of MN,Plymouth,1041292,Inventory Received,0.17,0.08,-0.08,Wine,Cabernet,Store Request,1 missing,2026-12-07T00:00:00
 Discrepancy,086891028910,Rutherford Hill Napa Cab 750ml,Johnson Brothers - St. Paul,Ramsey,1041297,Inventory Received,0.5,0.0,-0.5,Wine,Cabernet,,discontinued ,2026-12-07T00:00:00
 Discrepancy,074806918999,Daily's Apple Smash 10oz,Phillips Wine & Spirits - St. Paul,Ramsey,1041299,Inventory Received,1.0,0.0,-1.0,Wine,Flavored,,mi,2026-12-07T00:00:00
-Discrepancy,083120102892,Franzia Crisp White 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,0.0,-1.0,Wine,White Blends,,,2026-12-07T00:00:00
-Discrepancy,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Receiving,1.0,0.0,-1.0,Wine,Rose,,,2026-12-07T00:00:00
+Discrepancy,083120102892,Franzia Crisp White 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Inventory Received,1.0,0.0,-1.0,Wine,White Blends,,BR,2026-12-07T00:00:00
+Discrepancy,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Ramsey,1041300,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,BR,2026-12-07T00:00:00
 Discrepancy,669835222256,St Croix Vineyards La Crescent 750ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Other Whites,Store Request,,2026-12-07T00:00:00
 Discrepancy,669835225219,St Croix Vineyards Sunset Red 750ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Red Blends,Store Request,,2026-12-07T00:00:00
 Discrepancy,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Fortified,Store Request,,2026-12-07T00:00:00
@@ -391,38 +248,11 @@ Discrepancy,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix
 Discrepancy,080960100644,Readers Cabernet Sauvignon 750ml,Bellboy Corporation,St. Louis Park,1041335,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,MI,2026-12-07T00:00:00
 Discrepancy,086785750613,Callia Bella Syrah Malbec 750ml,"Breakthru Beverage Minnesota Wine & Spirits, LLC",St. Louis Park,1041337,Inventory Received,1.0,0.0,-1.0,Wine,Red Blends,,mi,2026-12-07T00:00:00
 Discrepancy,085000037522,Black Box Cabernet Liter Tetra,Johnson Brothers - St. Paul,St. Louis Park,1041342,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,mi,2026-12-07T00:00:00
-Discrepancy,678113000165,Ercole Monferratto Rosso Liter,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
-Discrepancy,8052740494580,Terre Dei Buth Frizzante Rosato 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Discrepancy,853868006680,Pavette Pinot Noir 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Discrepancy,860001082616,Tembo Pinot Noir 750ml,Libation Project,St. Louis Park,1041343,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
 Discrepancy,185554000529,Pizzolato Rosso 750ml,Oxford Street Merchants,St. Louis Park,1041346,Inventory Received,1.0,0.0,-1.0,Wine,Other Reds,,mi,2026-12-07T00:00:00
 Discrepancy,856036001043,Underwood Pinot Noir 355ml,Oxford Street Merchants,St. Louis Park,1041346,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Noir,,mi,2026-12-07T00:00:00
 Discrepancy,739949010404,Gazela Vinho Verde,Paustis Wine,St. Louis Park,1041347,Inventory Received,1.0,0.0,-1.0,Wine,Other Whites,,oos,2026-12-07T00:00:00
 Discrepancy,081584013105,K J Vintner's Chardonnay 750ml,Phillips Wine & Spirits - St. Paul,St. Louis Park,1041348,Inventory Received,2.0,1.0,-1.0,Wine,Chardonnay,,1 case missing ,2026-12-07T00:00:00
-Discrepancy,051497320782,Avaline Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Discrepancy,051497320799,Avaline Chardonnay 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Discrepancy,051497382094,Avaline Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Discrepancy,081308004266,Cocobon DARK Red Blend 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Discrepancy,083120100393,Franzia Pinot Grigio 5L Box,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Grigio/Gris,,,2026-12-07T00:00:00
-Discrepancy,083120102090,Franzia Chardonnay 5L Box,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Discrepancy,086003251397,Meiomi Sauvignon Blanc Calif 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Discrepancy,086003258006,Saldo Zinfandel 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Zinfandel,,,2026-12-07T00:00:00
-Discrepancy,086003820449,Woodbridge Red Blend 1.5L,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,2.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Discrepancy,088586003448,Columbia Crest H3 Cabernet 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Discrepancy,088586009198,14 Hands Run Wild Red Blend 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
-Discrepancy,088586607912,CSM Indian Wells Merlot 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Merlot,,,2026-12-07T00:00:00
-Discrepancy,088586642890,Chateau Ste Michelle Dry Riesling 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Other Whites,,,2026-12-07T00:00:00
-Discrepancy,088593700200,Stag's Leap WC Artemis Cab Sauv 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Cabernet,,,2026-12-07T00:00:00
-Discrepancy,094799010081,Graham's 10 Yr Tawny 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
-Discrepancy,728817199129,Gekkeikan Sake 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Fortified,,,2026-12-07T00:00:00
-Discrepancy,812147021004,Hampton Water Rose 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Rose,,,2026-12-07T00:00:00
-Discrepancy,816253012628,Mionetto Alcohol Removed Sparkling N/A 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Discrepancy,850032189132,Avaline Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
-Discrepancy,852832000150,Mumm Napa Brut Prestige 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sparkling,,,2026-12-07T00:00:00
-Discrepancy,853706002034,Jam Cellars Butter Chardonnay 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,2.0,,,Wine,Chardonnay,,,2026-12-07T00:00:00
-Discrepancy,870661008024,Oyster Bay Sauvignon Blanc 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
-Discrepancy,874390001035,Antigal Uno Malbec 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Malbec,,,2026-12-07T00:00:00
-Discrepancy,892931000347,A to Z Pinot Noir 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
+Discrepancy,051497320782,Avaline Cabernet Sauvignon 750ml,Southern Glazer's Wine & Spirits of MN,St. Louis Park,1041351,Inventory Received,1.0,0.08,-0.92,Wine,Cabernet,,"1 bottle was sent, not a case",2026-12-07T00:00:00
 Discrepancy,606179210006,Sun Goddess Sauvignon Blanc 750ml,"Vinocopia, Inc",St. Louis Park,1041356,Receiving,1.0,0.0,-1.0,Wine,Sauvignon Blanc,,,2026-12-07T00:00:00
 Discrepancy,698565012875,J Moreau & Fils Chablis 750ml,"Vinocopia, Inc",St. Louis Park,1041356,Receiving,0.5,0.0,-0.5,Wine,Chardonnay,,,2026-12-07T00:00:00
 Discrepancy,858822006409,Pandora's Box Malbec 3L Box,Paustis Wine,Stillwater,1041361,Inventory Received,1.0,0.0,-1.0,Wine,Malbec,,dnr ,2026-12-07T00:00:00
