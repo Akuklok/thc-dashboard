@@ -141,6 +141,8 @@ upc,kind,target_wos,week,item
 723830000148,weekly,4.5,2026-11-12,Lagunitas Seasonal 6pk 12oz btl
 723830005891,weekly,4.5,2026-11-12,Lagunitas Maximus 12pk 12oz can
 723830054127,weekly,4.5,2026-11-12,Lagunitas Maximus 6pk 12oz can
+723830914124,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12pk 12oz can
+723830137004,weekly,4.5,2026-11-12,Lagunitas IPNA 6pk 12oz can
 014121,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12oz can
 0345569,weekly,4.5,2026-11-12,*LAGUNITAS CITRUSINENSIS
 055125557274,weekly,4.5,2026-11-12,Lagunitas Ruben & The Jets
@@ -174,11 +176,9 @@ upc,kind,target_wos,week,item
 723830100350,weekly,4.5,2026-11-12,Lagunitas Seasonal 12pk 12oz can
 723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
 723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
-723830116122,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher Variety 12pk 12oz can
-723830130128,weekly,4.5,2026-11-12,Lagunitas Hazy Wonder IPA 12pk 12oz can
 850034657400,weekly,4.5,2026-11-12,Indeed Peaches and Cream 4pk 16oz can
-025569142107,weekly,4.5,2026-11-12,Summit NA Amber 6pk 12oz can
 816751021238,weekly,4.5,2026-11-12,Cutwater Lime Margarita 4pk 12oz can
+610774201088,weekly,4.5,2026-11-12,Blanche De Bruxelles White
 635985000440,weekly,4.5,2026-11-12,White Claw Pineapple 6pk 12oz can
 635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
 635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
@@ -189,6 +189,7 @@ upc,kind,target_wos,week,item
 635985801955,weekly,4.5,2026-11-12,White Claw Vodka Soda Wild Cherry 4pk 12oz can
 635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
 635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
+635985802747,weekly,4.5,2026-11-12,White Claw Green Apple 6pk 12oz can
 100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
 100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
 635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
@@ -218,7 +219,6 @@ upc,kind,target_wos,week,item
 635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
 635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
-635985800811,weekly,4.5,2026-11-12,White Claw Passion Fruit
 082000729082,sunday,4.5,2026-12-13,Smirnoff Twisted Ice Sampler 12pk 12oz btl
 082000789703,sunday,4.5,2026-12-13,Smirnoff Ice Fun Pack 12pk 12oz can
 082000782490,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 12oz btl
