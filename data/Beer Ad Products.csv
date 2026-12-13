@@ -82,11 +82,11 @@ upc,kind,target_wos,week,item
 071990301033,weekly,4.5,2026-11-12,Coors Light 16oz can
 034100576530,weekly,4.5,2026-11-12,Miller Lite
 071990386429,weekly,4.5,2026-11-12,Coors Banquet 15pk 16oz can
+087692021414,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 8pk 12oz can
 087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
 087692020295,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Lemonade 4pk 12oz can
 087692020301,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 8pk 12oz can
 087692021049,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Peach 4pk 12oz can
-087692021414,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 8pk 12oz can
 087692021544,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade Variety 8pk 12oz can
 087692021926,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 700ml can
 087692021933,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 700ml can
@@ -176,7 +176,6 @@ upc,kind,target_wos,week,item
 723830100350,weekly,4.5,2026-11-12,Lagunitas Seasonal 12pk 12oz can
 723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
 723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
-850034657400,weekly,4.5,2026-11-12,Indeed Peaches and Cream 4pk 16oz can
 816751021238,weekly,4.5,2026-11-12,Cutwater Lime Margarita 4pk 12oz can
 610774201088,weekly,4.5,2026-11-12,Blanche De Bruxelles White
 635985000440,weekly,4.5,2026-11-12,White Claw Pineapple 6pk 12oz can
@@ -184,12 +183,13 @@ upc,kind,target_wos,week,item
 635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
 635985801948,weekly,4.5,2026-11-12,White Claw Vodka Soda Pineapple 4pk 12oz can
 635985000211,weekly,4.5,2026-11-12,White Claw 70 Pineapple 6pk 12oz can
+635985802747,weekly,4.5,2026-11-12,White Claw Green Apple 6pk 12oz can
 635985000020,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 16oz can
 635985801931,weekly,4.5,2026-11-12,White Claw Vodka Soda Peach 4pk 12oz can
 635985801955,weekly,4.5,2026-11-12,White Claw Vodka Soda Wild Cherry 4pk 12oz can
 635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
 635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
-635985802747,weekly,4.5,2026-11-12,White Claw Green Apple 6pk 12oz can
+635985802099,weekly,4.5,2026-11-12,White Claw Surge Lime 19.2oz can
 100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
 100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
 635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
@@ -218,44 +218,33 @@ upc,kind,target_wos,week,item
 635985800361,weekly,4.5,2026-11-12,White Claw Watermelon 12pk 12oz can
 635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
-635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
-082000729082,sunday,4.5,2026-12-13,Smirnoff Twisted Ice Sampler 12pk 12oz btl
-082000789703,sunday,4.5,2026-12-13,Smirnoff Ice Fun Pack 12pk 12oz can
-082000782490,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 12oz btl
-082000791294,sunday,4.5,2026-12-13,Smirnoff Ice Zero sugar 6pk 12oz can
-082000006800,sunday,4.5,2026-12-13,Smirnoff Ice Seasonal 12oz btl
-082000007296,sunday,4.5,2026-12-13,"Smirnoff Ice Red, White & Berry shorties 200ml"
-082000007302,sunday,4.5,2026-12-13,Smirnoff Ice Pink Lemonade shorties 200ml
-082000723851,sunday,4.5,2026-12-13,Smirnoff Ice 6pk 12oz btl
-082000725183,sunday,4.5,2026-12-13,Smirnoff Ice 12pk 12oz btl
-082000726074,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black
-082000726081,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black 6pk 12oz btl
-082000726111,sunday,4.5,2026-12-13,Smirnoff Ice Triple Black 24oz btl
-082000727514,sunday,4.5,2026-12-13,Smirnoff Ice Green Apple 6pk 12oz btl
-082000727545,sunday,4.5,2026-12-13,Smirnoff Ice Raspberry 6pk 12oz btl
-082000732136,sunday,4.5,2026-12-13,Smirnoff Ice Wild Grape
-082000732143,sunday,4.5,2026-12-13,Smirnoff Ice Wild Grape 6pk 12oz btl
-082000736813,sunday,4.5,2026-12-13,Smirnoff Ice Pomegranate
-082000740094,sunday,4.5,2026-12-13,Smirnoff Ice Light
-082000740278,sunday,4.5,2026-12-13,Smirnoff Ice Light
-082000743460,sunday,4.5,2026-12-13,Smirnoff Ice Passion Fruit
-082000757481,sunday,4.5,2026-12-13,Smirnoff Ice Screwdriver 6pk 12oz btl
-082000766285,sunday,4.5,2026-12-13,Smirnoff Ice 12oz can
-082000776925,sunday,4.5,2026-12-13,Smirnoff Spiked Ice Screwdrive 24oz can
-082000782506,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 6pk 11oz btl
-082000782636,sunday,4.5,2026-12-13,Smirnoff Ice Strawberry 6pk 12oz btl
-082000786337,sunday,4.5,2026-12-13,Smirnoff Ice Smash Strawberry 24oz can
-082000791102,sunday,4.5,2026-12-13,Smirnoff Ice Red White & Berry 12pk 12oz can
-082000791652,sunday,4.5,2026-12-13,Smirnoff Ice Smash Blue Raz Blackberry 24oz can
-082000792574,sunday,4.5,2026-12-13,Smirnoff Ice Red White and Berry Zero Sugar 12pk 12oz can
-082000795223,sunday,4.5,2026-12-13,Smirnoff Ice Smash Red White and Berry 23oz can
-082000796367,sunday,4.5,2026-12-13,Smirnoff Ice Black Cherry Zero sugar 6pk 12oz btl
-082000796411,sunday,4.5,2026-12-13,Smirnoff Ice Zero Sugar Variety Pack 12pk 11oz can
-082000797043,sunday,4.5,2026-12-13,Smirnoff Ice Spicy Tamarind
-082000798767,sunday,4.5,2026-12-13,Smirnoff Ice Neon lemonade variety pack 12pk 12oz can
-082000803324,sunday,4.5,2026-12-13,Smirnoff Ice Blue Rasp Lemonade 6pk 12oz btl
-082000813047,sunday,4.5,2026-12-13,Smirnoff Ice Icy Island 12pk 12oz can
-082000813026,sunday,4.5,2026-12-13,Smirnoff Ice Strawberry 6pk 12oz btl
-082000776918,sunday,4.5,2026-12-13,Smirnoff Ice Smash Lemon Lime 23oz can
-082000786290,sunday,4.5,2026-12-13,Smirnoff Ice Smash Pineapple Coconut 24oz can
-087692015185,sunday,4.5,2026-12-13,Twisted Tea Light Peach 6pk 12oz can
+025569142008,weekly,4.5,2026-11-12,Summit Nialas Ambler N/A 6pk 12oz can
+719104788997,sunday,4.5,2026-12-20,EXCELSIOR SURFSIDE 16Z
+810171360151,sunday,4.5,2026-12-20,Surfside Green Tea Variety 8pk 12oz can
+850025605182,sunday,4.5,2026-12-20,Surfside Variety #1 8pk 12oz can
+850025605199,sunday,4.5,2026-12-20,Surfside Variety #2 8pk 12oz can
+850025605212,sunday,4.5,2026-12-20,Surfside Iced Tea 4pk 12oz can
+850025605502,sunday,4.5,2026-12-20,Surfside Peach Tea 4pk 12oz can
+850025605526,sunday,4.5,2026-12-20,Surfside Lemonade 4pk 12oz can
+850025605540,sunday,4.5,2026-12-20,Surfside Half & Half 4pk 12oz can
+850050071013,sunday,4.5,2026-12-20,Surfside Raspberry Lemonade 4pk 12oz can
+850050071235,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 4pk 12oz can
+850050071273,sunday,4.5,2026-12-20,Surfside Raspberry Tea 4pk 12oz can
+850050071372,sunday,4.5,2026-12-20,Surfside Green Tea 4pk 12oz can
+854249004288,sunday,4.5,2026-12-20,Lucid Surfside
+859624003030,sunday,4.5,2026-12-20,Lucid Surfside
+810171360182,sunday,4.5,2026-12-20,Surfside Lemonade Variety 12pk 12oz can
+810171360168,sunday,4.5,2026-12-20,Surfside Green Tea Variety 12pk 12oz can
+810171360564,sunday,4.5,2026-12-20,Surfside Iced Tea Variety Pack 12pk 12oz can
+810171361868,sunday,4.5,2026-12-20,Surfside Half & Half Variety Pack 8pk 12oz can
+810171361967,sunday,4.5,2026-12-20,Surfside Super Lyte Variety Pack 8pk 12oz can
+850050071051,sunday,4.5,2026-12-20,Surfside Blueberry Lemonade 4pk 12oz can
+850050071105,sunday,4.5,2026-12-20,Surfside Ice Tea 24oz can
+850050071129,sunday,4.5,2026-12-20,Surfside Lemonade 24oz can
+850050071167,sunday,4.5,2026-12-20,Surfside Half and Half 24oz can
+850050071792,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 24oz can
+810171361134,sunday,4.5,2026-12-20,Surfside Lemonade 19.2oz can
+810171361127,sunday,4.5,2026-12-20,Surfside Iced Tea 19.2oz can
+810171361141,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 19.2oz can
+810171361158,sunday,4.5,2026-12-20,Surfside Half and Half 19.2oz can
+087692561002,sunday,4.5,2026-12-20,Twisted Tea Backyard Batch
