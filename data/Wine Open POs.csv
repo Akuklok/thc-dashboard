@@ -11,7 +11,7 @@ Receiving,098709670150,Tilia Malbec 750ml,"Grape Beginnings, Inc.",Osseo,1041270
 Receiving,669835224144,St Croix Vineyards Marquette 750ml,Saint Croix Vineyards,Roseville,1041327,Receiving,1.0,,,Wine,Other Reds,,,2026-12-07T00:00:00
 Receiving,669835222256,St Croix Vineyards La Crescent 750ml,Saint Croix Vineyards,Ramsey,1041301,Receiving,1.0,,,Wine,Other Whites,Store Request,,2026-12-07T00:00:00
 Receiving,086003001657,Woodbridge Pinot Grigio 1.5L,Southern Glazer's Wine & Spirits of MN,Minneapolis,1038719-12.7.26,Receiving,1.0,,,Wine,Pinot Grigio/Gris,Free Goods,,2026-11-02T00:00:00
-Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
+Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,0.0,-1.0,Wine,Pinot Noir,,,2026-12-07T00:00:00
 Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",St. Louis Park,1039694-12.7.26,Receiving,1.0,0.0,-1.0,Wine,Pinot Noir,Store Request,mi,2026-11-16T00:00:00
 Receiving,015643565380,The Little Sheep Pinot Noir 750ml,Rue 38 LLC,Cottage Grove,1041236,Receiving,1.0,,,Wine,Pinot Noir,Store Request,,2026-12-07T00:00:00
 Receiving,040232243646,Three Otters Pinot Noir 750ml,Rue 38 LLC,Andover,1041179,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
@@ -173,7 +173,7 @@ Discrepancy,085000037539,Black Box Chardonnay Liter Tetra,Johnson Brothers - St.
 Discrepancy,876153004093,Castello del Poggio Prosecco 750ml,Phillips Wine & Spirits - St. Paul,Bloomington,1041205,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,BO,2026-12-07T00:00:00
 Discrepancy,015643875687,Il Valore Chianti DOCG 750ml,Rue 38 LLC,Bloomington,1041206,Inventory Received,1.0,0.0,-1.0,Wine,Other Reds,,mi,2026-12-07T00:00:00
 Discrepancy,086003904064,Robert Mondavi PS Heritage Red 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041220,Inventory Received,1.0,0.0,-1.0,Wine,Red Blends,,MI,2026-12-07T00:00:00
-Discrepancy,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,,,Wine,Pinot Noir,,,2026-12-07T00:00:00
+Discrepancy,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Chanhassen,1041221,Receiving,1.0,0.0,-1.0,Wine,Pinot Noir,,,2026-12-07T00:00:00
 Discrepancy,657891702423,Troublemaker 750ml,"Grape Beginnings, Inc.",Cottage Grove,1041226,Receiving,1.0,,,Wine,Red Blends,,,2026-12-07T00:00:00
 Discrepancy,080887494017,Bogle Pinot Grigio 750ml,Johnson Brothers - St. Paul,Cottage Grove,1041227,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Grigio/Gris,,mi,2026-12-07T00:00:00
 Discrepancy,085000037522,Black Box Cabernet Liter Tetra,Johnson Brothers - St. Paul,Cottage Grove,1041227,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,bo,2026-12-07T00:00:00
