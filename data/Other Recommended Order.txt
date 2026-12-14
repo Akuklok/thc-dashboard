@@ -2,43 +2,41 @@
   RECOMMENDED OTHER ORDER          Monday, Dec 14, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 13 - refreshes automatically)
+  Gross need (all stores) .....  $     23,657
+  Coverable by transfer .......  $     13,586   (57%)
+  NET BUY from vendors ........  $      7,069   <- the order
 
-  Gross need (all stores) .....  $     24,604
-  Coverable by transfer .......  $     13,840   (56%)
-  NET BUY from vendors ........  $      7,656   <- the order
-
-  68 items   |   10,928 units to buy   |   3,330 units to rebalance
-  Transfers: 297 moves  -  253 urgent (107 stockouts, 146 under 2wk), 44 routine
+  66 items   |   10,107 units to buy   |   3,260 units to rebalance
+  Transfers: 295 moves  -  249 urgent (105 stockouts, 144 under 2wk), 46 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 12 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 11 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           1201u/1201cs       $0   1201     0   OUT
-   2  Second Harvest Heartland Donation    7476u/7476cs       $0   7476     0   OUT
+   1  Non-Refundable Transaction           1193u/1193cs       $0   1193     0   OUT
+   2  Second Harvest Heartland Donation    6875u/6875cs       $0   6875     0   OUT
    3  Lemon/Limes                          1u/1cs             $0      1     0   OUT
    4  Winston Gold                         10u/10cs           $0     10     0   OUT
    5  Coke Holiday Creamy Vanilla 12pk 12  4u/2cs            $39      4     0   OUT
    6  Coke Cherry Zero 12pk 12oz can       4u/2cs             $0      5     0   OUT
-   7  Minute Maid Fruit Punch 2L           32u/4cs           $86     33     0   OUT
-   8  Sprite Winter Spiced Cranberry Zero  32u/4cs          $103     28     0   OUT
-   9  Velo Pouch 9mg Wintergreen           80u/16cs         $673     79     0   OUT
-  10  Velo Peppermint 9mg                  45u/9cs          $379     47     0   OUT
+   7  Minute Maid Fruit Punch 2L           32u/4cs           $86     28     0   OUT
+   8  Sprite Winter Spiced Cranberry Zero  24u/3cs           $77     25     0   OUT
+   9  Velo Pouch 9mg Wintergreen           70u/14cs         $589     71     0   OUT
+  10  Velo Peppermint 9mg                  45u/9cs          $379     44     0   OUT
   11  Velo Pouch 9mg Spearmint             25u/5cs          $210     23     0   OUT
   12  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
   13  Velo Smooth 9mg                      5u/1cs            $42      7     0   OUT
   14  Syx Freeze 20mg                      5u/1cs            $35      6     0   OUT
   15  Charm Social Tonic Lemon Ginger 12o  10u/10cs          $24     10     0   OUT
-  16  Bag Fee                              262u/262cs         $0    262     0   OUT
+  16  Bag Fee                              263u/263cs         $0    263     0   OUT
   17  Velo Dragon Fruit 6mg                5u/1cs            $42      3     0   OUT
   18  MTN Dew Baja Blast 2L                8u/1cs            $22      7     0   OUT
   19  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
   20  Zyn Ultra Wintergreen Blast 9mg      5u/1cs            $43      4     0   OUT
-  ...and 48 more in the full list.
+  ...and 46 more in the full list.
 
-  NEEDS REVIEW (12 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (11 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Lemon/Limes                               No cost data - verify price; Margin looks off - check retail/cost
@@ -46,8 +44,7 @@
     Coke Cherry Zero 12pk 12oz can            No cost data - verify price; Margin over 95% - check retail
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
-    Middletons Black & Mild Single            Seasonal - last year ~10/wk vs 6 now, buy ahead?
-    Diet Pepsi 1.25L                          No cost data - verify price; Margin over 95% - check retail
+    Middletons Black & Mild Single            Seasonal - last year ~9/wk vs 6 now, buy ahead?
     Fanta Pinnapple 2 Ltr                     Seasonal - last year ~4/wk vs 2 now, buy ahead?
     Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
     MN Ice Cylinder                           Seasonal - last year ~7/wk vs 4 now, buy ahead?
