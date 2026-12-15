@@ -1,53 +1,52 @@
 ==========================================================================
-  RECOMMENDED OTHER ORDER          Monday, Dec 14, 2026
+  RECOMMENDED OTHER ORDER          Tuesday, Dec 15, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $     23,657
-  Coverable by transfer .......  $     13,586   (57%)
-  NET BUY from vendors ........  $      7,069   <- the order
+  Gross need (all stores) .....  $     20,996
+  Coverable by transfer .......  $     11,520   (55%)
+  NET BUY from vendors ........  $      6,600   <- the order
 
-  66 items   |   10,107 units to buy   |   3,260 units to rebalance
-  Transfers: 295 moves  -  249 urgent (105 stockouts, 144 under 2wk), 46 routine
+  65 items   |   9,589 units to buy   |   3,000 units to rebalance
+  Transfers: 280 moves  -  234 urgent (95 stockouts, 139 under 2wk), 46 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 11 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 10 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           1193u/1193cs       $0   1193     0   OUT
-   2  Second Harvest Heartland Donation    6875u/6875cs       $0   6875     0   OUT
+   1  Non-Refundable Transaction           1174u/1174cs       $0   1174     0   OUT
+   2  Second Harvest Heartland Donation    6525u/6525cs       $0   6525     0   OUT
    3  Lemon/Limes                          1u/1cs             $0      1     0   OUT
-   4  Winston Gold                         10u/10cs           $0     10     0   OUT
-   5  Coke Holiday Creamy Vanilla 12pk 12  4u/2cs            $39      4     0   OUT
-   6  Coke Cherry Zero 12pk 12oz can       4u/2cs             $0      5     0   OUT
-   7  Minute Maid Fruit Punch 2L           32u/4cs           $86     28     0   OUT
+   4  Coke Holiday Creamy Vanilla 12pk 12  4u/2cs            $39      4     0   OUT
+   5  Coke Cherry Zero 12pk 12oz can       4u/2cs             $0      5     0   OUT
+   6  Minute Maid Fruit Punch 2L           24u/3cs           $65     25     0   OUT
+   7  Monster Juice Mango Loco 16oz can    17u/17cs          $35     17     0   OUT
    8  Sprite Winter Spiced Cranberry Zero  24u/3cs           $77     25     0   OUT
-   9  Velo Pouch 9mg Wintergreen           70u/14cs         $589     71     0   OUT
-  10  Velo Peppermint 9mg                  45u/9cs          $379     44     0   OUT
+   9  Velo Pouch 9mg Wintergreen           65u/13cs         $547     67     0   OUT
+  10  Velo Peppermint 9mg                  40u/8cs          $337     42     0   OUT
   11  Velo Pouch 9mg Spearmint             25u/5cs          $210     23     0   OUT
-  12  Virginia Slim Menthol Silver         9u/9cs           $126      9     0   OUT
-  13  Velo Smooth 9mg                      5u/1cs            $42      7     0   OUT
-  14  Syx Freeze 20mg                      5u/1cs            $35      6     0   OUT
+  12  Velo Smooth 9mg                      5u/1cs            $42      7     0   OUT
+  13  Virginia Slim Menthol Silver         8u/8cs           $112      8     0   OUT
+  14  Diet Pepsi 1.25L                     12u/1cs            $0     10     0   OUT
   15  Charm Social Tonic Lemon Ginger 12o  10u/10cs          $24     10     0   OUT
-  16  Bag Fee                              263u/263cs         $0    263     0   OUT
-  17  Velo Dragon Fruit 6mg                5u/1cs            $42      3     0   OUT
-  18  MTN Dew Baja Blast 2L                8u/1cs            $22      7     0   OUT
-  19  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
-  20  Zyn Ultra Wintergreen Blast 9mg      5u/1cs            $43      4     0   OUT
-  ...and 46 more in the full list.
+  16  Syx Freeze 20mg                      5u/1cs            $35      4     0   OUT
+  17  Bag Fee                              272u/272cs         $0    272     0   OUT
+  18  Velo Dragon Fruit 6mg                5u/1cs            $42      3     0   OUT
+  19  Coke Diet Lime 12pk 12oz can         4u/2cs            $39      3     0   OUT
+  20  MTN Dew Baja Blast 2L                8u/1cs            $22      7     0   OUT
+  ...and 45 more in the full list.
 
-  NEEDS REVIEW (11 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (10 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Lemon/Limes                               No cost data - verify price; Margin looks off - check retail/cost
-    Winston Gold                              No cost data - verify price; Margin over 95% - check retail
     Coke Cherry Zero 12pk 12oz can            No cost data - verify price; Margin over 95% - check retail
+    Diet Pepsi 1.25L                          No cost data - verify price; Margin over 95% - check retail
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
-    Middletons Black & Mild Single            Seasonal - last year ~9/wk vs 6 now, buy ahead?
     Fanta Pinnapple 2 Ltr                     Seasonal - last year ~4/wk vs 2 now, buy ahead?
-    Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
-    MN Ice Cylinder                           Seasonal - last year ~7/wk vs 4 now, buy ahead?
+    Middletons Black & Mild Single            Seasonal - last year ~9/wk vs 6 now, buy ahead?
+    MN Ice Cylinder                           Seasonal - last year ~6/wk vs 4 now, buy ahead?
 
   BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
-    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 18u)
+    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 15u)

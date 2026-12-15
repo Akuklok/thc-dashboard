@@ -1,73 +1,73 @@
 ==========================================================================
-  RECOMMENDED THC ORDER          Monday, Dec 14, 2026
+  RECOMMENDED THC ORDER          Tuesday, Dec 15, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $    406,472
-  Coverable by transfer .......  $    119,241   (29%)
-  NET BUY from vendors ........  $    264,482   <- the order
+  Gross need (all stores) .....  $    196,693
+  Coverable by transfer .......  $     76,555   (39%)
+  NET BUY from vendors ........  $     99,869   <- the order
 
-  185 items   |   14,700 units to buy   |   12,853 units to rebalance
-  Transfers: 876 moves  -  740 urgent (404 stockouts, 336 under 2wk), 136 routine
+  174 items   |   14,588 units to buy   |   12,231 units to rebalance
+  Transfers: 855 moves  -  715 urgent (398 stockouts, 317 under 2wk), 140 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 76 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 49 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Uncle Arnie's Watermelon Wave 10mg   54u/9cs          $535     71    16   OUT  21% off
-   2  Uncle Arnie's Sunrise Orange 10mg T  624u/26cs      $1,040    650    18   OUT  23% off
-   3  Looner Classic Lemonade 10mg THC 12  56u/56cs         $177     56     0   OUT
-   4  Tempter's Strawberry 10mg THC 12oz   37u/37cs          $93     37     0   OUT  22% off
-   5  Birch's Ginger Ale Seltzer 10mg THC  32u/32cs          $64     32     0   OUT
-   6  Looner Pink Lemonade 10mg THC 12oz   58u/58cs         $228     58     0   OUT
-   7  Tempter's Citrus 10mg THC 12oz can   34u/34cs          $79     34     0   OUT  22% off
-   8  Birch's Blueberry 10mg THC 12oz can  29u/29cs          $58     29     0   OUT
-   9  Looner Cola 10mg THC 12oz can        43u/43cs         $150     43     0   OUT
-  10  Birch's Cherry Seltzer 10mg THC 12o  26u/26cs          $52     26     0   OUT
-  11  Tempter's Blueberry 10mg THC 12oz c  26u/26cs          $54     26     0   OUT  22% off
-  12  Looner Half and Half 10mg THC 12oz   42u/42cs         $160     42     0   OUT
-  13  Foundry Nation Two Scoops Orange 10  17u/17cs          $57     17     0   OUT
-  14  Foundry Nation Two Scoops Cherry 10  17u/17cs          $64     17     0   OUT
-  15  Foundry Nation Two Scoops Root Beer  21u/21cs          $89     21     0   OUT
-  16  Looner Mocktail Mule 10mg THC 12oz   32u/32cs         $160     32     0   OUT
-  17  Looner Creme Soda 10mg THC 12oz can  67u/67cs         $654     67     0   OUT
-  18  Looner Deww 10mg THC 12oz can        52u/52cs         $461     52     0   OUT
-  19  Looner Lemon Lime 10mg THC 12oz can  47u/47cs         $525     47     0   OUT
-  20  Looner Peach Lemonade 10mg THC 12oz  54u/54cs         $449     54     0   OUT
-  ...and 165 more in the full list.
+   1  Uncle Arnie's Watermelon Wave 10mg   54u/9cs          $535     71    16   OUT
+   2  Uncle Arnie's Sunrise Orange 10mg T  624u/26cs      $1,040    641    21   OUT
+   3  Sweet Leaves Pink Lemon 5mg THC 10   36u/3cs          $187     38     0   OUT
+   4  Looner Wild Grape 10mg THC 12oz can  92u/92cs         $258     92     0   OUT
+   5  Looner Sweet Orange Soda 10mg THC 1  81u/81cs         $227     81     0   OUT
+   6  Looner Professor Pepper 10mg THC 12  71u/71cs         $199     71     0   OUT
+   7  Looner Creme Soda 10mg THC 12oz can  64u/64cs         $179     64     0   OUT
+   8  Looner Root Beer 10mg THC Soda 12oz  61u/61cs         $171     61     0   OUT
+   9  Looner Pink Lemonade 10mg THC 12oz   58u/58cs         $162     58     0   OUT
+  10  Looner Classic Lemonade 10mg THC 12  56u/56cs         $157     56     0   OUT
+  11  Looner Peach Lemonade 10mg THC 12oz  52u/52cs         $146     52     0   OUT
+  12  Looner Deww 10mg THC 12oz can        51u/51cs         $143     51     0   OUT
+  13  Looner Lemon Lime 10mg THC 12oz can  46u/46cs         $129     46     0   OUT
+  14  Tempter's Strawberry 10mg THC 12oz   36u/36cs          $91     36     0   OUT
+  15  Birch's Ginger Ale Seltzer 10mg THC  32u/32cs          $64     32     0   OUT
+  16  Looner Cola 10mg THC 12oz can        40u/40cs         $112     40     0   OUT
+  17  Looner Half and Half 10mg THC 12oz   39u/39cs         $109     39     0   OUT
+  18  Tempter's Citrus 10mg THC 12oz can   34u/34cs          $79     34     0   OUT
+  19  Birch's Blueberry 10mg THC 12oz can  31u/31cs          $62     31     0   OUT
+  20  Looner Mocktail Mule 10mg THC 12oz   32u/32cs          $90     32     0   OUT
+  ...and 154 more in the full list.
 
-  NEEDS REVIEW (76 items the system isn't fully sure about - check before ordering):
-    Uncle Arnie's Watermelon Wave 10mg THC 4  Seasonal - last year ~44/wk vs 23 now, buy ahead?
-    Uncle Arnie's Sunrise Orange 10mg THC 2o  Seasonal - last year ~289/wk vs 189 now, buy ahead?
-    Tempter's Blueberry 10mg THC 12oz can     Seasonal - last year ~12/wk vs 6 now, buy ahead?
-    Foundry Nation Two Scoops Orange 10mg TH  Seasonal - last year ~14/wk vs 4 now, buy ahead?
+  NEEDS REVIEW (49 items the system isn't fully sure about - check before ordering):
+    Uncle Arnie's Watermelon Wave 10mg THC 4  Seasonal - last year ~43/wk vs 23 now, buy ahead?
+    Uncle Arnie's Sunrise Orange 10mg THC 2o  Seasonal - last year ~287/wk vs 182 now, buy ahead?
+    Sweet Leaves Pink Lemon 5mg THC 10 Pack   Seasonal - last year ~22/wk vs 10 now, buy ahead?
+    Looner Creme Soda 10mg THC 12oz can       Seasonal - last year ~24/wk vs 15 now, buy ahead?
+    Looner Deww 10mg THC 12oz can             Seasonal - last year ~20/wk vs 12 now, buy ahead?
+    Tempter's Strawberry 10mg THC 12oz can    Seasonal - last year ~14/wk vs 9 now, buy ahead?
+    Tempter's Blueberry 10mg THC 12oz can     Seasonal - last year ~14/wk vs 5 now, buy ahead?
+    Foundry Nation Two Scoops Root Beer 10mg  Seasonal - last year ~16/wk vs 4 now, buy ahead?
     Foundry Nation Two Scoops Cherry 10mg TH  Seasonal - last year ~14/wk vs 4 now, buy ahead?
-    Foundry Nation Two Scoops Root Beer 10mg  Seasonal - last year ~16/wk vs 5 now, buy ahead?
-    Looner Creme Soda 10mg THC 12oz can       Margin looks off - check retail/cost; Seasonal - last year ~24/wk vs 16 now, buy ahead?
-    Looner Deww 10mg THC 12oz can             Margin looks off - check retail/cost; Seasonal - last year ~20/wk vs 13 now, buy ahead?
-    Looner Lemon Lime 10mg THC 12oz can       Margin looks off - check retail/cost
-    Looner Peach Lemonade 10mg THC 12oz can   Margin looks off - check retail/cost
-    Looner Professor Pepper 10mg THC 12oz ca  Margin looks off - check retail/cost
-    Looner Root Beer 10mg THC Soda 12oz can   Margin looks off - check retail/cost
-    Looner Sweet Orange Soda 10mg THC 12oz c  Margin looks off - check retail/cost
-    Looner Wild Grape 10mg THC 12oz can       Margin looks off - check retail/cost
+    Foundry Nation Two Scoops Orange 10mg TH  Seasonal - last year ~13/wk vs 3 now, buy ahead?
     Leafy Blueberry Lemon Gummies 5mg THC 10  Margin looks off - check retail/cost
-    ...and 61 more (see Needs Review tab).
+    Clrty Variety 10mg THC 12pk 12oz can      Margin over 95% - check retail; Seasonal - last year ~16/wk vs 3 now, buy ahead?
+    Bent Paddle Puff Puff Pass Variety 10mg   Seasonal - last year ~36/wk vs 15 now, buy ahead?
+    Clrty Black Cherry 5mg THC 4pk 12oz can   Seasonal - last year ~11/wk vs 2 now, buy ahead?
+    Leafy Sour Watermelon Gummies 5mg THC 10  Margin looks off - check retail/cost
+    ...and 34 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (31 discontinued items still selling/low - run down stock):
-    BLNCD Adaptogen Elixir Variety Pack 5mg TH  (would have bought 12u)
+  BEING REMOVED - DO NOT REORDER (32 discontinued items still selling/low - run down stock):
+    BLNCD Adaptogen Elixir Variety Pack 5mg TH  (would have bought 8u)
     BLNCD Brain Boost Adaptogen 50mg THC Gummi  (would have bought 6u)
     BLNCD Sparkling Water Variety Pack 5mg THC  (would have bought 16u)
-    BLNCD Watermelon Margarita 10mg THC 4pk 12  (would have bought 30u)
-    BLNCD Zen Blend Adaptogen 50mg THC Gummies  (would have bought 18u)
-    Bent Paddle Berry Stash 5mg THC 4pk 12oz c  (would have bought 2u)
+    BLNCD Watermelon Margarita 10mg THC 4pk 12  (would have bought 24u)
+    Bent Paddle Berry Stash 5mg THC 4pk 12oz c  (would have bought 1u)
     Brez Single 2.5mg THC 7.5oz can             (would have bought 24u)
     CLRTY Watermelon 10mg THC 4pk 12oz can      (would have bought 18u)
-    Clrty Cranberry Lime 10mg THC 4pk 12oz can  (would have bought 18u)
+    Clrty Cranberry Lime 10mg THC 4pk 12oz can  (would have bought 12u)
     Crooked Beverage Berry 10mg 4pk 12oz can    (would have bought 2u)
     Fetch Lemon Lime 10mg THC 4pk 12oz can      (would have bought 18u)
     Fetch Zero Cola 10mg THC 4pk 12oz can       (would have bought 12u)
     Foundry Nation Two Scoops Variety Pack 10m  (would have bought 20u)
     Gigli Citrus Seltzer 10mg THC 4pk 12oz can  (would have bought 168u)
-    Gigli Mango Seltzer 10mg THC 4pk 12oz can   (would have bought 180u)
-    ...and 16 more (see Being Removed tab).
+    Gigli Mango Seltzer 10mg THC 4pk 12oz can   (would have bought 126u)
+    Gigli Raspberry Tea 10mg THC 4pk 12oz can   (would have bought 288u)
+    ...and 17 more (see Being Removed tab).
