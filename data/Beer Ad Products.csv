@@ -25,10 +25,10 @@ upc,kind,target_wos,week,item
 043499930113,weekly,4.5,2026-11-12,Dashfire Old Fashioned Variety Pack
 080432000069,weekly,4.5,2026-11-12,Jameson & Cola 4pk 12oz can
 083820125306,weekly,4.5,2026-11-12,Guinness Zero 15oz can
-856306005078,weekly,4.5,2026-11-12,Castle Danger Wintry Mix 12pk 12oz can
 856306005047,weekly,4.5,2026-11-12,Castle Danger George Hunter 6pk 12oz can
 856306005160,weekly,4.5,2026-11-12,Castle Danger Red Hop Risin 4pk 12oz can
 856306005795,weekly,4.5,2026-11-12,Castle Danger Aurora Haze 12pk 12oz can
+856306005078,weekly,4.5,2026-11-12,Castle Danger Wintry Mix 12pk 12oz can
 0005047,weekly,4.5,2026-11-12,Castle Danger Seasonal 12oz can
 005016,weekly,4.5,2026-11-12,Castle Danger 17-7 Pale Ale 12oz can
 005023,weekly,4.5,2026-11-12,Castle Danger Castle Cream Ale 12oz can
@@ -72,9 +72,9 @@ upc,kind,target_wos,week,item
 850024846449,weekly,4.5,2026-11-12,Bent Paddle 10 Year Anniv Stout 4pk 16oz can
 063791001328,weekly,4.5,2026-11-12,Wyder's Reposado Barrel Aged 6pk 12oz btl
 860488001681,weekly,4.5,2026-11-12,Pryes Main Squeeze 4pk 16oz can
-860488001605,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA 4pk 16oz can
+850013268320,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA 12pk 12oz can
 850013268047,weekly,4.5,2026-11-12,Pryes Course Correct 4pk 16oz can
-850051216260,weekly,4.5,2026-11-12,Stilly Variety Pack #1 8pk 12oz can
+850013268337,weekly,4.5,2026-11-12,Pryes Variety Pack 12pk 12oz can
 865137000138,weekly,4.5,2026-11-12,Sociable Cider Werks Road Rash 4pk 16oz can
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
@@ -124,7 +124,6 @@ upc,kind,target_wos,week,item
 860001988826,weekly,4.5,2026-11-12,Carbliss Black Cherry 4pk 12oz can
 860013475727,weekly,4.5,2026-11-12,Carbliss Grapefruit 4pk 12oz can
 860001338584,weekly,4.5,2026-11-12,Carbliss Passion Fruit 4pk 12oz can
-860007988875,weekly,4.5,2026-11-12,Carbliss Pineapple 4pk 12oz can
 338515,weekly,4.5,2026-11-12,Carbliss Lemon Lime 12oz can
 850076378028,weekly,4.5,2026-11-12,Carbliss Lemon Iced Tea 4pk 12oz can
 850076378110,weekly,4.5,2026-11-12,Carbliss Cocktail Blackberry Moscow Mule 4pk 12oz can
@@ -132,6 +131,7 @@ upc,kind,target_wos,week,item
 850076378134,weekly,4.5,2026-11-12,Carbliss Cocktail Mango Margarita 4pk 12oz can
 850076378141,weekly,4.5,2026-11-12,Carbliss Cocktail Mai Tai 4pk 12oz can
 860007988844,weekly,4.5,2026-11-12,Carbliss Margarita 4pk 12oz can
+860007988875,weekly,4.5,2026-11-12,Carbliss Pineapple 4pk 12oz can
 860013475710,weekly,4.5,2026-11-12,Carbliss Blonde Orange 4pk 12oz can
 860012130139,weekly,4.5,2026-11-12,Carbliss Black Cherry 19.2oz can
 860012130153,weekly,4.5,2026-11-12,Carbliss Cherry Limeade 19.2oz can
@@ -176,23 +176,23 @@ upc,kind,target_wos,week,item
 723830100350,weekly,4.5,2026-11-12,Lagunitas Seasonal 12pk 12oz can
 723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
 723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
-816751021238,weekly,4.5,2026-11-12,Cutwater Lime Margarita 4pk 12oz can
+816751020514,weekly,4.5,2026-11-12,Cutwater Rum & Cola 4pk 12oz can
 610774201088,weekly,4.5,2026-11-12,Blanche De Bruxelles White
-635985000440,weekly,4.5,2026-11-12,White Claw Pineapple 6pk 12oz can
 635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
 635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
 635985801948,weekly,4.5,2026-11-12,White Claw Vodka Soda Pineapple 4pk 12oz can
 635985000211,weekly,4.5,2026-11-12,White Claw 70 Pineapple 6pk 12oz can
+635985802099,weekly,4.5,2026-11-12,White Claw Surge Lime 19.2oz can
 635985000020,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 16oz can
 635985801931,weekly,4.5,2026-11-12,White Claw Vodka Soda Peach 4pk 12oz can
 635985801955,weekly,4.5,2026-11-12,White Claw Vodka Soda Wild Cherry 4pk 12oz can
 635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
 635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
-635985802099,weekly,4.5,2026-11-12,White Claw Surge Lime 19.2oz can
 100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
 100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
 635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
 635985000198,weekly,4.5,2026-11-12,White Claw 70 Clementine 6pk 12oz can
+635985000440,weekly,4.5,2026-11-12,White Claw Pineapple 6pk 12oz can
 635985000624,weekly,4.5,2026-11-12,White Claw Surge Grape 19.2oz can
 635985025986,weekly,4.5,2026-11-12,White Claw Natural Lime 6pk 12oz can
 635985100140,weekly,4.5,2026-11-12,White Claw 70 Variety Pack 12pk 12oz can
@@ -218,7 +218,7 @@ upc,kind,target_wos,week,item
 635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
 635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
-025569142008,weekly,4.5,2026-11-12,Summit Nialas Ambler N/A 6pk 12oz can
+018200203138,weekly,4.5,2026-11-12,Stella Liberte N/A 6pk 12oz btl
 719104788997,sunday,4.5,2026-12-20,EXCELSIOR SURFSIDE 16Z
 810171360151,sunday,4.5,2026-12-20,Surfside Green Tea Variety 8pk 12oz can
 850025605182,sunday,4.5,2026-12-20,Surfside Variety #1 8pk 12oz can
