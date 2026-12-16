@@ -2,61 +2,59 @@
   RECOMMENDED BEER ORDER          Wednesday, Dec 16, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 15 - refreshes automatically)
+  Gross need (all stores) .....  $    327,218
+  Coverable by transfer .......  $    159,056   (49%)
+  NET BUY from vendors ........  $    154,286   <- the order
 
-  Gross need (all stores) .....  $    329,226
-  Coverable by transfer .......  $    163,068   (50%)
-  NET BUY from vendors ........  $    152,750   <- the order
-
-  475 items   |   13,189 units to buy   |   15,051 units to rebalance
-  Transfers: 1,408 moves  -  1162 urgent (485 stockouts, 677 under 2wk), 246 routine
+  469 items   |   13,281 units to buy   |   14,719 units to rebalance
+  Transfers: 1,380 moves  -  1133 urgent (461 stockouts, 672 under 2wk), 247 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 90 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 85 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Fulton Brewing Chill City 6pk 12oz   1u/1cs             $5      1     0   OUT
-   2  Miller High Life 24pk 16oz can       7u/7cs           $107      7     0   OUT
-   3  Cutwater Grapefruit Tequila Paloma   24u/1cs            $0     20     7   OUT
-   4  Tucher Brau Dunkles Hefe Weizen      1u/1cs             $8      1     0   OUT
-   5  Schilling Grapefruit and Chill 6pk   2u/2cs            $17      2     0   OUT
-   6  Grain Belt Elite 12pk 12oz can       4u/2cs            $33      4     0   OUT
-   7  Miller High Life Light 24pk 16oz ca  2u/2cs            $17      2     0   OUT
-   8  Cutwater Peach Margerita 12oz can    24u/1cs           $59     13     0   OUT
-   9  Stella Artois                        1u/1cs           $156      1     0   OUT
-  10  Modist Brewing Dreamyard 16oz can    2u/2cs             $1      2     0   OUT
-  11  Tucher Festbier 4pk 16oz can         2u/2cs            $19      2     0   OUT
-  12  Ursa Minor Glamping                  3u/3cs            $10      3     0   OUT
-  13  Headflyer What What Hazy IPA 4pk 16  12u/2cs          $137     11     0   OUT
-  14  Blake's Kinder Series                4u/1cs            $33      4     0   OUT
-  15  Modelo 24oz btl                      14u/14cs          $32     14     0   OUT
-  16  Guinness Zero 15oz can               6u/6cs             $0      3     0   OUT
-  17  Jack Daniel's CC Berry Punch 6pk 12  1u/1cs             $6      1     0   OUT
-  18  Lagunitas Hazy IPA 12pk 12oz can     8u/4cs            $96     11     4   OUT
-  19  Drekker Prrrt Series 4pk 16oz can    8u/8cs           $135      8     0   OUT
-  20  Budweiser 40oz btl                   3u/3cs             $9      3     0   OUT
-  ...and 455 more in the full list.
+   1  Tucher Brau Dunkles Hefe Weizen      1u/1cs             $8      1     0   OUT
+   2  Tucher Festbier 4pk 16oz can         1u/1cs             $9      1     0   OUT
+   3  Schilling Grapefruit and Chill 6pk   2u/2cs            $17      2     0   OUT
+   4  Stella Artois                        1u/1cs           $156      1     0   OUT
+   5  Modist Brewing Dreamyard 16oz can    2u/2cs             $1      2     0   OUT
+   6  Ursa Minor Glamping                  3u/3cs            $10      3     0   OUT
+   7  Headflyer What What Hazy IPA 4pk 16  12u/2cs          $137     10     0   OUT
+   8  Blake's Kinder Series                4u/1cs            $33      4     0   OUT
+   9  Guinness Zero 15oz can               6u/6cs             $0      3     0   OUT
+  10  Jack Daniel's CC Berry Punch 6pk 12  1u/1cs             $6      1     0   OUT
+  11  Drekker Prrrt Series 4pk 16oz can    3u/3cs            $51      8     5   OUT
+  12  Miller Genuine Draft 24pk 16oz can   1u/1cs            $19      1     0   OUT
+  13  Transient Artisan Ales Life for a P  1u/1cs            $16      1     0   OUT
+  14  Fair State Pils 6pk 12oz can         4u/1cs            $36      3     0   OUT
+  15  BlackStack DDH 755 Nectaron 4pk 16o  18u/18cs         $221     18     0   OUT
+  16  Summit NA Amber 6pk 12oz can         10u/10cs          $77     10     0   OUT
+  17  Headflyer Gold Medal Lager 4pk 16oz  19u/19cs         $159     19     0   OUT
+  18  Michelob Golden Draft 24pk 16oz can  1u/1cs             $8      1     0   OUT
+  19  Hop Butcher That Tingle Your Spine   2u/2cs            $26      2     0   OUT
+  20  Luce Line Happily Hazy IPA 4pk 16oz  6u/1cs            $77      4     0   OUT
+  ...and 449 more in the full list.
 
-  NEEDS REVIEW (90 items the system isn't fully sure about - check before ordering):
-    Cutwater Grapefruit Tequila Paloma 12oz   No cost data - verify price; Margin over 95% - check retail
+  NEEDS REVIEW (85 items the system isn't fully sure about - check before ordering):
     Guinness Zero 15oz can                    No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Margarita                     No cost data - verify price; Margin over 95% - check retail
+    Luce Line Pipe Dream 4pk 16oz can         Seasonal - last year ~3/wk vs 2 now, buy ahead?
     Downeast Cider Seasonal 2 4pk 12oz can    Margin looks off - check retail/cost
-    Luce Line Pipe Dream 4pk 16oz can         Seasonal - last year ~3/wk vs 1 now, buy ahead?
     War Pigs Foggy Geezer 16 Gallon           No cost data - verify price; Margin over 95% - check retail
-    Drekker Multiple Ectogasms 4pk 16oz can   No cost data - verify price; Margin over 95% - check retail
     Gluek Golden Pilsner                      No cost data - verify price; Margin over 95% - check retail
     Four Loko                                 No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Cuban Mojito                  No cost data - verify price; Margin over 95% - check retail
     Corona Refresca Coconut Lime 12oz can     No cost data - verify price; Margin over 95% - check retail
-    Inbound Laser Loon 4pk 16oz can           Seasonal - last year ~5/wk vs 3 now, buy ahead?
     Elm Creek Maple Drift 4pk 16oz can        Seasonal - last year ~3/wk vs 2 now, buy ahead?
-    Mystery Beer 24pk                         Large buy ($6,201) - confirm
-    Barrel Theory Raindrops 4pk 16oz can      Seasonal - last year ~16/wk vs 10 now, buy ahead?
-    ...and 75 more (see Needs Review tab).
+    Inbound Laser Loon 4pk 16oz can           Seasonal - last year ~5/wk vs 3 now, buy ahead?
+    Inbound Fruit of the Loop 4pk 16oz can    Seasonal - last year ~5/wk vs 1 now, buy ahead?
+    White Claw 0.0 Black Cherry 6pk 12oz can  Seasonal - last year ~4/wk vs 1 now, buy ahead?
+    Amstel Light 6pk 12oz btl                 Seasonal - last year ~2/wk vs 1 now, buy ahead?
+    Busch Light 24pk 12oz btl                 Seasonal - last year ~6/wk vs 3 now, buy ahead?
+    ...and 70 more (see Needs Review tab).
 
   BEING REMOVED - DO NOT REORDER (3 discontinued items still selling/low - run down stock):
     Aspall Dry Cider 17oz btl                   (would have bought 3u)
-    Athletic Brew Free Wave Hazy IPA 6pk 12oz   (would have bought 20u)
+    Athletic Brew Free Wave Hazy IPA 6pk 12oz   (would have bought 24u)
     Beatbox Fruit Punch  500ml                  (would have bought 12u)
