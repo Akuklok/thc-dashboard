@@ -1,2 +1,29 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-St. Louis Park,1041523,040232526619,El Nivel Blanco 750ml,54742,6,1.0,234.5,234.5,
+Blaine,1041747,011699007126,Bouchard VDP Chardonnay 750ml,67582,12,1.0,104.0,104.0,Store Request
+Cottage Grove,1042084,040232526619,El Nivel Blanco 750ml,54742,6,1.0,234.5,234.5,
+Blaine,1041972,040232526626,El Nivel Reposado 750ml,54782,6,1.0,266.25,266.25,
+Cottage Grove,1042084,040232526626,El Nivel Reposado 750ml,54782,6,1.0,266.25,266.25,
+Rosemount,1042075,086785091105,Drumshanbo Sardinian Citrus Gin 750ml,50702,6,0.5,185.0,92.5,Store Request
+Roseville,1042074,086785091105,Drumshanbo Sardinian Citrus Gin 750ml,50702,6,1.0,185.0,185.0,
+Woodbury,1041971,088352118321,Arrow Blackberry Brandy Liter,54131,12,1.0,92.25,92.25,
+Blaine,1041972,088352118390,Arrow Creme de Cacao Dark Schnapps Liter,54231,12,1.0,82.75,82.75,
+Blaine,1041748,8410013021954,Codorniu Limited Edition Brut Reserva 750ml,18062,6,0.5,120.0,60.0,
+Plymouth,1042167,851312006002,Skaalvenn Small Batch Vodka 750ml,57312,6,1.0,94.5,94.5,
+St. Louis Park,1042168,851312006002,Skaalvenn Small Batch Vodka 750ml,57312,6,1.0,94.5,94.5,
+Blaine,1041972,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+Cottage Grove,1042084,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+Osseo,1042166,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+Plymouth,1042167,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+Roseville,1042074,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+St. Louis Park,1042168,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,72.0,72.0,
+Minnetonka,1042165,858173008114,Post Meridiem Margarita 100ml RTD,54709,24,1.0,72.0,72.0,
+Osseo,1042166,858173008114,Post Meridiem Margarita 100ml RTD,54709,24,1.0,72.0,72.0,
+Roseville,1042074,858173008114,Post Meridiem Margarita 100ml RTD,54709,24,1.0,72.0,72.0,
+Cottage Grove,1042084,858173008190,Post Meridiem Espresso Martini 100ml RTD,54739,24,1.0,72.0,72.0,
+Stillwater,1042164,858173008190,Post Meridiem Espresso Martini 100ml RTD,54739,24,1.0,72.0,72.0,
+Chanhassen,1042169,858173008572,Post Meridiem White Russian 100ml RTD,54704,24,2.0,72.0,144.0,
+Chanhassen,1042058,859061006021,Codigo 1530 Anejo 750ml,51982,3,0.5,594.0,297.0,Store Request
+St. Louis Park,1041936,895412001000,45th Parallel Vodka 750ml,59052,6,1.0,144.0,144.0,Store Request
+St. Louis Park,1041936,895412001079,45th Parallel Border Straight Bourbon 750ml,59072,6,1.0,214.0,214.0,Store Request
+St. Louis Park,1041936,895412001093,45th Parallel New Richmond Rye Whiskey 750ml,59082,6,1.0,214.0,214.0,Store Request
+St. Louis Park,1041936,895412001130,45th Parallel Gin 750ml,53180,6,1.0,192.0,192.0,Store Request
