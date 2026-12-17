@@ -8,7 +8,7 @@ upc,kind,target_wos,week,item
 736920215186,weekly,4.5,2026-11-12,Goose Island Bourbon County Toasted Barrel Rye '26 16.9oz btl
 088076184794,weekly,4.5,2026-11-12,Tanqueray Gin & Tonic RTD 4pk 12oz can
 18200200113,weekly,4.5,2026-11-12,Michelob Ultra
-087692021414,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 8pk 12oz can
+087692021421,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 8pk 12oz can
 893354001515,weekly,4.5,2026-11-12,Surly Furious 12pk 12oz can
 087692003854,weekly,4.5,2026-11-12,Twisted Tea Raspberry
 616003203135,weekly,4.5,2026-11-12,Zing Zang RTD Bloody Mary 4pk 12oz can
@@ -74,7 +74,7 @@ upc,kind,target_wos,week,item
 860488001681,weekly,4.5,2026-11-12,Pryes Main Squeeze 4pk 16oz can
 850013268320,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA 12pk 12oz can
 850013268047,weekly,4.5,2026-11-12,Pryes Course Correct 4pk 16oz can
-850013268337,weekly,4.5,2026-11-12,Pryes Variety Pack 12pk 12oz can
+810171362766,weekly,4.5,2026-11-12,Super Lyte Arctic Chill Variety Pack 8pk 12oz can
 865137000138,weekly,4.5,2026-11-12,Sociable Cider Werks Road Rash 4pk 16oz can
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
@@ -82,11 +82,11 @@ upc,kind,target_wos,week,item
 071990301033,weekly,4.5,2026-11-12,Coors Light 16oz can
 034100576530,weekly,4.5,2026-11-12,Miller Lite
 071990386429,weekly,4.5,2026-11-12,Coors Banquet 15pk 16oz can
-087692021421,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 8pk 12oz can
 087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
 087692020295,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Lemonade 4pk 12oz can
 087692020301,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 8pk 12oz can
 087692021049,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Peach 4pk 12oz can
+087692021414,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 8pk 12oz can
 087692021544,weekly,4.5,2026-11-12,Sun Cruiser Vodka Lemonade Variety 8pk 12oz can
 087692021926,weekly,4.5,2026-11-12,Sun Cruiser Classic Iced Tea 700ml can
 087692021933,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 700ml can
@@ -138,11 +138,10 @@ upc,kind,target_wos,week,item
 860013475758,weekly,4.5,2026-11-12,Carbliss Artic Blue Raspberry 19.2oz can
 860013475765,weekly,4.5,2026-11-12,Carbliss Kiwi Strawberry 19.2oz can
 723830200180,weekly,4.5,2026-11-12,Lagunitas Uncensored Punch 19.2oz can
-723830000148,weekly,4.5,2026-11-12,Lagunitas Seasonal 6pk 12oz btl
 723830005891,weekly,4.5,2026-11-12,Lagunitas Maximus 12pk 12oz can
+723830000148,weekly,4.5,2026-11-12,Lagunitas Seasonal 6pk 12oz btl
 723830914124,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12pk 12oz can
 723830054127,weekly,4.5,2026-11-12,Lagunitas Maximus 6pk 12oz can
-723830137004,weekly,4.5,2026-11-12,Lagunitas IPNA 6pk 12oz can
 014121,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12oz can
 0345569,weekly,4.5,2026-11-12,*LAGUNITAS CITRUSINENSIS
 055125557274,weekly,4.5,2026-11-12,Lagunitas Ruben & The Jets
@@ -176,7 +175,8 @@ upc,kind,target_wos,week,item
 723830100350,weekly,4.5,2026-11-12,Lagunitas Seasonal 12pk 12oz can
 723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
 723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
-816751020514,weekly,4.5,2026-11-12,Cutwater Rum & Cola 4pk 12oz can
+723830116122,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher Variety 12pk 12oz can
+816751023881,weekly,4.5,2026-11-12,Cutwater Tiki Rum Hurricane 4pk 12oz can
 610774201088,weekly,4.5,2026-11-12,Blanche De Bruxelles White
 635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
 635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
@@ -188,6 +188,7 @@ upc,kind,target_wos,week,item
 635985801955,weekly,4.5,2026-11-12,White Claw Vodka Soda Wild Cherry 4pk 12oz can
 635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
 635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
+635985200284,weekly,4.5,2026-11-12,White Claw Ruby Grapefruit 6pk 12oz can
 100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
 100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
 635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
@@ -199,7 +200,6 @@ upc,kind,target_wos,week,item
 635985100249,weekly,4.5,2026-11-12,White Claw Variety Pack 24pk 12oz can
 635985100331,weekly,4.5,2026-11-12,White Claw Mango 12pk 12oz can
 635985200253,weekly,4.5,2026-11-12,White Claw Black Cherry 6pk 12oz can
-635985200284,weekly,4.5,2026-11-12,White Claw Ruby Grapefruit 6pk 12oz can
 635985260660,weekly,4.5,2026-11-12,White Claw Raspberry 6pk 12oz can
 635985260868,weekly,4.5,2026-11-12,White Claw Mango 12oz can
 635985260875,weekly,4.5,2026-11-12,White Claw Mango 6pk 12oz can
@@ -218,7 +218,7 @@ upc,kind,target_wos,week,item
 635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
 635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
-018200203138,weekly,4.5,2026-11-12,Stella Liberte N/A 6pk 12oz btl
+025569142008,weekly,4.5,2026-11-12,Summit Nialas Ambler N/A 6pk 12oz can
 719104788997,sunday,4.5,2026-12-20,EXCELSIOR SURFSIDE 16Z
 810171360151,sunday,4.5,2026-12-20,Surfside Green Tea Variety 8pk 12oz can
 850025605182,sunday,4.5,2026-12-20,Surfside Variety #1 8pk 12oz can
