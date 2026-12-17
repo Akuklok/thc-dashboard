@@ -1,566 +1,244 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Woodbury,1041975,014800513240,Clamato Tomato Cocktail 32oz,MIXMCL,12,1.0,47.25,47.25,
 Andover,1041973,014800516470,Clamato Tomato Cocktail 64oz,MIXMCHG,8,1.0,47.98,47.98,
-Cottage Grove,1042051,014800516470,Clamato Tomato Cocktail 64oz,MIXMCHG,8,1.0,47.98,47.98,
 Blaine,1042003,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Cottage Grove,1042051,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Minneapolis,1042052,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,3.0,23.76,71.28,
-Plymouth,1042133,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-St. Louis Park,1042086,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
 Stillwater,1042054,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Woodbury,1041975,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Cottage Grove,1042051,014800582178,ReaLemon 5oz,MIX00005,24,1.0,23.76,23.76,
-Minneapolis,1042052,014800582178,ReaLemon 5oz,MIX00005,24,1.0,23.76,23.76,
-Woodbury,1041975,014800582178,ReaLemon 5oz,MIX00005,24,1.0,23.76,23.76,
 Andover,1041973,016600001040,Roses Grenadine 25oz,mixrg25,12,1.0,70.5,70.5,
-Roseville,1042004,016600001040,Roses Grenadine 25oz,mixrg25,12,1.0,70.5,70.5,
 Blaine,1042003,01667135,Roses Sweetened Lime Juice 12oz,MIXRLJ12,6,1.0,22.4,22.4,
-St. Louis Park,1042086,01667135,Roses Sweetened Lime Juice 12oz,MIXRLJ12,6,1.0,22.4,22.4,
-Woodbury,1041975,01667135,Roses Sweetened Lime Juice 12oz,MIXRLJ12,6,1.0,22.4,22.4,
 Andover,1041973,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
 Blaine,1042003,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Cottage Grove,1042051,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Osseo,1041974,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Plymouth,1042133,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
 Rosemount,1042053,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Roseville,1042004,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-St. Louis Park,1042086,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
 Stillwater,1042054,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
 Bloomington,1042027,023604231076,Twang Lime Beer Salt 1.4oz,mix23107,24,1.0,38.39,38.39,
 Andover,1041973,031200007360,Ocean Spray Orange Juice 32oz,JUIOJ32,12,1.0,42.32,42.32,
 Andover,1041973,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,1.0,36.4,36.4,
 Blaine,1042003,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,1.0,36.4,36.4,
-Cottage Grove,1042051,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,2.0,36.4,72.8,
-St. Louis Park,1042086,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,1.0,36.4,36.4,
-Woodbury,1041975,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,1.0,36.4,36.4,
 Rosemount,1041844,032085296559,NBA Can Cooler,CWS2965,1,2.0,3.5,7.0,
 Andover,1041973,038900008086,Dole Pineapple Juice 46oz,JUIDP46,12,1.0,55.8,55.8,
-St. Louis Park,1042086,041409000062,ReaLime 5oz,MIX00006,24,1.0,23.76,23.76,
 Blaine,1042003,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
 Blaine,1042003,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Cottage Grove,1042051,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Minneapolis,1042052,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Plymouth,1042133,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
 Ramsey,1042056,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
 Rosemount,1042053,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-St. Louis Park,1042086,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
 Stillwater,1042054,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Vadnais Heights,1042057,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Woodbury,1041975,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
 Andover,1041973,076381123454,Jose Cuervo  Margarita Salt 6oz,mix12345,12,1.0,26.73,26.73,
 Bloomington,1042027,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,198.0,
 Andover,1042017,080244009236,Buffalo Trace 750ml,8368204,12,10.0,320.0,3200.0,Allocated
 Blaine,1042018,080244009236,Buffalo Trace 750ml,8368204,12,20.0,320.0,6400.01,Allocated
 Chanhassen,1042019,080244009236,Buffalo Trace 750ml,8368204,12,8.0,320.0,2560.0,Allocated
-Cottage Grove,1042020,080244009236,Buffalo Trace 750ml,8368204,12,7.0,320.0,2240.0,Allocated
-Plymouth,1042021,080244009236,Buffalo Trace 750ml,8368204,12,8.0,320.0,2560.0,Allocated
 Rosemount,1042022,080244009236,Buffalo Trace 750ml,8368204,12,6.0,320.0,1920.0,Allocated
-Roseville,1042023,080244009236,Buffalo Trace 750ml,8368204,12,3.0,320.0,960.0,Allocated
 Stillwater,1042024,080244009236,Buffalo Trace 750ml,8368204,12,3.0,320.0,960.0,Allocated
-Vadnais Heights,1042025,080244009236,Buffalo Trace 750ml,8368204,12,3.0,320.0,960.0,Allocated
-Woodbury,1042026,080244009236,Buffalo Trace 750ml,8368204,12,12.0,320.0,3840.0,Allocated
 Andover,1041973,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
-Osseo,1041974,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
-Woodbury,1041975,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
-Minnetonka,1042048,080686001607,Jim Beam Bourbon 375ml,8363812,24,1.0,185.0,185.0,
-Plymouth,1042133,080686001607,Jim Beam Bourbon 375ml,8363812,24,1.0,185.0,185.0,
-St. Louis Park,1042086,080686001607,Jim Beam Bourbon 375ml,8363812,24,1.0,185.0,185.0,
 Bloomington,1042027,081240049516,Clase Azul Reposado Tequila 750ml,8493304,6,1.0,760.0,760.0,
-Minnetonka,1042048,081240049516,Clase Azul Reposado Tequila 750ml,8493304,6,1.0,760.0,760.0,
 Ramsey,1042056,081240049516,Clase Azul Reposado Tequila 750ml,8493304,6,1.0,760.0,760.0,
-Vadnais Heights,1042057,081240049516,Clase Azul Reposado Tequila 750ml,8493304,6,1.0,760.0,760.0,
 Blaine,1042003,081753837822,Belvedere Vodka Organic 750ml,8581624,6,1.0,144.0,144.0,
-Roseville,1042004,081753837822,Belvedere Vodka Organic 750ml,8581624,6,2.0,144.0,288.0,
-Woodbury,1041975,081753837822,Belvedere Vodka Organic 750ml,8581624,6,1.0,144.0,144.0,
-Minnetonka,1042048,082000742005,Captain Morgan 100 Proof 1.75L,7868329,6,1.0,140.3,140.3,
 Rosemount,1042053,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,153.95,
 Stillwater,1042054,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,153.95,
 Bloomington,1042027,082000766858,Captain Morgan White 1.75L,7868219,6,1.0,98.5,98.5,
-Woodbury,1041975,082000771555,Crown Royal Regal Apple 375ml,6163202,24,1.0,295.95,295.95,
 Andover,1041973,08200802,Smirnoff Vodka 200ml,8572721,48,1.0,110.5,110.5,
-Minneapolis,1042052,08200802,Smirnoff Vodka 200ml,8572721,48,1.0,110.5,110.5,
-Minnetonka,1042048,08256801,Jose Cuervo Gold Tequila 50ml,8468568,120,1.0,153.0,153.0,
 Rosemount,1042053,083664872497,Tullamore Dew Irish Whiskey 1.75L,083664872497,6,1.0,199.8,199.8,
 Bloomington,1042027,083664872541,Monkey Shoulder Scotch 750ml,8063704,6,1.0,132.0,132.0,
-Cottage Grove,1042051,083664872541,Monkey Shoulder Scotch 750ml,8063704,6,1.0,132.0,132.0,
-Minneapolis,1042050,083664872541,Monkey Shoulder Scotch 750ml,8063704,6,2.0,132.0,264.0,Store Request
-Roseville,1042004,083664872541,Monkey Shoulder Scotch 750ml,8063704,6,1.0,132.0,132.0,
-St. Louis Park,1042086,083664872541,Monkey Shoulder Scotch 750ml,8063704,6,1.0,132.0,132.0,
-Osseo,1042073,083664873623,Drambuie 750ml,7159814,12,0.5,332.0,166.0,Store Request
-Minnetonka,1042088,084105307509,Fernet-Branca 750ml,7664704,6,0.5,172.85,86.42,Store Request
 Bloomington,1042027,087000202078,Captain Morgan Private Stock Liter,7868335,12,1.0,287.0,287.0,
 Chanhassen,1042140,087236700362,The Botanist Islay Gin 750ml,7295104,6,1.0,160.0,160.0,
-St. Louis Park,1042086,087236700362,The Botanist Islay Gin 750ml,7295104,6,1.0,160.0,160.0,
 Blaine,1042003,08727707,Captain Morgan Spiced Rum 375ml,7868312,24,1.0,170.0,170.0,
-Minneapolis,1042050,08727707,Captain Morgan Spiced Rum 375ml,7868312,24,2.0,170.0,340.0,Store Request
-Woodbury,1041975,08727707,Captain Morgan Spiced Rum 375ml,7868312,24,1.0,170.0,170.0,
 Blaine,1042003,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
 Bloomington,1042027,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
-Cottage Grove,1042051,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
-Minneapolis,1042052,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
 Andover,1042017,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,4.0,295.0,1180.0,Allocated
 Blaine,1042018,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,10.0,295.0,2950.0,Allocated
 Chanhassen,1042019,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,4.0,295.0,1180.0,Allocated
-Cottage Grove,1042020,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
-Plymouth,1042021,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,7.0,295.0,2065.0,Allocated
 Ramsey,1042083,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,1.0,295.0,295.0,Allocated
 Rosemount,1042022,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,6.0,295.0,1770.0,Allocated
-Roseville,1042023,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,6.0,295.0,1770.0,Allocated
 Stillwater,1042024,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
-Woodbury,1042026,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,2.0,295.0,590.0,Allocated
 Andover,1041973,088004139940,Sazerac Rye 750ml,8360914,6,1.0,120.0,120.0,
 Blaine,1042003,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,
 Chanhassen,1042140,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,
-Minneapolis,1042052,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,
-Osseo,1041974,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,
 Stillwater,1042141,088110011307,Johnnie Walker Black 750ml,8063514,12,1.0,298.0,298.0,Store Request
 Blaine,1042003,088110110406,Tanqueray Gin Liter,7273415,12,1.0,231.0,231.0,
 Blaine,1042003,088352123080,Everclear Liter,8590515,12,1.0,169.5,169.5,
 Bloomington,1042027,088352123080,Everclear Liter,8590515,12,1.0,169.5,169.5,
-Minneapolis,1042052,088352123080,Everclear Liter,8590515,12,1.0,169.5,169.5,
 Andover,1041973,088857003306,Midori Melon Liqueur 750ml,7198714,12,1.0,222.0,222.0,
 Blaine,1042003,089156001123,SBOC Pimento Martini Olives 10oz,CON80112-6,6,1.0,31.28,31.28,
 Andover,1041973,089156001130,SBOC Pimento Stuffed 5oz,con00113,6,1.0,21.6,21.6,
 Blaine,1042003,089156001314,SBOC Dirty Martini Mix 375ml,con00131,12,1.0,37.35,37.35,
-St. Louis Park,1042086,089156001369,SBOC Blue Cheese Stuffed 5oz,CON001369,6,1.0,25.65,25.65,
 Rosemount,1042053,089156801280,SBOC Garlic Olives 5oz,CON801286,6,1.0,25.65,25.65,
-St. Louis Park,1042086,089156810046,SBOC Pickled Asparagus 16oz,con81004-6,6,1.0,46.8,46.8,
-Minnetonka,1042048,089552000522,Chocolat Deluxe Triple Chocolate Liqueur 750ml,7175114,12,1.0,152.0,152.0,
-Minneapolis,1042052,187229127289,Luxardo Maraschino Cherries 12oz,7274050,12,1.0,175.0,175.0,
-Vadnais Heights,1042057,197644697847,Tonka Vodka 50ml,8563008,60,1.0,40.0,40.0,
 Blaine,1042018,400000025209,Don Julio 1942 Anejo Tequila 750ml,8491954,6,2.0,595.0,1190.0,Allocated
-Minneapolis,1042068,400000025209,Don Julio 1942 Anejo Tequila 750ml,8491954,6,1.0,595.0,595.0,Allocated
-Woodbury,1042026,400000025209,Don Julio 1942 Anejo Tequila 750ml,8491954,6,1.0,595.0,595.0,Allocated
-Roseville,1041855,639277877215,Red Party Cups 12 count,PLARBC,24,1.0,29.7,29.7,
 Andover,PO0000004988,660251268705,Azulejos Trophy Antler Head Anejo Tequila 750ml,8499384,2,1.0,300.0,0.0,Allocated
 Blaine,PO0000004986,660251268705,Azulejos Trophy Antler Head Anejo Tequila 750ml,8499384,2,1.0,300.0,0.0,Allocated
-St. Louis Park,PO0000004987,660251268705,Azulejos Trophy Antler Head Anejo Tequila 750ml,8499384,2,1.0,300.0,0.0,Allocated
 Blaine,1042003,674545000605,Don Julio Reposado 375ml,8491942,12,1.0,225.0,225.0,
-Minneapolis,1042052,674545000605,Don Julio Reposado 375ml,8491942,12,1.0,225.0,225.0,
 Blaine,1042003,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,
-Roseville,1042004,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,
-Cottage Grove,1042051,721059707503,Espolon Blanco Tequila 750ml,8440174,12,1.0,255.0,255.0,
-Roseville,1042004,721059707503,Espolon Blanco Tequila 750ml,8440174,12,1.0,255.0,255.0,
-St. Louis Park,1042086,721059707503,Espolon Blanco Tequila 750ml,8440174,12,1.0,255.0,255.0,
 Bloomington,1042027,721059707510,Espolon Reposado Tequila 750ml,8440184,12,1.0,270.0,270.0,
-Minneapolis,1042052,721059707510,Espolon Reposado Tequila 750ml,8440184,12,1.0,270.0,270.0,
-Minneapolis,1042052,721733000944,Patron Silver Tequila 375ml,8497322,12,1.0,185.0,185.0,
-Osseo,1041974,721733000944,Patron Silver Tequila 375ml,8497322,12,1.0,185.0,185.0,
-Roseville,1042004,721733000944,Patron Silver Tequila 375ml,8497322,12,1.0,185.0,185.0,
-Roseville,1042004,787790208945,Loonman Gin 750ml,8330734,6,1.0,111.0,111.0,
-Woodbury,1041975,787790209645,Loon Liquors Old Fashioned 750ml,8331004,6,1.0,106.0,106.0,
 Blaine,1042003,791863140513,Fee Brothers Orange Bitters 5oz,mixfob,12,1.0,105.36,105.36,
-Minneapolis,1041786,810204640885,90+ Cellars Willamette Valley Pinot Gris Lot 237 750ml,2990634,12,1.0,82.0,82.0,Buyer's Select
-Roseville,1041857,810204640885,90+ Cellars Willamette Valley Pinot Gris Lot 237 750ml,2990634,12,2.0,82.0,164.0,Buyer's Select
-St. Louis Park,1041873,810204640885,90+ Cellars Willamette Valley Pinot Gris Lot 237 750ml,2990634,12,1.0,82.0,82.0,Buyer's Select
 Blaine,1041730,810204641103,"90+ Cellars Lot 239 Brunello di Montalcino DOCG, Italy 750ml",2994094,12,1.0,263.5,263.5,Buyer's Select
 Rosemount,1042012,810204641349,Copper & Cask #17 9-Year Cigar Blend Bourbon 750ml,8364214,6,1.0,243.0,243.0,Buyer's Select
-St. Louis Park,1042013,810204641349,Copper & Cask #17 9-Year Cigar Blend Bourbon 750ml,8364214,6,1.0,243.0,243.0,Buyer's Select
 Andover,1042006,810204641394,Copper & Cask #18 9 Year Double Oak Bourbon 750ml,8364224,6,1.0,243.0,243.0,Buyer's Select
 Rosemount,1042012,810204641394,Copper & Cask #18 9 Year Double Oak Bourbon 750ml,8364224,6,1.0,243.0,243.0,Buyer's Select
 Bloomington,1041749,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
 Chanhassen,1041762,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
-Plymouth,1041816,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
-St. Louis Park,1041873,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,3.0,79.37,238.11,Buyer's Select
-Vadnais Heights,1041901,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
-Woodbury,1041910,810879020104,90+ Cellars Big Red Blend Lot 113 750ml,2990114,12,1.0,79.37,79.37,Buyer's Select
 Blaine,1041730,810879020135,Ironside Cabernet 750ml,2990264,12,15.0,72.0,1080.0,Buyer's Select
-Plymouth,1041816,810879020135,Ironside Cabernet 750ml,2990264,12,2.0,72.0,144.0,Buyer's Select
-Roseville,1041857,810879020135,Ironside Cabernet 750ml,2990264,12,3.0,72.0,216.0,Buyer's Select
 Stillwater,1041889,810879020135,Ironside Cabernet 750ml,2990264,12,1.0,72.0,72.0,Buyer's Select
-Woodbury,1041910,810879020135,Ironside Cabernet 750ml,2990264,12,5.0,72.0,360.0,Buyer's Select
 Rosemount,1041846,810879020203,90+ Cellars New Zealand Sauv Blanc 1.5L,2992406,6,1.0,78.0,78.0,Buyer's Select
-St. Louis Park,1041873,810879020203,90+ Cellars New Zealand Sauv Blanc 1.5L,2992406,6,1.0,78.0,78.0,Buyer's Select
-Vadnais Heights,1041901,810879020203,90+ Cellars New Zealand Sauv Blanc 1.5L,2992406,6,2.0,78.0,156.0,Buyer's Select
 Andover,1041718,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,1.0,79.37,79.37,Buyer's Select
 Bloomington,1041749,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,1.0,79.37,79.37,Buyer's Select
 Chanhassen,1041762,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,5.0,79.37,396.85,Buyer's Select
-Osseo,1041807,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,3.0,79.37,238.11,Buyer's Select
 Rosemount,1041846,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,3.0,79.37,238.11,Buyer's Select
-St. Louis Park,1041873,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,2.0,79.37,158.74,Buyer's Select
-Woodbury,1041910,810879020302,90+ Cellars Chardonnay 750ml,2991804,12,2.0,79.37,158.74,Buyer's Select
 Chanhassen,1041762,810879020340,"90+ Cellars Lot 132 Reserve Rose, Provence 750ml",2993334,12,1.0,117.0,117.0,Buyer's Select
-Plymouth,1041816,810879020340,"90+ Cellars Lot 132 Reserve Rose, Provence 750ml",2993334,12,1.0,117.0,117.0,Buyer's Select
-Woodbury,1041910,810879020340,"90+ Cellars Lot 132 Reserve Rose, Provence 750ml",2993334,12,3.0,117.0,351.0,Buyer's Select
 Andover,1041718,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
 Blaine,1041730,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,2.0,79.5,159.0,Buyer's Select
 Chanhassen,1041762,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
-Cottage Grove,1041774,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
-Minneapolis,1041786,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
-Plymouth,1041816,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,3.0,79.5,238.5,Buyer's Select
-Roseville,1041857,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,5.0,79.5,397.5,Buyer's Select
-St. Louis Park,1041873,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,3.0,79.5,238.5,Buyer's Select
 Stillwater,1041889,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
-Woodbury,1041910,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
 Blaine,1041730,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
 Bloomington,1041749,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
 Rosemount,1041846,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
-Roseville,1041857,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,3.0,106.0,318.0,Buyer's Select
 Stillwater,1041889,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
-Woodbury,1041910,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,2.0,106.0,212.0,Buyer's Select
-Cottage Grove,1041774,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,1.0,65.16,65.16,Buyer's Select
-Minneapolis,1041786,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,2.0,65.16,130.32,Buyer's Select
-Minnetonka,1041799,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,1.0,65.16,65.16,Buyer's Select
-Osseo,1041807,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,1.0,65.16,65.16,Buyer's Select
-Plymouth,1041816,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,4.0,65.16,260.64,Buyer's Select
-St. Louis Park,1041873,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,7.0,65.16,456.12,Buyer's Select
-Woodbury,1041910,810879020647,90+ Cellars DOC Prosecco Lot 50 (3 pk) 187ml,2991721,8,4.0,65.16,260.64,Buyer's Select
 Blaine,1041730,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,2.0,85.32,170.64,Buyer's Select
 Chanhassen,1041762,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,2.0,85.32,170.64,Buyer's Select
-Cottage Grove,1041774,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,2.0,85.32,170.64,Buyer's Select
-Minneapolis,1041786,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,4.0,85.32,341.28,Buyer's Select
 Ramsey,1041828,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,1.0,85.32,85.32,Buyer's Select
-Roseville,1041857,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,1.0,85.32,85.32,Buyer's Select
-St. Louis Park,1041873,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,1.0,85.32,85.32,Buyer's Select
-Woodbury,1041910,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,1.0,85.32,85.32,Buyer's Select
 Andover,1041718,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,3.0,112.0,336.0,Buyer's Select
 Blaine,1041730,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,6.0,112.0,672.0,Buyer's Select
 Chanhassen,1041762,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,7.0,112.0,784.0,Buyer's Select
-Minneapolis,1041786,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,1.0,112.0,112.0,Buyer's Select
-Minnetonka,1041799,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,2.0,112.0,224.0,Buyer's Select
-Osseo,1041807,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,1.0,112.0,112.0,Buyer's Select
-Plymouth,1041816,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,2.0,112.0,224.0,Buyer's Select
 Rosemount,1041846,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,3.0,112.0,336.0,Buyer's Select
-Roseville,1041857,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,6.0,112.0,672.0,Buyer's Select
-St. Louis Park,1041873,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,6.0,112.0,672.0,Buyer's Select
 Stillwater,1041889,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,2.0,112.0,224.0,Buyer's Select
-Woodbury,1041910,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,6.0,112.0,672.0,Buyer's Select
 Andover,1041718,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,5.0,101.84,509.2,Buyer's Select
 Blaine,1041730,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,4.0,101.84,407.36,Buyer's Select
 Chanhassen,1041762,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,1.0,101.84,101.84,Buyer's Select
-Plymouth,1041816,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,1.0,101.84,101.84,Buyer's Select
-Roseville,1041857,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,2.0,101.84,203.68,Buyer's Select
-St. Louis Park,1041873,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,6.0,101.84,611.04,Buyer's Select
 Stillwater,1041889,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,2.0,101.84,203.68,Buyer's Select
-Woodbury,1041910,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,1.0,101.84,101.84,Buyer's Select
 Blaine,1041730,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,3.0,91.84,275.52,Buyer's Select
 Chanhassen,1041762,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,3.0,91.84,275.52,Buyer's Select
-Minnetonka,1041799,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,1.0,91.84,91.84,Buyer's Select
-Plymouth,1041816,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,1.0,91.84,91.84,Buyer's Select
-Roseville,1041857,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,2.0,91.84,183.68,Buyer's Select
 Stillwater,1041889,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,2.0,91.84,183.68,Buyer's Select
-Vadnais Heights,1041901,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,2.0,91.84,183.68,Buyer's Select
 Blaine,1041730,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,3.0,78.0,234.0,Buyer's Select
-Cottage Grove,1041774,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
-Minneapolis,1041786,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
-Plymouth,1041816,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
 Rosemount,1041846,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
-Roseville,1041857,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
 Stillwater,1041889,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
 Blaine,1042007,810879021361,Steel 43 Vodka 1.75L,8574409,6,7.0,103.0,721.0,Buyer's Select
 Chanhassen,1042008,810879021361,Steel 43 Vodka 1.75L,8574409,6,2.0,103.0,206.0,Buyer's Select
-Minneapolis,1042118,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Minnetonka,1042010,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Osseo,1042015,810879021361,Steel 43 Vodka 1.75L,8574409,6,3.0,103.0,309.0,Buyer's Select
 Ramsey,1042016,810879021361,Steel 43 Vodka 1.75L,8574409,6,3.0,103.0,309.0,Buyer's Select
 Rosemount,1042012,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Roseville,1042119,810879021361,Steel 43 Vodka 1.75L,8574409,6,2.0,103.0,206.0,Buyer's Select
-St. Louis Park,1042013,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
 Stillwater,1042120,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Vadnais Heights,1042121,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Woodbury,1042014,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
 Andover,1042006,810879021378,Steel 43 Vodka 750ml,8574404,12,1.0,100.0,100.0,Buyer's Select
 Blaine,1042007,810879021378,Steel 43 Vodka 750ml,8574404,12,3.0,100.0,300.0,Buyer's Select
 Chanhassen,1042008,810879021378,Steel 43 Vodka 750ml,8574404,12,2.0,100.0,200.0,Buyer's Select
-Cottage Grove,1042009,810879021378,Steel 43 Vodka 750ml,8574404,12,1.0,100.0,100.0,Buyer's Select
-Minneapolis,1042118,810879021378,Steel 43 Vodka 750ml,8574404,12,3.0,100.0,300.0,Buyer's Select
-St. Louis Park,1042013,810879021378,Steel 43 Vodka 750ml,8574404,12,2.0,100.0,200.0,Buyer's Select
-Woodbury,1042014,810879021378,Steel 43 Vodka 750ml,8574404,12,1.0,100.0,100.0,Buyer's Select
 Andover,1042006,810879021385,Steel 43 Vodka 50ml,8574408,120,1.0,85.0,85.0,Buyer's Select
 Blaine,1042007,810879021385,Steel 43 Vodka 50ml,8574408,120,1.0,85.0,85.0,Buyer's Select
 Ramsey,1042016,810879021385,Steel 43 Vodka 50ml,8574408,120,1.0,85.0,85.0,Buyer's Select
-St. Louis Park,1042013,810879021385,Steel 43 Vodka 50ml,8574408,120,2.0,85.0,169.99,Buyer's Select
-Woodbury,1042014,810879021385,Steel 43 Vodka 50ml,8574408,120,1.0,85.0,85.0,Buyer's Select
 Blaine,1041730,810879021422,90+ Cellars Muscadet Sevre et Maine Sur Lie,2990344,12,1.0,90.0,90.0,Buyer's Select
-Plymouth,1041816,810879021422,90+ Cellars Muscadet Sevre et Maine Sur Lie,2990344,12,1.0,90.0,90.0,Buyer's Select
-Roseville,1041857,810879021422,90+ Cellars Muscadet Sevre et Maine Sur Lie,2990344,12,1.0,90.0,90.0,Buyer's Select
 Andover,1041718,810879021477,90+ Cellars Lambrusco 750ml,2990144,12,2.0,77.84,155.68,Buyer's Select
 Blaine,1041730,810879021477,90+ Cellars Lambrusco 750ml,2990144,12,2.0,77.84,155.68,Buyer's Select
-Minneapolis,1041786,810879021477,90+ Cellars Lambrusco 750ml,2990144,12,1.0,77.84,77.84,Buyer's Select
-Roseville,1041857,810879021477,90+ Cellars Lambrusco 750ml,2990144,12,8.0,77.84,622.72,Buyer's Select
 Chanhassen,1041762,810879021514,90+ Cellars Albarino Lot 174 750ml,2990394,12,1.0,126.0,126.0,Buyer's Select
-Roseville,1041857,810879021514,90+ Cellars Albarino Lot 174 750ml,2990394,12,4.0,126.0,504.0,Buyer's Select
 Blaine,1041730,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,2.0,79.37,158.74,Buyer's Select
 Chanhassen,1041762,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,5.0,79.37,396.85,Buyer's Select
-Cottage Grove,1041774,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,1.0,79.37,79.37,Buyer's Select
-Minneapolis,1041786,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,2.0,79.37,158.74,Buyer's Select
 Ramsey,1041828,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,1.0,79.37,79.37,Buyer's Select
-Vadnais Heights,1041901,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,3.0,79.37,238.11,Buyer's Select
 Blaine,1042007,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-Cottage Grove,1042009,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-Minneapolis,1042118,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-Plymouth,1042011,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-Roseville,1042119,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-St. Louis Park,1042013,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,3.0,113.0,339.0,Buyer's Select
-Vadnais Heights,1042121,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,2.0,113.0,226.0,Buyer's Select
 Andover,1042006,810879021873,Wheel Horse Bourbon 750ml,8350904,6,1.0,113.0,113.0,Buyer's Select
-Cottage Grove,1042009,810879021873,Wheel Horse Bourbon 750ml,8350904,6,1.0,113.0,113.0,Buyer's Select
-Plymouth,1042011,810879021873,Wheel Horse Bourbon 750ml,8350904,6,1.0,113.0,113.0,Buyer's Select
 Ramsey,1042016,810879021873,Wheel Horse Bourbon 750ml,8350904,6,1.0,113.0,113.0,Buyer's Select
 Rosemount,1042012,810879021873,Wheel Horse Bourbon 750ml,8350904,6,2.0,113.0,226.0,Buyer's Select
-Roseville,1042119,810879021873,Wheel Horse Bourbon 750ml,8350904,6,3.0,113.0,339.0,Buyer's Select
 Andover,1041718,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,1.0,78.0,78.0,Buyer's Select
 Blaine,1041730,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,1.0,78.0,78.0,Buyer's Select
 Chanhassen,1041762,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,3.0,78.0,234.0,Buyer's Select
-Vadnais Heights,1041901,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,2.0,78.0,156.0,Buyer's Select
-Woodbury,1041910,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,2.0,78.0,156.0,Buyer's Select
 Blaine,1042007,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,4.0,163.0,652.0,Buyer's Select
 Chanhassen,1042008,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,2.0,163.0,326.0,Buyer's Select
-Cottage Grove,1042009,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,4.0,163.0,652.0,Buyer's Select
-Minneapolis,1042118,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,3.0,163.0,489.0,Buyer's Select
 Ramsey,1042016,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,2.0,163.0,326.0,Buyer's Select
 Rosemount,1042012,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,3.0,163.0,489.0,Buyer's Select
-Roseville,1042119,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,2.0,163.0,326.0,Buyer's Select
-St. Louis Park,1042013,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,1.0,163.0,163.0,Buyer's Select
 Stillwater,1042120,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,1.0,163.0,163.0,Buyer's Select
 Andover,1042006,810879022085,Buddy's American Vodka 1.75L,8574449,6,3.0,78.0,234.0,Buyer's Select
 Blaine,1042007,810879022085,Buddy's American Vodka 1.75L,8574449,6,5.0,78.0,390.0,Buyer's Select
 Chanhassen,1042008,810879022085,Buddy's American Vodka 1.75L,8574449,6,1.0,78.0,78.0,Buyer's Select
-Cottage Grove,1042009,810879022085,Buddy's American Vodka 1.75L,8574449,6,4.0,78.0,312.0,Buyer's Select
-Minnetonka,1042010,810879022085,Buddy's American Vodka 1.75L,8574449,6,1.0,78.0,78.0,Buyer's Select
-Plymouth,1042011,810879022085,Buddy's American Vodka 1.75L,8574449,6,2.0,78.0,156.0,Buyer's Select
 Rosemount,1042012,810879022085,Buddy's American Vodka 1.75L,8574449,6,3.0,78.0,234.0,Buyer's Select
-St. Louis Park,1042013,810879022085,Buddy's American Vodka 1.75L,8574449,6,4.0,78.0,312.0,Buyer's Select
-Woodbury,1042014,810879022085,Buddy's American Vodka 1.75L,8574449,6,2.0,78.0,156.0,Buyer's Select
 Andover,1041718,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,6.0,64.0,384.0,Buyer's Select
 Blaine,1041730,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,2.0,64.0,128.0,Buyer's Select
 Chanhassen,1041762,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,2.0,64.0,128.0,Buyer's Select
-Minnetonka,1041799,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,3.0,64.0,192.0,Buyer's Select
-Osseo,1041807,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,1.0,64.0,64.0,Buyer's Select
-Plymouth,1041816,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,1.0,64.0,64.0,Buyer's Select
 Rosemount,1041846,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,3.0,64.0,192.0,Buyer's Select
-Roseville,1041857,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,1.0,64.0,64.0,Buyer's Select
-St. Louis Park,1041873,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,7.0,64.0,448.0,Buyer's Select
-Vadnais Heights,1041901,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,2.0,64.0,128.0,Buyer's Select
 Andover,1042006,810879022351,Buddy's American Vodka Liter,8574475,12,2.0,85.0,170.0,Buyer's Select
-Osseo,1042015,810879022351,Buddy's American Vodka Liter,8574475,12,1.0,85.0,85.0,Buyer's Select
 Ramsey,1042016,810879022351,Buddy's American Vodka Liter,8574475,12,1.0,85.0,85.0,Buyer's Select
-Woodbury,1042014,810879022351,Buddy's American Vodka Liter,8574475,12,1.0,85.0,85.0,Buyer's Select
 Blaine,1042007,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,2.0,102.0,204.0,Buyer's Select
 Bloomington,1042189,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
 Chanhassen,1042008,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
-Cottage Grove,1042009,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
-Minneapolis,1042118,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
-Osseo,1042015,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
-Roseville,1042119,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,1.0,102.0,102.0,Buyer's Select
 Stillwater,1042120,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,2.0,102.0,204.0,Buyer's Select
-Woodbury,1042014,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,7.0,102.0,714.0,Buyer's Select
 Andover,1041718,810879023655,90+ Cellars Prosecco Rose (3pk) 187ml,2991731,8,1.0,71.18,71.18,Buyer's Select
-Osseo,1041807,810879023655,90+ Cellars Prosecco Rose (3pk) 187ml,2991731,8,1.0,71.18,71.18,Buyer's Select
-Roseville,1041857,810879023655,90+ Cellars Prosecco Rose (3pk) 187ml,2991731,8,1.0,71.18,71.18,Buyer's Select
 Blaine,1042007,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
-Cottage Grove,1042009,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
 Rosemount,1042012,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
-St. Louis Park,1042013,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
-Woodbury,1042014,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
 Rosemount,1041846,810879024898,"90+ Cellars 2022 Lot 215 Orange, Abruzzo, Italy 750ml",2994014,12,1.0,102.0,102.0,Buyer's Select
-Roseville,1041857,810879024898,"90+ Cellars 2022 Lot 215 Orange, Abruzzo, Italy 750ml",2994014,12,2.0,102.0,204.0,Buyer's Select
-St. Louis Park,1041873,810879024898,"90+ Cellars 2022 Lot 215 Orange, Abruzzo, Italy 750ml",2994014,12,2.0,102.0,204.0,Buyer's Select
-Woodbury,1041910,810879024898,"90+ Cellars 2022 Lot 215 Orange, Abruzzo, Italy 750ml",2994014,12,1.0,102.0,102.0,Buyer's Select
 Andover,1041718,810879024911,Ironside Chardonnay 750ml,2991854,12,1.0,71.84,71.84,Buyer's Select
 Stillwater,1041889,810879024911,Ironside Chardonnay 750ml,2991854,12,1.0,71.84,71.84,Buyer's Select
-Woodbury,1041910,810879024911,Ironside Chardonnay 750ml,2991854,12,1.0,71.84,71.84,Buyer's Select
 Blaine,1041730,810879025734,90+ Cellars 2022 Lot 217 Chablis 750ml,2994024,12,1.0,192.0,192.0,Buyer's Select
 Chanhassen,1041762,810879025734,90+ Cellars 2022 Lot 217 Chablis 750ml,2994024,12,1.0,192.0,192.0,Buyer's Select
-St. Louis Park,1041873,810879025734,90+ Cellars 2022 Lot 217 Chablis 750ml,2994024,12,2.0,192.0,384.0,Buyer's Select
-St. Louis Park,1041873,810879026250,90+ Cellars Lot 219 Picpoul de Pinet 750ml,2990464,12,1.0,112.0,112.0,Buyer's Select
 Stillwater,1042120,810879027141,Zarpado Anejo 750ml,8498744,6,1.0,136.0,136.0,Buyer's Select
-Vadnais Heights,1042121,810879027141,Zarpado Anejo 750ml,8498744,6,1.0,136.0,136.0,Buyer's Select
-Woodbury,1042014,810879027141,Zarpado Anejo 750ml,8498744,6,1.0,136.0,136.0,Buyer's Select
 Andover,1042006,810879027165,Flyer Vodka 1.75L,8574469,6,6.0,65.0,390.0,Buyer's Select
 Blaine,1042007,810879027165,Flyer Vodka 1.75L,8574469,6,4.0,65.0,260.0,Buyer's Select
 Chanhassen,1042008,810879027165,Flyer Vodka 1.75L,8574469,6,2.0,65.0,130.0,Buyer's Select
-Minneapolis,1042118,810879027165,Flyer Vodka 1.75L,8574469,6,2.0,65.0,130.0,Buyer's Select
-Plymouth,1042011,810879027165,Flyer Vodka 1.75L,8574469,6,2.0,65.0,130.0,Buyer's Select
 Ramsey,1042016,810879027165,Flyer Vodka 1.75L,8574469,6,5.0,65.0,325.0,Buyer's Select
 Rosemount,1042012,810879027165,Flyer Vodka 1.75L,8574469,6,4.0,65.0,260.0,Buyer's Select
-Roseville,1042119,810879027165,Flyer Vodka 1.75L,8574469,6,1.0,65.0,65.0,Buyer's Select
 Stillwater,1042120,810879027165,Flyer Vodka 1.75L,8574469,6,1.0,65.0,65.0,Buyer's Select
-Vadnais Heights,1042121,810879027165,Flyer Vodka 1.75L,8574469,6,5.0,65.0,325.0,Buyer's Select
-Woodbury,1042014,810879027165,Flyer Vodka 1.75L,8574469,6,3.0,65.0,195.0,Buyer's Select
-Roseville,1042119,810879027172,Flyer Vodka Liter,8574465,12,1.0,70.0,70.0,Buyer's Select
-Vadnais Heights,1042121,810879027172,Flyer Vodka Liter,8574465,12,1.0,70.0,70.0,Buyer's Select
-Woodbury,1042014,810879027172,Flyer Vodka Liter,8574465,12,1.0,70.0,70.0,Buyer's Select
 Chanhassen,1041762,810879027851,90+ Cellars Cremant d'Alsace Lot 228 750ml,2991754,12,2.0,139.5,279.0,Buyer's Select
-Roseville,1041857,810879027851,90+ Cellars Cremant d'Alsace Lot 228 750ml,2991754,12,3.0,139.5,418.5,Buyer's Select
-St. Louis Park,1041873,810879027851,90+ Cellars Cremant d'Alsace Lot 228 750ml,2991754,12,2.0,139.5,279.0,Buyer's Select
-Vadnais Heights,1041901,810879027851,90+ Cellars Cremant d'Alsace Lot 228 750ml,2991754,12,1.0,139.5,139.5,Buyer's Select
-Minnetonka,1041799,810879027974,90+ Lot 230 Non-Alcoholic Sparkling Brut 750ml,2993344,12,1.0,89.0,89.0,Buyer's Select
 Blaine,1042007,810879028353,Gunner Vodka 1.75L,8574579,6,2.0,63.0,126.0,Buyer's Select
-Cottage Grove,1042009,810879028353,Gunner Vodka 1.75L,8574579,6,1.0,63.0,63.0,Buyer's Select
-Vadnais Heights,1042121,810879028353,Gunner Vodka 1.75L,8574579,6,1.0,63.0,63.0,Buyer's Select
-Woodbury,1042014,810879028353,Gunner Vodka 1.75L,8574579,6,1.0,63.0,63.0,Buyer's Select
-Minneapolis,1042118,810879028360,Gunner Vodka Liter,8574575,12,1.0,72.0,72.0,Buyer's Select
-Roseville,1041857,810879028605,90+ Lot 231 Napa Valley Chardonnay 750ml,2990534,12,1.0,104.0,104.0,Buyer's Select
 Ramsey,1042016,810879029183,Gunner Bourbon Liter,8350945,12,1.0,137.0,137.0,Buyer's Select
-Woodbury,1042014,810879029183,Gunner Bourbon Liter,8350945,12,1.0,137.0,137.0,Buyer's Select
-Cottage Grove,1042051,850015640124,Teremana Tequila Anejo 750ml,8497424,6,1.0,183.95,183.95,
-Vadnais Heights,1042057,850024202580,Don Cosme Tequila Reposado 750ml,8499914,6,1.0,150.55,150.55,
 Andover,1041973,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
 Blaine,1042003,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
 Bloomington,1042027,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
 Chanhassen,1042140,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-Cottage Grove,1042051,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
 Rosemount,1042053,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-Roseville,1042004,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-St. Louis Park,1042086,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-Vadnais Heights,1042057,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-Woodbury,1041975,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
 Blaine,1042003,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
 Chanhassen,1042140,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
-Roseville,1042004,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
-St. Louis Park,1042086,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
-Woodbury,1041975,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
 Andover,1041973,852546003096,Tonka Vodka 1.75L,8563009,6,4.0,90.0,360.0,
 Blaine,1042003,852546003096,Tonka Vodka 1.75L,8563009,6,5.0,90.0,450.0,
 Chanhassen,1042140,852546003096,Tonka Vodka 1.75L,8563009,6,5.0,90.0,450.0,
-Plymouth,1042133,852546003096,Tonka Vodka 1.75L,8563009,6,4.0,90.0,360.0,
 Rosemount,1042053,852546003096,Tonka Vodka 1.75L,8563009,6,1.0,90.0,90.0,
-Roseville,1042004,852546003096,Tonka Vodka 1.75L,8563009,6,1.0,90.0,90.0,
-St. Louis Park,1042086,852546003096,Tonka Vodka 1.75L,8563009,6,5.0,90.0,450.0,
-Vadnais Heights,1042177,852546003096,Tonka Vodka 1.75L,8563009,6,1.0,0.0,0.0,Free Goods
-Woodbury,1042178,852546003096,Tonka Vodka 1.75L,8563009,6,2.0,0.0,0.0,Free Goods
-Plymouth,1042133,855400005038,Jackson Morgan Salted Caramel Cream 750ml,7177114,6,1.0,111.0,111.0,
 Bloomington,1042027,855400005151,Jackson Morgan Orange Cream 50ml,7177198,60,1.0,115.0,115.0,
 Andover,1041973,855439000738,Rokz Bloody Mary Salt 4oz,7204,6,1.0,22.75,22.75,
 Andover,1041973,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
 Blaine,1042003,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
-Cottage Grove,1042051,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
-Woodbury,1041975,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
 Andover,1041973,859579004014,Spooky Horseradish Bloody Mary 32oz,900401,12,1.0,53.0,53.0,
-Cottage Grove,1042051,859579004434,Spooky Dill Pickle Bloody Mix 32oz,900421,12,1.0,53.0,53.0,
-Woodbury,1041975,859579004458,Spooky Old Fashioned 32oz,900445,12,1.0,53.0,53.0,
 Andover,1041718,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,1.0,77.84,77.84,Buyer's Select
 Blaine,1041730,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
 Chanhassen,1041762,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,4.0,77.84,311.36,Buyer's Select
-Cottage Grove,1041774,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
-Minnetonka,1041799,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,1.0,77.84,77.84,Buyer's Select
-Plymouth,1041816,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,2.0,77.84,155.68,Buyer's Select
 Rosemount,1041846,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
-Roseville,1041857,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,2.0,77.84,155.68,Buyer's Select
-St. Louis Park,1041873,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
-Vadnais Heights,1041901,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,1.0,77.84,77.84,Buyer's Select
-Woodbury,1041910,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
 Andover,1041718,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,6.0,78.0,468.0,Buyer's Select
-Minneapolis,1041786,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,2.0,78.0,156.0,Buyer's Select
-Osseo,1041807,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,2.0,78.0,156.0,Buyer's Select
 Ramsey,1041828,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,1.0,78.0,78.0,Buyer's Select
 Rosemount,1041846,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,1.0,78.0,78.0,Buyer's Select
-Roseville,1041857,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,5.0,78.0,390.0,Buyer's Select
-St. Louis Park,1041873,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,4.0,78.0,312.0,Buyer's Select
-Woodbury,1041910,894655001099,90+ Cellars Pinot Noir California 750ml,2990614,12,6.0,78.0,468.0,Buyer's Select
 Andover,1041718,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,1.0,77.84,77.84,Buyer's Select
 Blaine,1041730,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,3.0,77.84,233.52,Buyer's Select
-Cottage Grove,1041774,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,1.0,77.84,77.84,Buyer's Select
-Roseville,1041857,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,2.0,77.84,155.68,Buyer's Select
-Vadnais Heights,1041901,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,1.0,77.84,77.84,Buyer's Select
-Woodbury,1041910,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,1.0,77.84,77.84,Buyer's Select
 Blaine,1041730,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
 Bloomington,1041749,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
-Plymouth,1041816,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
 Ramsey,1041828,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
 Stillwater,1041889,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
 Andover,1041718,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
 Blaine,1041730,894655001396,90+ Cellars French Fusion 750ml,2990134,12,2.0,79.37,158.74,Buyer's Select
 Chanhassen,1041762,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
-Cottage Grove,1041774,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
-Plymouth,1041816,894655001396,90+ Cellars French Fusion 750ml,2990134,12,3.0,79.37,238.11,Buyer's Select
 Ramsey,1041828,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,894655001396,90+ Cellars French Fusion 750ml,2990134,12,3.0,79.37,238.11,Buyer's Select
-St. Louis Park,1041873,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
 Stillwater,1041889,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
-Vadnais Heights,1041901,894655001396,90+ Cellars French Fusion 750ml,2990134,12,2.0,79.37,158.74,Buyer's Select
-Woodbury,1041910,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
 Andover,1041718,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,1.0,79.37,79.37,Buyer's Select
 Blaine,1041730,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,3.0,79.37,238.11,Buyer's Select
 Bloomington,1041749,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,1.0,79.37,79.37,Buyer's Select
 Chanhassen,1041762,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,4.0,79.37,317.48,Buyer's Select
-Cottage Grove,1041774,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,2.0,79.37,158.74,Buyer's Select
-Minneapolis,1041786,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,1.0,79.37,79.37,Buyer's Select
 Rosemount,1041846,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,1.0,79.37,79.37,Buyer's Select
-St. Louis Park,1041873,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,3.0,79.37,238.11,Buyer's Select
-Woodbury,1041910,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,2.0,79.37,158.74,Buyer's Select
 Blaine,1041730,894655001440,90+ Cellars 2019 Lot 26 Barolo 750ml,2994004,12,1.0,213.5,213.5,Buyer's Select
 Chanhassen,1041762,894655001440,90+ Cellars 2019 Lot 26 Barolo 750ml,2994004,12,1.0,213.5,213.5,Buyer's Select
-Roseville,1041857,894655001440,90+ Cellars 2019 Lot 26 Barolo 750ml,2994004,12,2.0,213.5,427.0,Buyer's Select
-St. Louis Park,1041873,894655001440,90+ Cellars 2019 Lot 26 Barolo 750ml,2994004,12,2.0,213.5,427.0,Buyer's Select
 Chanhassen,1041762,894655001457,90+ Cellars 2021 Lot 27 Barbera d'Alba 750ml,2990354,12,1.0,117.5,117.5,Buyer's Select
-Minnetonka,1041799,894655001457,90+ Cellars 2021 Lot 27 Barbera d'Alba 750ml,2990354,12,1.0,117.5,117.5,Buyer's Select
-Plymouth,1041816,894655001457,90+ Cellars 2021 Lot 27 Barbera d'Alba 750ml,2990354,12,1.0,117.5,117.5,Buyer's Select
-Roseville,1041857,894655001457,90+ Cellars 2021 Lot 27 Barbera d'Alba 750ml,2990354,12,1.0,117.5,117.5,Buyer's Select
-Woodbury,1041910,894655001457,90+ Cellars 2021 Lot 27 Barbera d'Alba 750ml,2990354,12,1.0,117.5,117.5,Buyer's Select
-Roseville,1041857,894655001488,90+ Cellars Lot 162 Cotes Du Rhone 750ml,2990574,12,1.0,79.5,79.5,Buyer's Select
-St. Louis Park,1041873,894655001488,90+ Cellars Lot 162 Cotes Du Rhone 750ml,2990574,12,1.0,79.5,79.5,Buyer's Select
 Stillwater,1041889,894655001488,90+ Cellars Lot 162 Cotes Du Rhone 750ml,2990574,12,1.0,79.5,79.5,Buyer's Select
 Andover,1041718,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
 Blaine,1041730,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
-Cottage Grove,1041774,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
-Minneapolis,1041786,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
-Plymouth,1041816,894655001518,90+ Cellars Rose 750ml,2993304,12,5.0,79.37,396.85,Buyer's Select
 Stillwater,1041889,894655001518,90+ Cellars Rose 750ml,2993304,12,2.0,79.37,158.74,Buyer's Select
-Vadnais Heights,1041901,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
 Andover,1041718,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,5.0,78.0,390.0,Buyer's Select
 Blaine,1041730,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,9.0,78.0,702.0,Buyer's Select
-Minneapolis,1041786,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,5.0,78.0,390.0,Buyer's Select
-Osseo,1041807,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,2.0,78.0,156.0,Buyer's Select
-Plymouth,1041816,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,1.0,78.0,78.0,Buyer's Select
-Woodbury,1041910,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,5.0,78.0,390.0,Buyer's Select
 Blaine,1041730,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,2.0,81.32,162.64,Buyer's Select
 Chanhassen,1041762,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,6.0,81.32,487.92,Buyer's Select
 Rosemount,1041846,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,2.0,81.32,162.64,Buyer's Select
-Roseville,1041857,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,2.0,81.32,162.64,Buyer's Select
-St. Louis Park,1041873,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,3.0,81.32,243.96,Buyer's Select
 Stillwater,1041889,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,1.0,81.32,81.32,Buyer's Select
 Andover,1041718,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,8.0,81.32,650.56,Buyer's Select
 Blaine,1041730,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,17.0,81.32,1382.45,Buyer's Select
 Bloomington,1041749,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,1.0,81.32,81.32,Buyer's Select
-Cottage Grove,1041774,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,2.0,81.32,162.64,Buyer's Select
-Osseo,1041807,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,1.0,81.32,81.32,Buyer's Select
-Plymouth,1041816,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,6.0,81.32,487.92,Buyer's Select
 Ramsey,1041828,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,6.0,81.32,487.92,Buyer's Select
 Rosemount,1041846,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,5.0,81.32,406.6,Buyer's Select
-Roseville,1041857,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,14.0,81.32,1138.49,Buyer's Select
-St. Louis Park,1041873,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,12.0,81.32,975.84,Buyer's Select
 Stillwater,1041889,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,1.0,81.32,81.32,Buyer's Select
-Vadnais Heights,1041901,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,19.0,81.32,1545.09,Buyer's Select
-Woodbury,1041910,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,8.0,81.32,650.56,Buyer's Select
 Andover,1041718,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
 Chanhassen,1041762,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
-Cottage Grove,1041774,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,3.0,79.37,238.11,Buyer's Select
-Osseo,1041807,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,5.0,79.37,396.85,Buyer's Select
-Plymouth,1041816,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
 Ramsey,1041828,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
-Roseville,1041857,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,3.0,79.37,238.11,Buyer's Select
-St. Louis Park,1041873,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,11.0,79.37,873.07,Buyer's Select
 Stillwater,1041889,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
-Vadnais Heights,1041901,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,3.0,79.37,238.11,Buyer's Select
-Woodbury,1041910,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,2.0,79.37,158.74,Buyer's Select
 Chanhassen,1041762,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,2.0,78.0,156.0,Buyer's Select
-Osseo,1041807,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,1.0,78.0,78.0,Buyer's Select
 Ramsey,1041828,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,1.0,78.0,78.0,Buyer's Select
-Roseville,1041857,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,1.0,78.0,78.0,Buyer's Select
-St. Louis Park,1041873,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,2.0,78.0,156.0,Buyer's Select
 Stillwater,1041889,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,2.0,78.0,156.0,Buyer's Select
-Woodbury,1041910,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,2.0,78.0,156.0,Buyer's Select
 Andover,1041718,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,6.0,78.0,468.0,Buyer's Select
 Blaine,1041730,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,5.0,78.0,390.0,Buyer's Select
 Chanhassen,1041762,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,1.0,78.0,78.0,Buyer's Select
-Minneapolis,1041786,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,1.0,78.0,78.0,Buyer's Select
-Plymouth,1041816,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,1.0,78.0,78.0,Buyer's Select
 Rosemount,1041846,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,1.0,78.0,78.0,Buyer's Select
-Roseville,1041857,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,8.0,78.0,624.0,Buyer's Select
-Woodbury,1041910,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,2.0,78.0,156.0,Buyer's Select
 Andover,1041718,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,3.0,123.37,370.11,Buyer's Select
 Blaine,1041730,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,3.0,123.37,370.11,Buyer's Select
 Chanhassen,1041762,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,4.0,123.37,493.48,Buyer's Select
-Osseo,1041807,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,1.0,123.37,123.37,Buyer's Select
-Roseville,1041857,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,4.0,123.37,493.48,Buyer's Select
-St. Louis Park,1041873,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,4.0,123.37,493.48,Buyer's Select
 Stillwater,1041889,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,1.0,123.37,123.37,Buyer's Select
-Vadnais Heights,1041901,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,2.0,123.37,246.74,Buyer's Select
-Woodbury,1041910,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,2.0,123.37,246.74,Buyer's Select
 Andover,1041718,894655001976,90+ Cellars Moscato d'Asti 750ml,2991704,12,4.0,81.32,325.28,Buyer's Select
