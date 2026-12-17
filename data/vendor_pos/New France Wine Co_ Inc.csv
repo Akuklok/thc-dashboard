@@ -1,47 +1,11 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Roseville,1041866,083648877111,Elk Cove Pinot Noir 750ml,ElkCovePNWillamette23,12,1.0,256.0,256.0,
-Woodbury,1041916,083648877111,Elk Cove Pinot Noir 750ml,ElkCovePNWillamette23,12,1.0,256.0,256.0,
-Blaine,1042156,197644894079,Revel 88 Avila Blanco Tequila 750ml,RevelBlanco,6,1.0,158.0,158.0,
 Minneapolis,1042085,198168590218,El Popo Avila Reposado Tequila 750ml,RevelPopoReposado,6,1.0,270.0,270.0,
-Andover,1042199,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
 Bloomington,1042201,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
-Cottage Grove,1042195,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.17,300.0,50.01,Campbeltown Allocation Q4
 Minneapolis,1042196,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
-Osseo,1042203,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
-Ramsey,1042204,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.17,300.0,50.01,Campbeltown Allocation Q4
-Rosemount,1042197,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.17,300.0,50.01,Campbeltown Allocation Q4
-Andover,1042199,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Blaine,1042139,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Chanhassen,1042190,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
 Stillwater,1042200,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Woodbury,1042194,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Cottage Grove,1042195,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
 Minneapolis,1042196,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Rosemount,1042197,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Vadnais Heights,1042198,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Woodbury,1042194,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Blaine,1042139,610854011116,Hazelburn 7 Year Oloroso Scotch 700ml,Hazelburn7yrSherry,6,0.17,811.98,135.36,Campbeltown Allocation Q4
-Blaine,1042139,610854011130,Kilkerran Heavily Peated 14 Year Scotch Whisky 700ml,Kilkerran14Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Chanhassen,1042190,610854011130,Kilkerran Heavily Peated 14 Year Scotch Whisky 700ml,Kilkerran14Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Roseville,1042192,610854011130,Kilkerran Heavily Peated 14 Year Scotch Whisky 700ml,Kilkerran14Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Woodbury,1042194,610854011130,Kilkerran Heavily Peated 14 Year Scotch Whisky 700ml,Kilkerran14Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Roseville,1042070,698450103466,Dos Amigos Tequila Blanco 750ml,DosAmigosBlanco,12,1.0,229.74,229.74,
 Stillwater,1042071,698450104463,Dos Amigos Tequila Reposado 750ml,DosAmigosReposado,12,1.0,275.63,275.63,
 Bloomington,1041760,761503253347,Lambert de Seyssel NV Petit Royal Brut 750ml,LambertSeysselPetitRoyal,12,1.0,240.0,240.0,Store Request
-Blaine,1041742,815102000526,Dom Daulny Sancerre,DaulnySancerre22,12,2.0,256.0,512.0,Store Request
-Andover,1042157,852955008118,Lokal Vodka Liter,LokalVodka,12,1.0,126.0,126.0,
-Blaine,1042156,852955008125,Lokal Vodka 1.75L,LokalVodka1.75,6,1.0,108.0,108.0,
 Stillwater,1042071,852955008125,Lokal Vodka 1.75L,LokalVodka1.75,6,1.0,108.0,108.0,
-Roseville,1042070,860013231330,Revel Avila Cuernavaca 12oz can,RevelCuernavaca,24,1.0,112.0,112.0,
-Roseville,1042070,860013231347,Revel Avila Spicy Cuernavaca 12oz can,RevelSpicyCuernavaca,24,1.0,112.0,112.0,
-Andover,1041720,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,3.0,400.0,1200.0,Distro
-Blaine,1041733,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,5.0,400.0,2000.0,Distro
 Bloomington,1041752,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,0.0,Distro
-Chanhassen,1041764,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,2.0,400.0,800.0,Distro
-Cottage Grove,1041777,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,3.0,400.0,1200.0,Distro
 Minneapolis,1041788,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,400.0,Distro
-Osseo,1041809,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,400.0,Distro
-Ramsey,1041830,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,400.0,Distro
-Roseville,1041860,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,3.0,400.0,1200.0,Distro
-Vadnais Heights,1041903,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,400.0,Distro
-Woodbury,1041913,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,2.0,400.0,800.0,Distro
