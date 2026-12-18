@@ -72,7 +72,7 @@ upc,kind,target_wos,week,item
 850024846449,weekly,4.5,2026-11-12,Bent Paddle 10 Year Anniv Stout 4pk 16oz can
 063791001328,weekly,4.5,2026-11-12,Wyder's Reposado Barrel Aged 6pk 12oz btl
 860488001681,weekly,4.5,2026-11-12,Pryes Main Squeeze 4pk 16oz can
-850013268320,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA 12pk 12oz can
+001605,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA
 850013268047,weekly,4.5,2026-11-12,Pryes Course Correct 4pk 16oz can
 810171362766,weekly,4.5,2026-11-12,Super Lyte Arctic Chill Variety Pack 8pk 12oz can
 865137000138,weekly,4.5,2026-11-12,Sociable Cider Werks Road Rash 4pk 16oz can
@@ -138,9 +138,7 @@ upc,kind,target_wos,week,item
 860013475758,weekly,4.5,2026-11-12,Carbliss Artic Blue Raspberry 19.2oz can
 860013475765,weekly,4.5,2026-11-12,Carbliss Kiwi Strawberry 19.2oz can
 723830200180,weekly,4.5,2026-11-12,Lagunitas Uncensored Punch 19.2oz can
-723830005891,weekly,4.5,2026-11-12,Lagunitas Maximus 12pk 12oz can
 723830000148,weekly,4.5,2026-11-12,Lagunitas Seasonal 6pk 12oz btl
-723830914124,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12pk 12oz can
 723830054127,weekly,4.5,2026-11-12,Lagunitas Maximus 6pk 12oz can
 014121,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Ale 12oz can
 0345569,weekly,4.5,2026-11-12,*LAGUNITAS CITRUSINENSIS
@@ -160,6 +158,7 @@ upc,kind,target_wos,week,item
 723830000254,weekly,4.5,2026-11-12,Lagunitas One-Hitter Series 6pk 12oz btl
 723830000261,weekly,4.5,2026-11-12,Lagunitas One-Hitter Series 12oz btl
 723830000346,weekly,4.5,2026-11-12,Lagunitas Sucks 6pk 12oz btl
+723830005891,weekly,4.5,2026-11-12,Lagunitas Maximus 12pk 12oz can
 723830011922,weekly,4.5,2026-11-12,Lagunitas IPA 19.2oz can
 723830014060,weekly,4.5,2026-11-12,Lagunitas Little Sumpin 6pk 12oz can
 723830014190,weekly,4.5,2026-11-12,Lagunitas Little Sumpin' Sumpin' Ale 19.2oz can
@@ -176,10 +175,10 @@ upc,kind,target_wos,week,item
 723830100459,weekly,4.5,2026-11-12,Lagunitas Sumpin Easy 12pk 12oz can
 723830106123,weekly,4.5,2026-11-12,Lagunitas Daytime IPA 12pk 12oz can
 723830116122,weekly,4.5,2026-11-12,Lagunitas Hoppy Refresher Variety 12pk 12oz can
+723830130128,weekly,4.5,2026-11-12,Lagunitas Hazy Wonder IPA 12pk 12oz can
 816751023881,weekly,4.5,2026-11-12,Cutwater Tiki Rum Hurricane 4pk 12oz can
-610774201088,weekly,4.5,2026-11-12,Blanche De Bruxelles White
-635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
 635985802075,weekly,4.5,2026-11-12,White Claw Surge Blood Orange 19.2oz can
+635985800712,weekly,4.5,2026-11-12,White Claw Surge Black Berry 16oz can
 635985801948,weekly,4.5,2026-11-12,White Claw Vodka Soda Pineapple 4pk 12oz can
 635985000211,weekly,4.5,2026-11-12,White Claw 70 Pineapple 6pk 12oz can
 635985802099,weekly,4.5,2026-11-12,White Claw Surge Lime 19.2oz can
