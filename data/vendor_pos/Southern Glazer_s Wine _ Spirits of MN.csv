@@ -1,119 +1,35 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Ramsey,1041948,011034410055,Martini & Rossi Sweet Vermouth 750ml,442536,6,1.0,44.99,44.99,
-Ramsey,1041837,011034500053,Martini & Rossi Asti 750ml,657887,12,1.0,93.67,93.67,
-Stillwater,1041896,011034500053,Martini & Rossi Asti 750ml,657887,12,1.0,93.67,93.67,
-Plymouth,1041826,033293003007,Freixenet Brut 750ml,635168,12,1.0,111.93,111.93,
-Plymouth,1041826,033293003809,Freixenet Extra Dry 750ml,637015,12,1.0,111.93,111.93,
-Plymouth,1041947,080432115763,Glenlivet Caribbean Reserve 750ml,963700,6,1.0,181.58,181.58,
-Ramsey,1041948,080432400630,Glenlivet Scotch 12 Yr 750ml,15502,12,1.0,410.54,410.54,
-Plymouth,1041947,080432401262,Seagrams Extra Dry Gin 1.75L,10300,6,1.0,89.85,89.85,
-Stillwater,1042135,080432401262,Seagrams Extra Dry Gin 1.75L,10300,6,1.0,89.85,89.85,Store Request
-Stillwater,1042135,080432401644,Seagrams Lime Gin 1.75L,77798,6,1.0,89.85,89.85,Store Request
-Plymouth,1041947,080480007379,St Germain Elderflower Liqueur 750ml,175921,6,1.0,131.14,131.14,
-Stillwater,1041952,080480007379,St Germain Elderflower Liqueur 750ml,175921,6,1.0,131.14,131.14,
-Ramsey,1041948,080480015206,Bacardi Superior Light Rum 1.75L,298845,6,8.0,102.93,823.44,
-Ramsey,1041948,080480015459,Bacardi Superior Light Rum Traveler,91846,12,1.0,125.37,125.37,
-Stillwater,1041952,080480025205,Bacardi Gold 1.75L,299707,6,1.0,102.93,102.93,
-Plymouth,1041947,080480065300,Castillo Silver Rum Liter,28768,12,1.0,92.0,92.0,
-Stillwater,1041952,080480217075,Noilly Prat Sweet Vermouth 750ml,959618,12,1.0,109.29,0.0,
-Plymouth,1041947,080480230005,Dewar's White Label Scotch 1.75L,20172,6,1.0,141.0,141.0,
-Plymouth,1041947,080480280000,Grey Goose Vodka 1.75L,79019,6,1.0,215.96,215.96,
-Stillwater,1041952,080480280000,Grey Goose Vodka 1.75L,79019,6,1.0,215.96,215.96,
-Plymouth,1041947,080480280017,Grey Goose Vodka Liter,17098,6,1.0,125.96,125.96,
-Plymouth,1041947,080480280024,Grey Goose Vodka 750ml,79026,12,1.0,224.92,224.92,
-Stillwater,1041952,080480301002,Bombay Sapphire Gin 1.75L,11290,6,1.0,172.5,0.0,
-Ramsey,1041948,080480355203,Bacardi Limon Rum 1.75L,28735,6,3.0,102.93,308.79,
-Stillwater,1041952,080480355203,Bacardi Limon Rum 1.75L,28735,6,1.0,102.93,102.93,
-Ramsey,1041948,080480990107,Grey Goose Berry Rouge 750ml,682308,6,1.0,110.41,110.41,
-Ramsey,1041948,080660010700,99 Pineapples 50ml,395103,120,1.0,72.1,72.1,
-Plymouth,1041947,080660472072,Barton Vodka 375ml,3996,24,1.0,59.6,59.6,
-Ramsey,1041948,080660620053,99 Bananas 750ml,183,12,1.0,119.75,119.75,
-Plymouth,1041947,080660620992,99 Bananas 50ml,24031,120,1.0,72.1,72.1,
-Ramsey,1041948,080660620992,99 Bananas 50ml,24031,120,1.0,72.1,72.1,
-Plymouth,1041947,080686000839,Pinnacle Whipped Vodka Liter,606163,12,1.0,104.7,104.7,
-Plymouth,1041947,080686001102,Jim Beam Bourbon 1.75L,974463,6,1.0,149.9,149.9,
-Stillwater,1041952,080686001102,Jim Beam Bourbon 1.75L,974463,6,2.0,149.9,299.8,
-Ramsey,1041948,080686007753,Jim Beam Black 7yr 1L,618251,12,1.0,233.91,233.91,
-Plymouth,1041947,080686010357,Suntory -196 Variety Pack 3 8pk 12oz can,656131,3,1.0,44.9,44.9,
-Plymouth,1041947,080686012580,On The Rocks Variety Pack 8pk 12oz can,690386,3,1.0,49.45,49.45,
-Plymouth,1041947,080686012610,On The Rocks Blue Hawaiian 750ml,675414,6,1.0,90.42,90.42,
-Stillwater,1041952,080686310143,Dekuyper Triple Sec Liter,905299,12,1.0,65.75,65.75,
-Ramsey,1041948,080686821120,Canadian Club 1.75L,970031,6,1.0,96.51,96.51,
-Stillwater,1041952,080686821120,Canadian Club 1.75L,970031,6,1.0,96.51,96.51,
-Stillwater,1041952,080686897170,On the Rocks Margarita 750ml,557126,6,1.0,90.42,0.0,
-Stillwater,1041952,080686929451,Pinnacle Vodka 1.75L,985201,6,1.0,73.29,73.29,
-Blaine,1042205,083120003021,Franzia Moscato 5L Box,664292,4,2.0,56.0,112.0,
-Minneapolis,1042208,083120003021,Franzia Moscato 5L Box,664292,4,1.0,56.0,56.0,
-Blaine,1042205,083120003540,Franzia Pink Moscato 5L Box,664299,4,1.0,56.0,56.0,
-Blaine,1042205,083120011231,Franzia Sauvignon Blanc 5L Box,664282,4,1.0,56.0,56.0,
-Woodbury,1042216,083120011231,Franzia Sauvignon Blanc 5L Box,664282,4,1.0,56.0,56.0,
-Minneapolis,1042208,083120100393,Franzia Pinot Grigio 5L Box,664272,4,2.0,56.0,112.0,
-Osseo,1042209,083120100393,Franzia Pinot Grigio 5L Box,664272,4,1.0,56.0,56.0,
-Blaine,1042205,083120100690,Franzia Chillable Red 5L Box,664290,4,1.0,47.27,47.27,
-Roseville,1042212,083120100690,Franzia Chillable Red 5L Box,664290,4,1.0,47.27,47.27,
-Stillwater,1042214,083120101895,Franzia Cab Sauv 5L Box,664276,4,1.0,56.0,56.0,
-Blaine,1042205,083120102090,Franzia Chardonnay 5L Box,664270,4,1.0,56.0,56.0,
-Roseville,1042212,083120102090,Franzia Chardonnay 5L Box,664270,4,1.0,56.0,56.0,
-Woodbury,1042216,083120102090,Franzia Chardonnay 5L Box,664270,4,1.0,56.0,56.0,
-Osseo,1042209,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
-Ramsey,1042211,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
-Roseville,1042212,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
-Woodbury,1042216,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
-Blaine,1042205,083120103196,Franzia White Zinfandel 5L Box,411857,4,1.0,56.0,56.0,
-Blaine,1042205,083120103295,Franzia Fruity Red Sangria 5L Box,664258,4,1.0,47.27,47.27,
-Blaine,1042205,083120103691,Franzia Sunset Blush 5L Box,664304,4,2.0,47.27,94.54,
 Cottage Grove,1042207,083120103691,Franzia Sunset Blush 5L Box,664304,4,1.0,47.27,47.27,
-Plymouth,1042210,083120103691,Franzia Sunset Blush 5L Box,664304,4,1.0,47.27,47.27,
-Stillwater,1041896,083804043152,Cooks Brut 1.5L,040070,6,1.0,61.98,61.98,
-Stillwater,1041952,084704000290,Korbel Brandy PET 1.75L,423531,6,1.0,116.95,116.95,
-Stillwater,1041952,085246139417,Maker's Mark Bourbon 1.75L,9997,6,2.0,242.68,485.36,
-Plymouth,1041947,085246139431,Maker's Mark Bourbon 750ml,9999,12,1.0,251.67,251.67,
-Ramsey,1041948,085592157059,Five Farms Irish Cream 750ml,918357,9,1.0,202.5,202.5,
-Stillwater,1041896,086003255067,The Prisoner Red Blend 750ml,603441,12,1.0,400.0,0.0,
-Plymouth,1041947,086003316553,High West Double Rye Top Ten Liquors Private Barrel 750ml,716331,6,2.0,324.0,648.0,
-Ramsey,1041948,088004023850,99 Root Beer 50ml,442556,120,1.0,72.1,0.0,
-Stillwater,1041952,088004023850,99 Root Beer 50ml,442556,120,1.0,72.1,72.1,
-Plymouth,1041959,088004035877,99s Candy Cane,956964,24,1.0,71.34,71.34,VAP
-Ramsey,1041948,088004039653,99 Strawberries Schnapps 50ml,969875,120,1.0,72.1,72.1,
-Ramsey,1041948,088004071370,Svedka Vodka 100pf 1.75L,659137,6,1.0,87.74,87.74,
-Plymouth,1041947,088352107264,St Brendans Irish Cream 750ml,24442,12,1.0,93.53,93.53,
-Stillwater,1041952,088352130798,Yellowstone Select 93 750ml,915934,6,1.0,135.0,135.0,
-Ramsey,1041948,089000990610,99 Peaches 50ml,175096,120,1.0,72.1,72.1,
-Ramsey,1041948,089000991044,99 Watermelons 50ml,295501,120,1.0,72.1,72.1,
-Stillwater,1041952,089000991044,99 Watermelons 50ml,295501,120,1.0,72.1,72.1,
-Plymouth,1041947,089540122694,Kahlua 1.75L,13661,6,1.0,240.54,240.54,
-Plymouth,1041947,089540122700,Kahlua Liter,93165,12,1.0,158.67,158.67,
-Plymouth,1041947,096749021147,Evan Williams Bourbon 1.75L,25099,6,3.0,104.36,313.08,
-Stillwater,1041952,096749021147,Evan Williams Bourbon 1.75L,25099,6,3.0,104.36,313.08,
-Plymouth,1041947,096749031559,Larceny Bourbon 750ml,565174,12,1.0,208.73,208.73,
-Plymouth,1041947,096749908011,Lunazul Reposado Tequila Liter,186639,12,1.0,183.75,183.75,
-Plymouth,1041947,617768111055,Svedka Vodka 50ml,669024,120,1.0,80.0,80.0,
-Stillwater,1041952,617768111055,Svedka Vodka 50ml,669024,120,1.0,80.0,80.0,
-Ramsey,1041948,617768113752,Svedka Vodka 375ml,649729,24,1.0,96.35,96.35,
-Plymouth,1041947,617768121757,Svedka Vodka Traveler,683121,12,1.0,99.0,99.0,
-Ramsey,1041948,617768121757,Svedka Vodka Traveler,683121,12,1.0,99.0,99.0,
-Plymouth,1041947,649188900476,Grand Marnier Liqueur 750ml,557631,12,1.0,299.17,299.17,
-Stillwater,1042135,655709000013,Jefferson's KY Whisky Reserve 750ml,35472,6,1.0,256.51,0.0,Store Request
-Plymouth,1041947,655709000303,Jefferson's Very Small Batch 750ml,178505,6,1.0,131.26,131.26,
-Plymouth,1041947,721059017503,Skyy Vodka 1.75L,992250,6,1.0,89.96,89.96,
-Ramsey,1041948,721059017503,Skyy Vodka 1.75L,992250,6,1.0,89.96,89.96,
-Ramsey,1041948,721059817509,Wild Turkey American Honey 750ml,313575,12,1.0,169.93,169.93,
-Plymouth,1041947,721059831000,Skyy Blood Orange Vodka Liter,992493,12,1.0,134.91,134.91,
-Ramsey,1041948,721733000029,Patron Silver Tequila 750ml,328,12,1.0,370.05,370.05,
-Stillwater,1041952,721733000029,Patron Silver Tequila 750ml,328,12,1.0,370.05,370.05,
-Ramsey,1041837,727760501638,Mionetto Prosecco Brut 750ml,547075,12,1.0,136.0,136.0,
-Ramsey,1041948,810845030069,Carolans Irish Cream 1.75L,913070,6,1.0,112.48,112.48,
-Plymouth,1041826,816253012482,Freixenet Still Rose 750ml,563288,12,1.0,103.93,103.93,
-Stillwater,1041896,816253012482,Freixenet Still Rose 750ml,563288,12,1.0,103.93,0.0,
-Ramsey,1041948,835229000605,Absolut Vodka 1.75L,13146,6,2.0,184.5,184.5,
-Stillwater,1041896,855165005076,Meiomi Pinot Noir 750ml,651303,12,1.0,172.0,172.0,
-Stillwater,1041952,855880008000,On the Rocks Old Fashioned 100ml,598584,30,1.0,109.41,0.0,
-Ramsey,1041948,856011004007,Ole Smoky Apple Pie 750ml,398418,6,1.0,100.83,100.83,
-Plymouth,1041947,860007263392,Dirty Shirley Cherry Vanilla 4pk 12oz can,623551,6,1.0,45.0,45.0,
-Stillwater,1041952,860007263392,Dirty Shirley Cherry Vanilla 4pk 12oz can,623551,6,1.0,45.0,0.0,
-Plymouth,1041947,860265002405,Skrewball Peanut Butter Whiskey 750ml,561798,12,1.0,225.25,225.25,
-Stillwater,1041952,860265002405,Skrewball Peanut Butter Whiskey 750ml,561798,12,1.0,225.25,225.25,
-Plymouth,1041947,860265002443,Skrewball Peanut Butter Whiskey Liter,529073,6,1.0,123.48,123.48,
-Stillwater,1041952,887341340091,Aperol Spritz 4pk 200ml btl,612370,6,1.0,67.03,67.03,
-Plymouth,1041947,898627001308,Tequila Ocho Plata Tequila 750ml,550053,6,1.0,220.46,220.46,
-Plymouth,1041947,898804009004,Hochstadter's Rock and Rye Slow & Low 750ml,340086,6,1.0,112.5,112.5,
+Chanhassen,1042224,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Cottage Grove,1042225,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Plymouth,1042226,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Rosemount,1042227,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Roseville,1042228,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+St. Louis Park,1042229,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Woodbury,1042231,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Andover,1042222,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Chanhassen,1042224,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Cottage Grove,1042225,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Plymouth,1042226,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Rosemount,1042227,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Roseville,1042228,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+St. Louis Park,1042229,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Vadnais Heights,1042230,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Woodbury,1042231,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
+Andover,1042222,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+Chanhassen,1042224,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+Cottage Grove,1042225,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+Plymouth,1042226,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+St. Louis Park,1042229,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,1.67,427.5,712.5,Southern BTAC Allocations 2026
+Vadnais Heights,1042230,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+Woodbury,1042231,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
+St. Louis Park,1042229,089319123723,Pappy Van Winkle's 15yr 750ml,267979,3,1.0,738.0,738.0,Southern BTAC Allocations 2026
+Chanhassen,1042224,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
+Cottage Grove,1042225,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
+Plymouth,1042226,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
+Rosemount,1042227,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
+Roseville,1042228,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
+St. Louis Park,1042229,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
+Vadnais Heights,1042230,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
+Woodbury,1042231,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
+St. Louis Park,1042229,089319123747,Pappy Van Winkle's 20yr 750ml,267974,3,0.33,900.0,300.0,Southern BTAC Allocations 2026
