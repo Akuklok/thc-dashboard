@@ -6,21 +6,11 @@ Receiving,842094181766,2 oz plastic shot glasses,"True Brands, Inc.",Minneapolis
 Receiving,876718030420,"16 oz Red Party Cups, 24 pack by True","True Brands, Inc.",Minneapolis,1041798,Receiving,6.0,,,Miscellaneous,Accessories,,,2026-12-14T00:00:00
 Receiving,876718039232,Beer Pong Kit,"True Brands, Inc.",Minneapolis,1041798,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-14T00:00:00
 Receiving,876718048074,Shotski Classic Shot Glass by True,"True Brands, Inc.",Minneapolis,1041798,Receiving,1.0,,,Miscellaneous,Accessories,,,2026-12-14T00:00:00
-Receiving,859551001772,Flying Feet Cabernet Sauvignon 750ml,The Wine Company,Cottage Grove,1041776,Receiving,2.0,,,Wine,Cabernet,Buyer's Select,,2026-12-14T00:00:00
 Receiving,011699007126,Bouchard VDP Chardonnay 750ml,"Vinocopia, Inc",Roseville,1039121-12.14.26,Receiving,1.0,,,Wine,Chardonnay,Store Request,,2026-11-09T00:00:00
-Receiving,859551001796,Flying Feet Chardonnay 750ml,The Wine Company,Cottage Grove,1041776,Receiving,1.0,,,Wine,Chardonnay,Buyer's Select,,2026-12-14T00:00:00
-Receiving,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix Vineyards,Cottage Grove,PO0000005017,Receiving,1.0,0.0,-1.0,Wine,Fortified,,,2026-12-18T13:22:12.0009917
 Receiving,8004730005108,Florio Dry Marsala 750ml,"Vinocopia, Inc",Blaine,1038997-12.14.26,Receiving,1.0,,,Wine,Fortified,Store Request,,2026-11-09T00:00:00
-Receiving,835603007213,Tozai Snow Maiden Junmai Nigori Cans 180ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Receiving,0.17,0.0,-0.17,Wine,Fortified,Distro,,2026-12-17T00:00:00
 Receiving,011699014933,Bouchard VDP Pinot Noir 750ml,"Vinocopia, Inc",Roseville,1039121-12.14.26,Receiving,1.0,,,Wine,Pinot Noir,Store Request,,2026-11-09T00:00:00
 Receiving,099988071362,Menage A Trois Silk 750ml,Phillips Wine & Spirits - St. Paul,Osseo,1039599-12.14.26,Receiving,1.0,,,Wine,Red Blends,Store Request,,2026-11-16T00:00:00
-Receiving,5604424367401,TOPO Tinto Red,"Maverick Beverage Co., LLC - MN",Cottage Grove,1041780,Receiving,1.0,1.0,0.0,Wine,Red Blends,,,2026-12-14T00:00:00
-Receiving,669835225219,St Croix Vineyards Sunset Red 750ml,Saint Croix Vineyards,Cottage Grove,PO0000005017,Receiving,1.0,0.0,-1.0,Wine,Red Blends,,,2026-12-18T13:22:12.0009917
-Receiving,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Cottage Grove,1042207,Receiving,1.0,,,Wine,Rose,,,2026-12-16T00:00:00
-Receiving,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1042217,Receiving,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,,2026-12-17T00:00:00
-Receiving,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Receiving,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,,2026-12-17T00:00:00
 Receiving,081753050221,Veuve Clicquot Brut Champagne 375ml,Oxford Street Merchants,Vadnais Heights,1041384-12.14.26,Receiving,0.5,,,Wine,Sparkling,Store Request,,2026-12-07T00:00:00
-Receiving,763955409204,Les Allies Brut 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1041754,Receiving,1.0,,,Wine,Sparkling,,,2026-12-14T00:00:00
 Receiving,897097002020,Jacques Chaput NV Brut Champagne 750ml,"New France Wine Co, Inc",Minneapolis,1041788,Receiving,1.0,1.0,0.0,Wine,Sparkling,Distro,,2026-12-14T00:00:00
 Discrepancy,085000037522,Black Box Cabernet Liter Tetra,Johnson Brothers - St. Paul,Andover,1040862,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,bo,2026-12-01T00:00:00
 Discrepancy,876153004093,Castello del Poggio Prosecco 750ml,Phillips Wine & Spirits - St. Paul,Andover,1040866,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,bo,2026-12-01T00:00:00
@@ -226,14 +216,12 @@ Discrepancy,733952097025,Justin Sauvignon Blanc 750ml,Southern Glazer's Wine & S
 Discrepancy,874390001035,Antigal Uno Malbec 750ml,Southern Glazer's Wine & Spirits of MN,Blaine,1041745,Inventory Received,2.0,1.0,-1.0,Wine,Malbec,Store Request,partially received only 1 case ,2026-12-14T00:00:00
 Discrepancy,011699007126,Bouchard VDP Chardonnay 750ml,"Vinocopia, Inc",Blaine,1041747,Inventory Received,1.0,0.0,-1.0,Wine,Chardonnay,Store Request,oos,2026-12-14T00:00:00
 Discrepancy,8410013021954,Codorniu Limited Edition Brut Reserva 750ml,"Vinocopia, Inc",Blaine,1041748,Inventory Received,0.5,0.0,-0.5,Wine,Sparkling,,oos,2026-12-14T00:00:00
-Discrepancy,763955409204,Les Allies Brut 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1041754,Receiving,1.0,,,Wine,Sparkling,,,2026-12-14T00:00:00
+Discrepancy,763955409204,Les Allies Brut 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1041754,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,mi,2026-12-14T00:00:00
 Discrepancy,082242013253,Bota Box Pinot Grigio 3L Box,Phillips Wine & Spirits - St. Paul,Chanhassen,1041765,Inventory Received,4.0,2.0,-2.0,Wine,Pinot Grigio/Gris,Free Goods,BR,2026-12-14T00:00:00
 Discrepancy,081434710017,Black Box Pinot Noir 3L Box,Johnson Brothers - St. Paul,Chanhassen,1041766,Inventory Received,1.0,0.0,-1.0,Wine,Pinot Noir,,BR,2026-12-14T00:00:00
 Discrepancy,082242012935,Bota Box Sauvignon Blanc 3L Box,Phillips Wine & Spirits - St. Paul,Chanhassen,1041770,Inventory Received,1.0,0.0,-1.0,Wine,Sauvignon Blanc,,BR,2026-12-14T00:00:00
 Discrepancy,082242016056,Bota Box Redvolution 3L Box,Phillips Wine & Spirits - St. Paul,Chanhassen,1041770,Inventory Received,2.0,1.0,-1.0,Wine,Red Blends,,BR,2026-12-14T00:00:00
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Chanhassen,1041771,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,MI,2026-12-14T00:00:00
-Discrepancy,859551001772,Flying Feet Cabernet Sauvignon 750ml,The Wine Company,Cottage Grove,1041776,Receiving,2.0,,,Wine,Cabernet,Buyer's Select,,2026-12-14T00:00:00
-Discrepancy,859551001796,Flying Feet Chardonnay 750ml,The Wine Company,Cottage Grove,1041776,Receiving,1.0,,,Wine,Chardonnay,Buyer's Select,,2026-12-14T00:00:00
 Discrepancy,018341751253,Barefoot Bubbly Extra Dry 750ml,Johnson Brothers - St. Paul,Cottage Grove,1041779,Inventory Received,1.0,0.0,-1.0,Wine,Sparkling,,mi,2026-12-14T00:00:00
 Discrepancy,084279973944,Starling Castle Riesling 750ml,Phillips Wine & Spirits - St. Paul,Cottage Grove,1041782,Inventory Received,1.0,0.0,-1.0,Wine,Other Whites,,broken,2026-12-14T00:00:00
 Discrepancy,013022000262,Electra Red Muscat 750ml,Paustis Wine,Cottage Grove,1041784,Inventory Received,2.0,0.0,-2.0,Wine,Other Whites,Store Request,out of stock,2026-12-14T00:00:00
@@ -266,13 +254,11 @@ Discrepancy,086003255067,The Prisoner Red Blend 750ml,Southern Glazer's Wine & S
 Discrepancy,816253012482,Freixenet Still Rose 750ml,Southern Glazer's Wine & Spirits of MN,Stillwater,1041896,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,dnr,2026-12-14T00:00:00
 Discrepancy,604331008386,Kuranui Sauvignon Blanc 750ml,Libation Project,Stillwater,1041899,Inventory Received,1.0,0.0,-1.0,Wine,Sauvignon Blanc,Store Request,dnr,2026-12-14T00:00:00
 Discrepancy,894655001426,90+ Cellars Old Vine Malbec 750ml,Bellboy Corporation,Woodbury,1041910,Inventory Received,2.0,1.0,-1.0,Wine,Malbec,Buyer's Select,1 MI,2026-12-14T00:00:00
-Discrepancy,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Cottage Grove,1042207,Receiving,1.0,,,Wine,Rose,,,2026-12-16T00:00:00
+Discrepancy,083120103691,Franzia Sunset Blush 5L Box,Southern Glazer's Wine & Spirits of MN,Cottage Grove,1042207,Inventory Received,1.0,0.0,-1.0,Wine,Rose,,nd,2026-12-16T00:00:00
 Discrepancy,083120101895,Franzia Cab Sauv 5L Box,Southern Glazer's Wine & Spirits of MN,Stillwater,1042214,Inventory Received,1.0,0.0,-1.0,Wine,Cabernet,,dnr,2026-12-16T00:00:00
-Discrepancy,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1042217,Receiving,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,,2026-12-17T00:00:00
+Discrepancy,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Bloomington,1042217,Inventory Received,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,mi,2026-12-17T00:00:00
 Discrepancy,835603007213,Tozai Snow Maiden Junmai Nigori Cans 180ml,"Maverick Beverage Co., LLC - MN",Chanhassen,1042218,Inventory Received,0.17,0.0,-0.17,Wine,Fortified,Distro,BO,2026-12-17T00:00:00
-Discrepancy,835603007213,Tozai Snow Maiden Junmai Nigori Cans 180ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Receiving,0.17,0.0,-0.17,Wine,Fortified,Distro,,2026-12-17T00:00:00
-Discrepancy,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Receiving,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,,2026-12-17T00:00:00
+Discrepancy,835603007213,Tozai Snow Maiden Junmai Nigori Cans 180ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Inventory Received,0.17,0.0,-0.17,Wine,Fortified,Distro,nd,2026-12-17T00:00:00
+Discrepancy,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Cottage Grove,1042219,Inventory Received,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,nd,2026-12-17T00:00:00
 Discrepancy,835603007213,Tozai Snow Maiden Junmai Nigori Cans 180ml,"Maverick Beverage Co., LLC - MN",Ramsey,1042221,Inventory Received,0.17,0.0,-0.17,Wine,Fortified,Distro,MI,2026-12-17T00:00:00
 Discrepancy,856221001063,Famille Dubbard Sauvignon Blanc 750ml,"Maverick Beverage Co., LLC - MN",Ramsey,1042221,Inventory Received,0.08,0.0,-0.08,Wine,Sauvignon Blanc,Distro,MI,2026-12-17T00:00:00
-Discrepancy,669835225219,St Croix Vineyards Sunset Red 750ml,Saint Croix Vineyards,Cottage Grove,PO0000005017,Receiving,1.0,0.0,-1.0,Wine,Red Blends,,,2026-12-18T13:22:12.0009917
-Discrepancy,669835225349,St Croix Vineyards Raspberry Infusion 375ml,Saint Croix Vineyards,Cottage Grove,PO0000005017,Receiving,1.0,0.0,-1.0,Wine,Fortified,,,2026-12-18T13:22:12.0009917
