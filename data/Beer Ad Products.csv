@@ -9,7 +9,7 @@ upc,kind,target_wos,week,item
 088076184794,weekly,4.5,2026-11-12,Tanqueray Gin & Tonic RTD 4pk 12oz can
 18200200113,weekly,4.5,2026-11-12,Michelob Ultra
 087692021421,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 8pk 12oz can
-893354001515,weekly,4.5,2026-11-12,Surly Furious 12pk 12oz can
+893354001904,weekly,4.5,2026-11-12,Surly Furious 6pk 12oz can
 087692003854,weekly,4.5,2026-11-12,Twisted Tea Raspberry
 616003203135,weekly,4.5,2026-11-12,Zing Zang RTD Bloody Mary 4pk 12oz can
 703669173619,weekly,4.5,2026-11-12,Klockow 22 Hop Rd Wet Hop Hazy Pale Ale 4pk 16oz can
@@ -25,10 +25,10 @@ upc,kind,target_wos,week,item
 043499930113,weekly,4.5,2026-11-12,Dashfire Old Fashioned Variety Pack
 080432000069,weekly,4.5,2026-11-12,Jameson & Cola 4pk 12oz can
 083820125306,weekly,4.5,2026-11-12,Guinness Zero 15oz can
+856306005078,weekly,4.5,2026-11-12,Castle Danger Wintry Mix 12pk 12oz can
 856306005047,weekly,4.5,2026-11-12,Castle Danger George Hunter 6pk 12oz can
 856306005160,weekly,4.5,2026-11-12,Castle Danger Red Hop Risin 4pk 12oz can
 856306005795,weekly,4.5,2026-11-12,Castle Danger Aurora Haze 12pk 12oz can
-856306005078,weekly,4.5,2026-11-12,Castle Danger Wintry Mix 12pk 12oz can
 0005047,weekly,4.5,2026-11-12,Castle Danger Seasonal 12oz can
 005016,weekly,4.5,2026-11-12,Castle Danger 17-7 Pale Ale 12oz can
 005023,weekly,4.5,2026-11-12,Castle Danger Castle Cream Ale 12oz can
@@ -81,7 +81,7 @@ upc,kind,target_wos,week,item
 094922681836,weekly,4.5,2026-11-12,Weston O'Malley's Irish Cream
 071990301033,weekly,4.5,2026-11-12,Coors Light 16oz can
 034100576530,weekly,4.5,2026-11-12,Miller Lite
-071990386429,weekly,4.5,2026-11-12,Coors Banquet 15pk 16oz can
+5543400014,weekly,4.5,2026-11-12,Coors Banquet 24pk 16oz can
 087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
 087692020295,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Lemonade 4pk 12oz can
 087692020301,weekly,4.5,2026-11-12,Sun Cruiser Vodka Variety 8pk 12oz can
@@ -117,8 +117,8 @@ upc,kind,target_wos,week,item
 860012130191,weekly,4.5,2026-11-12,Carbliss Watermelon 4pk 12oz can
 860013475734,weekly,4.5,2026-11-12,Carbliss Backyard Bliss Variety Pack 8pk 12oz can
 860007988837,weekly,4.5,2026-11-12,Carbliss Variety Pack 8pk 12oz can
-860001338553,weekly,4.5,2026-11-12,Carbliss Black Raspberry 4pk 12oz can
 850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
+860001338553,weekly,4.5,2026-11-12,Carbliss Black Raspberry 4pk 12oz can
 860001338560,weekly,4.5,2026-11-12,Carbliss Cranberry 4pk 12oz can
 860001338546,weekly,4.5,2026-11-12,Carbliss Lemon Lime 4pk 12oz can
 860001988826,weekly,4.5,2026-11-12,Carbliss Black Cherry 4pk 12oz can
@@ -218,32 +218,3 @@ upc,kind,target_wos,week,item
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
 635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
 025569142008,weekly,4.5,2026-11-12,Summit Nialas Ambler N/A 6pk 12oz can
-719104788997,sunday,4.5,2026-12-20,EXCELSIOR SURFSIDE 16Z
-810171360151,sunday,4.5,2026-12-20,Surfside Green Tea Variety 8pk 12oz can
-850025605182,sunday,4.5,2026-12-20,Surfside Variety #1 8pk 12oz can
-850025605199,sunday,4.5,2026-12-20,Surfside Variety #2 8pk 12oz can
-850025605212,sunday,4.5,2026-12-20,Surfside Iced Tea 4pk 12oz can
-850025605502,sunday,4.5,2026-12-20,Surfside Peach Tea 4pk 12oz can
-850025605526,sunday,4.5,2026-12-20,Surfside Lemonade 4pk 12oz can
-850025605540,sunday,4.5,2026-12-20,Surfside Half & Half 4pk 12oz can
-850050071013,sunday,4.5,2026-12-20,Surfside Raspberry Lemonade 4pk 12oz can
-850050071235,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 4pk 12oz can
-850050071273,sunday,4.5,2026-12-20,Surfside Raspberry Tea 4pk 12oz can
-850050071372,sunday,4.5,2026-12-20,Surfside Green Tea 4pk 12oz can
-854249004288,sunday,4.5,2026-12-20,Lucid Surfside
-859624003030,sunday,4.5,2026-12-20,Lucid Surfside
-810171360168,sunday,4.5,2026-12-20,Surfside Green Tea Variety 12pk 12oz can
-810171360182,sunday,4.5,2026-12-20,Surfside Lemonade Variety 12pk 12oz can
-810171360564,sunday,4.5,2026-12-20,Surfside Iced Tea Variety Pack 12pk 12oz can
-810171361868,sunday,4.5,2026-12-20,Surfside Half & Half Variety Pack 8pk 12oz can
-810171361967,sunday,4.5,2026-12-20,Surfside Super Lyte Variety Pack 8pk 12oz can
-850050071051,sunday,4.5,2026-12-20,Surfside Blueberry Lemonade 4pk 12oz can
-850050071105,sunday,4.5,2026-12-20,Surfside Ice Tea 24oz can
-850050071129,sunday,4.5,2026-12-20,Surfside Lemonade 24oz can
-850050071167,sunday,4.5,2026-12-20,Surfside Half and Half 24oz can
-850050071792,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 24oz can
-810171361134,sunday,4.5,2026-12-20,Surfside Lemonade 19.2oz can
-810171361127,sunday,4.5,2026-12-20,Surfside Iced Tea 19.2oz can
-810171361141,sunday,4.5,2026-12-20,Surfside Strawberry Lemonade 19.2oz can
-810171361158,sunday,4.5,2026-12-20,Surfside Half and Half 19.2oz can
-087692561002,sunday,4.5,2026-12-20,Twisted Tea Backyard Batch
