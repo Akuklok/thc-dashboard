@@ -181,7 +181,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 17224110101,Wine,127.68,,
 17224412106,Wine,65.62,,
 17224510109,Wine,28.72,,
-17224510208,Wine,6.97,,
+17224510208,Wine,6.97,M/M Wagner 375's 1 free Bonanza on 5,
 17224560128,Wine,6.22,,
 17224710011,Wine,22.59,,
 17224710202,Wine,12.09,,
@@ -249,16 +249,16 @@ upc,Department,Buyer Cost,Deal,Buy Months
 183103000174,Wine,10.12,,
 183103000549,Wine,10.46,,
 183103000754,Wine,16.0,,
-18341151015,Wine,7.56,,1|3|6|9|10
-18341151022,Wine,7.56,,1|3|6|9|10
-18341151053,Wine,7.56,,1|3|6|9|10
-18341151060,Wine,7.56,,1|3|6|9|10
-18341151107,Wine,7.56,,1|3|6|9|10
-18341751017,Wine,4.41,,1|4|6|8|10|12
-18341751024,Wine,4.41,,1|4|6|8|10|12
-18341751055,Wine,4.41,,1|4|6|8|10|12
-18341751062,Wine,4.41,,1|4|6|8|10|12
-18341751109,Wine,4.41,,1|4|6|8|10|12
+18341151015,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+18341151022,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+18341151053,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+18341151060,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+18341151107,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+18341751017,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+18341751024,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+18341751055,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+18341751062,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+18341751109,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 18341751253,Wine,7.42,,
 18341751260,Wine,7.42,,
 183491000046,Wine,10.0,,
@@ -1044,7 +1044,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 47156157509,Wine,26.09,,
 47156307508,Wine,30.09,,
 47156357503,Wine,51.76,,
-47156507502,Wine,36.76,,
+47156507502,Wine,36.76,Case 1,
 47878450001,Spirits,1.83,,
 48415000109,Spirits,22.68,5 case deal,
 4841500017,Spirits,18.84,net down pricing,
@@ -1073,13 +1073,13 @@ upc,Department,Buyer Cost,Deal,Buy Months
 4904230100683,Spirits,37.63,,
 4930127106490,Wine,12.12,,
 49331002215,Wine,20.18,,
-49331002222,Wine,10.73,,
-49331002307,Wine,13.62,,
+49331002222,Wine,10.73,2 on 9,
+49331002307,Wine,13.62,20 free on 100,
 49331002314,Wine,25.18,,
-49331003120,Wine,10.58,,
-49331004134,Wine,10.42,,
-49331010968,Wine,10.58,,
-49331021094,Wine,10.58,,
+49331003120,Wine,10.58,20 free on 100,
+49331004134,Wine,10.42,20 free on 100,
+49331010968,Wine,10.58,20 free on 100,
+49331021094,Wine,10.58,20 free on 100,
 49331816126,Wine,10.58,,
 4939851100194,Wine,13.28,,
 4966056221706,Wine,26.12,,
@@ -1222,7 +1222,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 5512533114,Wine,17.54,,
 551254114,Wine,24.79,,
 55125551302,Wine,19.54,,
-55125552026,Wine,17.34,,
+55125552026,Wine,17.34,Deepest pricing as Case 1,
 55125553160,Wine,24.0,,
 55125555386,Wine,16.88,,
 55125555638,Wine,78.96,,
@@ -2103,7 +2103,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 708747152890,Spirits,36.0,,
 709067113196,Wine,25.45,,
 709192460646,Wine,15.42,,
-710909510103,Wine,5.64,,
+710909510103,Wine,5.64,M/M Wagner 375's 1 free Bonanza on 5,
 710909710107,Wine,11.92,,
 710909750103,Wine,9.76,,
 710909760102,Wine,12.59,,
@@ -2303,13 +2303,13 @@ upc,Department,Buyer Cost,Deal,Buy Months
 721384040221,Wine,46.21,,
 721512000622,Wine,6.31,,
 721512000653,Wine,10.31,,
-721512000660,Wine,8.65,,
+721512000660,Wine,8.65,6 free bottles Frey Natural Red on 7 monthly -Mix/Match with Pacific Redwood,
 721512000691,Wine,6.15,,
-721512000721,Wine,8.98,,
+721512000721,Wine,8.98,6 free bottles Frey Natural Red on 7 monthly -Mix/Match with Pacific Redwood,
 721512000745,Wine,10.98,,
 721512005023,Wine,8.31,,
 721512005030,Wine,12.98,,
-721512005047,Wine,6.31,,
+721512005047,Wine,6.31,6 free bottles Frey Natural Red on 7 monthly -Mix/Match with Frey,
 721675890108,Wine,13.46,,
 721675920140,Wine,17.46,,
 721675970022,Wine,18.12,,
@@ -2970,7 +2970,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 781682114017,Wine,12.76,,
 781682800354,Wine,9.53,,
 781753059049,Wine,42.12,,
-783495580515,Wine,4.72,,6|9|11
+783495580515,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
 783757201332,Wine,11.54,,
 784196719242,THC,9.0,,
 784196719259,THC,9.0,,
@@ -3158,7 +3158,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 8026766002203,Wine,23.33,,
 8026965601429,Wine,20.15,,
 8026965601436,Wine,61.48,,
-8027185219111,Wine,56.09,,
+8027185219111,Wine,56.09,Case 1,
 8027464000027,Wine,9.48,,
 8027787000117,Wine,11.5,,
 8028920010109,Wine,13.5,,
@@ -4679,13 +4679,13 @@ upc,Department,Buyer Cost,Deal,Buy Months
 817625010143,Wine,10.74,,4|6
 817625010181,Wine,7.98,,4|6
 818051020744,Wine,8.15,,
-818051021611,Wine,7.02,,
-818051021956,Wine,7.02,,
+818051021611,Wine,7.02,12 on 50 (prosecco cannot be free good),
+818051021956,Wine,7.02,12 on 50 (prosecco cannot be free good),
 818051022298,Wine,8.15,,
 818051022311,Wine,8.15,,
-818051022663,Wine,7.02,,
+818051022663,Wine,7.02,12 on 50 (prosecco cannot be free good),
 818051022687,Wine,8.15,,
-818051023448,Wine,7.02,,
+818051023448,Wine,7.02,12 on 50 (prosecco cannot be free good),
 818051024216,Wine,12.08,,
 818485020914,THC,8.33,,
 818490014359,Spirits,3.28,1 cs free on 2 cs Ever American Tonic across chain - accum monthly,
@@ -4717,7 +4717,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 819451000053,Wine,10.57,,
 819451005003,Wine,10.57,,
 819451006000,Wine,90.28,,
-819451006505,Wine,33.85,,
+819451006505,Wine,33.85,Case 1,
 819451007007,Wine,9.46,,
 819588011786,Spirits,36.42,Rewards sale pricing,
 819588013179,Spirits,15.21,Rewards sale pricing,
@@ -5774,7 +5774,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 84704097979,Wine,7.56,,
 84704098044,Wine,7.56,,
 84704100518,Spirits,18.38,,
-847159001812,Wine,10.1,,1|3|7|8
+847159001812,Wine,10.1,15cs purchase in a month,1|3|7|8
 847159001935,Wine,9.43,,
 847159002024,Wine,7.68,,
 847159002628,Wine,5.43,,
@@ -5833,14 +5833,14 @@ upc,Department,Buyer Cost,Deal,Buy Months
 84848721310,Spirits,20.17,,
 84848722300,Spirits,20.17,,
 84848728302,Spirits,20.17,,
+84878161001,Wine,46.0,case 1,
 84878167003,Wine,65.0,,
-84878800009,Wine,46.0,,
-84878830006,Wine,72.5,,
+84878830006,Wine,72.5,case 1,
 85000001202,Wine,13.69,,
 85000001233,Wine,13.69,,
 85000001240,Wine,10.63,,
 85000001257,Wine,10.63,,
-85000001974,Wine,14.76,,
+85000001974,Wine,14.76,Deep Net,
 85000002827,Wine,4.92,,9|10|11|12
 85000002940,Wine,7.52,,
 85000003015,Wine,13.69,,
@@ -5895,7 +5895,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000007686,Wine,10.63,,
 85000007846,Wine,7.52,,
 85000007921,Wine,7.52,,
-85000008430,Wine,8.09,,1|3|4|7|9|12
+85000008430,Wine,8.09,NEW DEEP NET,1|3|4|7|9|12
 85000008799,Wine,9.52,,
 85000008812,Spirits,2.01,,
 85000008829,Spirits,2.02,,
@@ -5920,7 +5920,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000011430,Wine,3.76,,
 85000011638,Wine,11.42,,10
 85000011645,Wine,36.76,,
-85000012017,Wine,12.4,,2|11
+85000012017,Wine,12.4,2 on 24 off $160,2|11
 85000012161,Wine,4.09,,
 85000012178,Wine,9.42,,
 85000012277,Wine,8.09,,
@@ -5933,13 +5933,13 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000014318,Spirits,10.76,,
 85000014325,Spirits,5.38,,
 85000014332,Spirits,4.05,,
-85000014431,Wine,7.56,,1|3|6|9|10
-85000014448,Wine,4.41,,1|4|6|8|10|12
+85000014431,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000014448,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000014486,Wine,17.02,,
 85000015209,Wine,7.52,,
 85000015216,Wine,4.76,,
 85000015261,Wine,12.76,,
-85000015810,Wine,4.41,,1|4|6|8|10|12
+85000015810,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000015827,Wine,13.42,,
 85000015865,Wine,7.52,,
 85000015889,Wine,7.52,,
@@ -5953,12 +5953,12 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000016589,Wine,9.42,,
 85000016602,Wine,8.09,,
 85000016633,Wine,8.09,,
-85000016671,Wine,7.56,,1|3|6|9|10
-85000016688,Wine,4.41,,1|4|6|8|10|12
+85000016671,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000016688,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000016800,Spirits,36.35,,
 85000016817,Spirits,21.93,,
 85000016824,Spirits,15.04,2 free silver 750ml on 13 750mls,
-85000017074,Wine,4.41,,1|4|6|8|10|12
+85000017074,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000017166,Wine,7.52,,
 85000017203,Wine,10.63,,
 85000017272,Spirits,10.05,,
@@ -5968,23 +5968,23 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000017326,Spirits,15.44,2 free silver 750ml on 13 750mls,
 85000017333,Spirits,10.38,,
 85000017340,Spirits,2.86,,
-85000017364,Wine,7.56,,1|3|6|9|10
+85000017364,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000017562,Wine,16.85,,
 85000017593,Wine,7.42,,
 85000017739,Wine,11.82,,2|5|8|11|12
-85000017746,Wine,6.76,,2|5|8|10|12
+85000017746,Wine,6.76,3 free Apothic CRUSH on 25 Solid Red,2|5|8|10|12
 85000018026,Wine,8.18,,
 85000018033,Wine,8.18,,
 85000018057,Wine,3.76,,
-85000018132,Wine,7.56,,1|3|6|9|10
+85000018132,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000018194,Wine,8.76,,
 85000018200,Wine,13.42,,
 85000018378,Wine,3.76,,
 85000018385,Wine,8.18,,
 85000018392,Wine,8.18,,
 85000018415,Wine,8.85,,
-85000018491,Wine,4.41,,1|4|6|8|10|12
-85000018682,Wine,7.56,,1|3|6|9|10
+85000018491,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000018682,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000018828,Spirits,22.68,,
 85000019450,Wine,8.76,,
 85000019474,Spirits,3.38,Deep net SOND,9|10|11|12
@@ -5992,11 +5992,11 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000019504,Spirits,10.59,,
 85000019511,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
 85000019658,Wine,7.42,,
-85000019733,Wine,7.42,,2|5|8|10|12
-85000019894,Wine,4.41,,1|4|6|8|10|12
+85000019733,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
+85000019894,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000019900,Wine,4.76,,
 85000019917,Wine,7.52,,
-85000020289,Wine,7.56,,1|3|6|9|10
+85000020289,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000020302,Wine,5.43,,1|3|5|7|9|11
 85000020319,Wine,5.43,,1|3|5|7|9|11
 85000020326,Spirits,9.09,,
@@ -6005,19 +6005,19 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000020395,Spirits,4.05,Deep net SOND,9|10|11|12
 85000020401,Spirits,3.38,Deep net SOND,9|10|11|12
 85000020425,Wine,8.76,,
-85000020456,Wine,4.41,,1|4|6|8|10|12
+85000020456,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000020463,Wine,4.76,,
 85000020470,Wine,7.52,,
 85000020562,Wine,17.76,,
-85000020609,Wine,7.56,,1|3|6|9|10
+85000020609,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000020746,Wine,5.43,,1|3|5|7|9|11
 85000021026,Wine,7.52,,
 85000021040,Wine,15.46,,
-85000021088,Wine,4.41,,1|4|6|8|10|12
-85000021132,Wine,7.56,,1|3|6|9|10
+85000021088,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000021132,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000021354,Spirits,9.42,,
 85000021507,Wine,8.18,,
-85000021545,Wine,7.42,,2|5|8|10|12
+85000021545,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000021583,Wine,10.76,,
 85000021590,Wine,10.76,,
 85000021606,Wine,12.09,,
@@ -6044,7 +6044,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000022757,Spirits,4.05,Deep net,
 85000022764,Spirits,9.84,Deep Net,
 85000022849,Wine,25.52,,
-85000022863,Wine,7.42,,2|5|8|10|12
+85000022863,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000022870,Wine,5.43,,1|3|5|7|9|11
 85000022924,Wine,5.43,,1|3|5|7|9|11
 85000022948,Wine,14.18,,
@@ -6059,7 +6059,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000023204,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
 85000023334,Spirits,0.68,,
 85000023358,Spirits,20.18,,
-85000023488,Wine,7.42,,2|5|8|10|12
+85000023488,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000023501,Wine,12.09,,
 85000023563,Spirits,9.09,,
 85000023570,Spirits,10.59,,
@@ -6086,7 +6086,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000024973,Wine,8.76,,
 85000025017,Wine,3.43,,
 85000025024,Wine,3.43,,
-85000025055,Wine,4.41,,1|4|6|8|10|12
+85000025055,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000025062,Wine,7.56,,1|3|6|9|10
 85000025246,Wine,4.92,,9|10|11|12
 85000025284,Wine,5.43,,1|3|5|7|9|11
@@ -6102,7 +6102,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000025727,Spirits,1.01,,
 85000025741,Spirits,4.05,Deep net,
 85000025758,Spirits,9.84,Deep Net,
-85000025871,Wine,4.41,,1|4|6|8|10|12
+85000025871,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000026083,Wine,14.18,,
 85000026090,Wine,14.18,,
 85000026106,Wine,5.43,,1|3|5|7|9|11
@@ -6111,7 +6111,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000026151,Spirits,9.09,,
 85000026168,Spirits,10.59,,
 85000026175,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
-85000026472,Wine,7.56,,1|3|6|9|10
+85000026472,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000026526,Spirits,9.09,,
 85000026533,Spirits,10.59,,
 85000026540,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
@@ -6137,27 +6137,27 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000028698,Wine,8.09,,
 85000028728,Wine,3.76,,
 85000028735,Wine,3.76,,
-85000029008,Wine,4.41,,1|4|6|8|10|12
-85000029015,Wine,4.41,,1|4|6|8|10|12
-85000029022,Wine,4.41,,1|4|6|8|10|12
+85000029008,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000029015,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000029022,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000029039,Wine,3.76,,
 85000029046,Wine,3.76,,
 85000029626,Spirits,9.09,Deep Net,
 85000029749,Wine,3.43,,
 85000029756,Wine,3.43,,
 85000029862,Spirits,22.2,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
-85000029886,Wine,7.56,,1|3|6|9|10
-85000029893,Wine,7.56,,1|3|6|9|10
-85000029909,Wine,7.56,,1|3|6|9|10
-85000029916,Wine,7.56,,1|3|6|9|10
-85000029923,Wine,4.41,,1|4|6|8|10|12
+85000029886,Wine,7.56,2 FREE ON 22 on Buy months,1|3|6|9|10
+85000029893,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000029909,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000029916,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000029923,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
 85000029947,Wine,3.09,,
 85000029954,Wine,3.09,,
 85000029961,Wine,3.09,,
 85000029978,Wine,3.09,,
 85000030929,Spirits,9.09,,
 85000030943,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
-85000030967,Wine,7.42,,2|5|8|10|12
+85000030967,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000031001,Wine,14.18,,
 85000031018,Wine,14.18,,
 85000031094,Wine,8.09,,
@@ -6167,22 +6167,22 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000031360,Spirits,16.77,2 free cases of NAM 1.75 80 Proof free on 25 cases Flavors/Pink Whitney,
 85000031513,Spirits,17.7,Deep Net,10|11|12
 85000031711,Wine,14.18,,
-85000031780,Wine,4.41,,1|4|6|8|10|12
-85000031797,Wine,7.56,,1|3|6|9|10
+85000031780,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000031797,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000031810,Spirits,4.05,Deep net SOND,9|10|11|12
-85000031926,Wine,4.41,,1|4|6|8|10|12
-85000031933,Wine,7.56,,1|3|6|9|10
-85000032145,Wine,7.42,,2|5|8|10|12
-85000032176,Wine,4.41,,1|4|6|8|10|12
-85000032183,Wine,7.56,,1|3|6|9|10
-85000032336,Wine,7.42,,2|5|8|10|12
+85000031926,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000031933,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000032145,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
+85000032176,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000032183,Wine,7.56,2 FREE ON 22,1|3|6|9|10
+85000032336,Wine,7.42,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000032442,Wine,11.82,,2|5|8|11|12
 85000032534,Spirits,4.05,,
 85000032541,Spirits,4.71,,
 85000032558,Spirits,16.3,Deep Net,10|11|12
-85000032879,Wine,4.41,,1|4|6|8|10|12
-85000033319,Wine,4.41,,1|4|6|8|10
-85000033326,Wine,7.56,,1|3|6|9|10
+85000032879,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000033319,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000033326,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000033371,Wine,12.84,,1|3|5|7|9|11
 85000033388,Wine,3.43,,
 85000033395,Wine,3.43,,
@@ -6202,8 +6202,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000034705,Wine,4.05,,2|5|8|11
 85000034828,Spirits,9.09,,
 85000034835,Spirits,14.47,1 free on 20 NAV 1.75 May/July.  Deep $90 invoice All months,10|11|12
-85000034927,Wine,4.41,,1|4|6|8|10|12
-85000035405,Wine,6.76,,2|5|8|10|12
+85000034927,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000035405,Wine,6.76,2 free Apothic CRUSH on 20cs mix/match except Inferno & Red,2|5|8|10|12
 85000035764,Spirits,16.22,DEEP NET.  SOND deep net,9|10|11|12
 85000035795,Wine,1.91,,
 85000035801,Wine,1.91,,
@@ -6211,20 +6211,20 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000036082,Wine,8.09,,
 85000036099,Spirits,17.7,Deep Net,11
 85000036150,Spirits,9.09,,
-85000036181,Wine,7.56,,1|3|6|9|10
+85000036181,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000036358,Wine,8.09,,
 85000036365,Wine,8.09,,
 85000036976,Wine,4.92,,9|10|11|12
 85000036990,Wine,4.92,,9|10|11|12
 85000037003,Wine,13.42,,
-85000037126,Wine,7.42,,9
+85000037126,Wine,7.42,1 Free on 11cs,9
 85000037393,Spirits,17.7,Deep Net,11
 85000037522,Wine,6.09,,
 85000037539,Wine,6.09,,
 85000037584,Wine,1.91,,
 85000037591,Wine,1.91,,
-85000037607,Wine,4.41,,1|4|6|8|10|12
-85000037614,Wine,7.56,,1|3|6|9|10
+85000037607,Wine,4.41,ON Month Deep Net $51.85 ( Off Month Deep Net $56),1|4|6|8|10|12
+85000037614,Wine,7.56,2 FREE ON 22,1|3|6|9|10
 85000037621,Wine,13.52,,
 85000037652,Spirits,16.22,DEEP NET.  SOND deep net,9|10|11|12
 85000037669,Wine,12.84,,1|3|5|7|9|11
@@ -6238,7 +6238,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000039533,Wine,6.76,,
 85000040058,Spirits,16.3,Deep Net,10|11|12
 85000040065,Spirits,22.7,6 bottles free on every 16cs of High Noon 12pk.  May/Aug 1/10,5|8|10|12
-85000040119,Wine,8.09,,1|3|4|7|9|12
+85000040119,Wine,8.09,NEW DEEP NET,1|3|4|7|9|12
 85000040195,Spirits,16.3,Deep Net,10|11|12
 85000040201,Spirits,4.59,Deep Net,
 85000040645,Wine,1.81,,
@@ -6270,7 +6270,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 85000043073,Spirits,16.3,Deep Net,5|8
 85000043080,Spirits,16.97,Deep Net,8|9
 85000043127,Wine,1.81,,
-85000043318,Wine,12.42,,11|12
+85000043318,Wine,12.42,Deep net,11|12
 85000046647,Wine,6.18,,
 850000571006,Wine,12.92,,
 850001901116,Spirits,33.88,,
@@ -6536,12 +6536,12 @@ upc,Department,Buyer Cost,Deal,Buy Months
 850052364113,Wine,30.71,,
 850052364342,Wine,9.54,,
 850052364359,Wine,10.17,,
-850052711030,Wine,4.72,,6|9|11
-850052711276,Wine,4.72,,6|9|11
-850052711283,Wine,4.72,,6|9|11
-850052711290,Wine,4.72,,6|9|11
-850052711306,Wine,4.72,,6|9|11
-850052711313,Wine,4.72,,6|9|11
+850052711030,Wine,4.72,DEEP NET JUNE,6|9|11
+850052711276,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
+850052711283,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
+850052711290,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
+850052711306,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
+850052711313,Wine,4.72,"DEEP NET March, May, Aug",6|9|11
 850052711993,Wine,24.27,,
 850054342003,Spirits,30.13,,
 850054342010,Spirits,33.88,,
@@ -6709,7 +6709,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 850786006075,Spirits,22.68,Case 1,
 850786006464,Spirits,22.68,Case 1,
 850826008168,Spirits,45.18,Case 1,
-850832004260,Wine,7.02,,
+850832004260,Wine,7.02,12 on 50 (prosecco cannot be free good),
 850832004277,Wine,8.15,,
 8508629,Wine,7.31,,
 850887004109,Spirits,31.0,,
@@ -6843,7 +6843,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 851702005219,Spirits,31.25,,
 851702005240,Spirits,26.25,,
 851702005356,Spirits,46.25,,
-851718000338,Wine,7.42,,9
+851718000338,Wine,7.42,1 Free on 11cs,9
 851718000536,Wine,13.02,,
 851718000604,Wine,18.18,,
 851718000628,Wine,10.09,,
@@ -7233,10 +7233,10 @@ upc,Department,Buyer Cost,Deal,Buy Months
 855439000738,Spirits,3.96,,
 8556006,Wine,6.18,,
 855622000019,Wine,31.31,,5|7|10|12
-855622000118,Wine,31.31,,4|6|8
+855622000118,Wine,31.31,"1 free Like Free Good on 3 cases of Belle Gloss C&T, Dairyman or Las Alturas",4|6|8
 855622000811,Wine,31.31,,5|7|10|12
 855622000910,Wine,12.65,,4|6|8
-855622000996,Wine,31.31,,4|6|8
+855622000996,Wine,31.31,"1 free Belle Gloss C&T Free Good on 3 cases M/M of Belle Gloss C&T, Dairyman, Las Alturas or 25th Anniversary",4|6|8
 855675002299,Spirits,14.37,,
 855675002381,Spirits,14.37,,
 855675002404,Spirits,14.37,,
@@ -7355,9 +7355,9 @@ upc,Department,Buyer Cost,Deal,Buy Months
 856146006730,Spirits,51.42,,
 8561707,Wine,8.85,,
 8561804,Wine,14.03,,
-856184006112,Wine,10.65,,4|6|8|10|12
-856184006211,Wine,16.65,,4|6|8|10|12
-856184006310,Wine,10.65,,4|6|8|10|12
+856184006112,Wine,10.65,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8|10|12
+856184006211,Wine,16.65,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8|10|12
+856184006310,Wine,10.65,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8|10|12
 856221001063,Wine,8.46,,
 856246002045,Wine,26.09,,
 856246002052,Wine,16.09,,
@@ -7723,10 +7723,10 @@ upc,Department,Buyer Cost,Deal,Buy Months
 859764007356,Wine,11.99,,
 859775001237,Wine,8.79,,
 8598604,Wine,8.85,,
-859889006005,Wine,31.31,,4|6|8
-859889006111,Wine,62.63,,4|6|8
-859889006210,Wine,17.98,,4|6|8
-859889006302,Wine,17.98,,4|6|8
+859889006005,Wine,31.31,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
+859889006111,Wine,62.63,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
+859889006210,Wine,17.98,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
+859889006302,Wine,17.98,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
 859889006906,Wine,17.98,,
 859975003000,Spirits,13.0,,
 859975003017,Spirits,13.0,,
@@ -7849,9 +7849,9 @@ upc,Department,Buyer Cost,Deal,Buy Months
 860008925152,THC,9.82,,
 860008925190,THC,8.01,,
 860009016200,Spirits,7.0,,
-860009046009,Wine,11.31,,4|6|8
-860009046030,Wine,9.98,,4|6|8
-860009046122,Wine,11.31,,
+860009046009,Wine,11.31,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
+860009046030,Wine,9.98,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,4|6|8
+860009046122,Wine,11.31,2 free Boen Tri-App Pinot Noir on 8 Cases M/M all Copper Cane Portfolio,
 860009203235,Spirits,37.0,,
 860009203280,Spirits,66.5,case 1,
 860009203297,Spirits,37.0,case 1,
@@ -8123,8 +8123,8 @@ upc,Department,Buyer Cost,Deal,Buy Months
 863655000074,Spirits,37.92,,
 863950924,Wine,11.93,,
 86395094510,Wine,4.51,,
-86395094558,Wine,4.4,,
-86395095005,Wine,5.78,,
+86395094558,Wine,4.4,Case 1,
+86395095005,Wine,5.78,Case 1 on Invoice,
 86395170207,Wine,7.92,,
 86395170405,Wine,7.92,,
 86395350005,Wine,6.34,,
@@ -8246,7 +8246,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 86867293168,Spirits,4.25,,
 86867881723,Spirits,6.2,,
 86867881761,Spirits,4.25,,
-86891014555,Wine,18.43,,
+86891014555,Wine,18.43,Case 1,
 86891020327,Wine,21.4,,
 86891022871,Wine,20.34,,3|5|8|9|11|12
 86891023601,Wine,18.09,,
