@@ -89,6 +89,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 12354007666,Wine,8.76,,3|5|6|9|11|12
 12354015494,Wine,12.1,,
 12354016552,Wine,8.76,,3|5|6|9|11|12
+12354019140,Wine,8.76,15cs purchase in a month,3|5|6|9|11|12
 12354071209,Wine,56.19,,
 12354071834,Wine,22.19,,
 12354081840,Wine,5.43,,
@@ -8528,7 +8529,7 @@ upc,Department,Buyer Cost,Deal,Buy Months
 87236565008,Spirits,32.17,,
 87236565107,Spirits,29.67,Case 1 Pricing,
 87236565206,Spirits,18.46,,
-87236700362,Spirits,26.83,Case 1,
+87236700362,Spirits,28.0,Case 1,
 87236700386,Spirits,42.93,,
 87236701253,Spirits,46.5,,
 87236950019,Spirits,33.83,,
