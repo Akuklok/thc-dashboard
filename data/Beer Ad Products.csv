@@ -9,7 +9,7 @@ upc,kind,target_wos,week,item
 088076184794,weekly,4.5,2026-11-12,Tanqueray Gin & Tonic RTD 4pk 12oz can
 18200200113,weekly,4.5,2026-11-12,Michelob Ultra
 087692021421,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 8pk 12oz can
-893354001904,weekly,4.5,2026-11-12,Surly Furious 6pk 12oz can
+001027,weekly,4.5,2026-11-12,Surly Furious 16oz can
 087692003854,weekly,4.5,2026-11-12,Twisted Tea Raspberry
 616003203135,weekly,4.5,2026-11-12,Zing Zang RTD Bloody Mary 4pk 12oz can
 703669173619,weekly,4.5,2026-11-12,Klockow 22 Hop Rd Wet Hop Hazy Pale Ale 4pk 16oz can
@@ -79,7 +79,7 @@ upc,kind,target_wos,week,item
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
 094922681836,weekly,4.5,2026-11-12,Weston O'Malley's Irish Cream
-071990301033,weekly,4.5,2026-11-12,Coors Light 16oz can
+071990301286,weekly,4.5,2026-11-12,Coors Light 24pk 16oz can
 034100576530,weekly,4.5,2026-11-12,Miller Lite
 5543400014,weekly,4.5,2026-11-12,Coors Banquet 24pk 16oz can
 087692020288,weekly,4.5,2026-11-12,Sun Cruiser Vodka Iced Tea Classic 4pk 12oz can
@@ -117,7 +117,6 @@ upc,kind,target_wos,week,item
 860012130191,weekly,4.5,2026-11-12,Carbliss Watermelon 4pk 12oz can
 860013475734,weekly,4.5,2026-11-12,Carbliss Backyard Bliss Variety Pack 8pk 12oz can
 860007988837,weekly,4.5,2026-11-12,Carbliss Variety Pack 8pk 12oz can
-850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
 860001338553,weekly,4.5,2026-11-12,Carbliss Black Raspberry 4pk 12oz can
 860001338560,weekly,4.5,2026-11-12,Carbliss Cranberry 4pk 12oz can
 860001338546,weekly,4.5,2026-11-12,Carbliss Lemon Lime 4pk 12oz can
@@ -126,6 +125,7 @@ upc,kind,target_wos,week,item
 860001338584,weekly,4.5,2026-11-12,Carbliss Passion Fruit 4pk 12oz can
 338515,weekly,4.5,2026-11-12,Carbliss Lemon Lime 12oz can
 850076378028,weekly,4.5,2026-11-12,Carbliss Lemon Iced Tea 4pk 12oz can
+850076378066,weekly,4.5,2026-11-12,Carbliss Apple 4pk 12oz can
 850076378110,weekly,4.5,2026-11-12,Carbliss Cocktail Blackberry Moscow Mule 4pk 12oz can
 850076378127,weekly,4.5,2026-11-12,Carbliss Cocktail Margarita 4pk 12oz can
 850076378134,weekly,4.5,2026-11-12,Carbliss Cocktail Mango Margarita 4pk 12oz can
