@@ -1,42 +1,42 @@
 ==========================================================================
-  RECOMMENDED OTHER ORDER          Sunday, Dec 20, 2026
+  RECOMMENDED OTHER ORDER          Monday, Dec 21, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $     22,949
-  Coverable by transfer .......  $     13,552   (59%)
-  NET BUY from vendors ........  $      6,036   <- the order
+  Gross need (all stores) .....  $     22,836
+  Coverable by transfer .......  $     13,491   (59%)
+  NET BUY from vendors ........  $      6,301   <- the order
 
-  58 items   |   9,666 units to buy   |   3,038 units to rebalance
-  Transfers: 307 moves  -  238 urgent (91 stockouts, 147 under 2wk), 69 routine
+  60 items   |   9,280 units to buy   |   2,996 units to rebalance
+  Transfers: 306 moves  -  237 urgent (91 stockouts, 146 under 2wk), 69 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 8 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 9 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           1286u/1286cs       $0   1286     0   OUT
-   2  Second Harvest Heartland Donation    6701u/6701cs       $0   6701     0   OUT
+   1  Non-Refundable Transaction           1215u/1215cs       $0   1215     0   OUT
+   2  Second Harvest Heartland Donation    6394u/6394cs       $0   6394     0   OUT
    3  Fever Tree Lemon Tonic 4pk 6.7oz bt  1u/1cs             $0      1     0   OUT
    4  Lemon/Limes                          1u/1cs             $0      1     0   OUT
-   5  Zyn Pouch 6mg Cool Mint              30u/6cs          $252     32     0   OUT
-   6  Monster Juice Mango Loco 16oz can    13u/13cs           $0     13     0   OUT
-   7  Zyn Pouch 6mg Wintergreen            35u/7cs          $294     36     0   OUT
+   5  Zyn Pouch 6mg Cool Mint              25u/5cs          $210     27     0   OUT
+   6  Monster Juice Mango Loco 16oz can    12u/12cs           $0     12     0   OUT
+   7  Zyn Pouch 6mg Wintergreen            35u/7cs          $294     35     0   OUT
    8  Velo Pouch 9mg Wintergreen           70u/14cs         $589     70     0   OUT
    9  Velo Peppermint 9mg                  25u/5cs          $210     23     0   OUT
-  10  Sprite Winter Spiced Cranberry Zero  8u/4cs            $77      9     0   OUT
+  10  Sprite Winter Spiced Cranberry Zero  8u/4cs            $77      7     0   OUT
   11  Charm Social Tonic Lemon Ginger 12o  10u/10cs          $24     10     0   OUT
-  12  Virginia Slim Menthol Silver         6u/6cs            $84      6     0   OUT
-  13  Velo Smooth 9mg                      5u/1cs            $42      5     0   OUT
-  14  Bag Fee                              331u/331cs         $0    331     0   OUT
+  12  Bag Fee                              321u/321cs         $0    321     0   OUT
+  13  Virginia Slim Menthol Silver         5u/5cs            $70      5     0   OUT
+  14  Velo Smooth 9mg                      5u/1cs            $42      4     0   OUT
   15  Coke Holiday Creamy Vanilla 12pk 12  4u/2cs            $39      5     0   OUT
   16  VacuVin Aerator                      1u/1cs             $7      1     0   OUT
-  17  Zyn Ultra Wintergreen Blast 9mg      5u/1cs            $43      4     0   OUT
-  18  Diet Pepsi 1.25L                     12u/1cs           $24     10     0   OUT
+  17  Diet Pepsi 1.25L                     12u/1cs           $24     10     0   OUT
+  18  Zyn Ultra Wintergreen Blast 9mg      5u/1cs            $43      3     0   OUT
   19  Nan's Spicy Bloody Mix 32oz          1u/1cs             $8      1     0   OUT
-  20  Tip Item                             316u/316cs         $0    316     0   OUT
-  ...and 38 more in the full list.
+  20  Tip Item                             306u/306cs         $0    306     0   OUT
+  ...and 40 more in the full list.
 
-  NEEDS REVIEW (8 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (9 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Fever Tree Lemon Tonic 4pk 6.7oz btl      No cost data - verify price; Margin over 95% - check retail
@@ -44,7 +44,8 @@
     Monster Juice Mango Loco 16oz can         No cost data - verify price; Margin over 95% - check retail
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
-    MN Ice Shard                              Seasonal - last year ~16/wk vs 10 now, buy ahead?
+    MN Ice Shard                              Seasonal - last year ~16/wk vs 9 now, buy ahead?
+    MN Ice Cylinder                           Seasonal - last year ~6/wk vs 4 now, buy ahead?
 
   BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
-    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 30u)
+    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 27u)
