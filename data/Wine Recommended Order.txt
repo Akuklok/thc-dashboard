@@ -2,92 +2,90 @@
   RECOMMENDED WINE ORDER          Wednesday, Dec 23, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 22 - refreshes automatically)
+  Gross need (all stores) .....  $    232,904
+  Coverable by transfer .......  $    106,769   (46%)
+  NET BUY from vendors ........  $    297,391   <- the order
 
-  Gross need (all stores) .....  $    235,653
-  Coverable by transfer .......  $    106,700   (45%)
-  NET BUY from vendors ........  $    281,226   <- the order
-
-  294 items   |   29,800 units to buy   |   11,724 units to rebalance
-  Transfers: 1,358 moves  -  1218 urgent (596 stockouts, 622 under 2wk), 140 routine
+  291 items   |   31,286 units to buy   |   11,794 units to rebalance
+  Transfers: 1,392 moves  -  1189 urgent (521 stockouts, 668 under 2wk), 203 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 185 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 179 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  90+ Cellars DOC Prosecco Lot 50 (si  336u/14cs        $912    330     0   OUT
-   2  Shania White 3L Box                  15u/5cs          $170     15     0   OUT
-   3  Papi Sauvignon Blanc 750ml Case      1u/1cs             $0      1     0   OUT
-   4  Soon Hari Apple-Mango Soju 375ml     20u/1cs           $93     27     0   OUT
-   5  Ch du Costis Bourdeaux 750ml         12u/1cs          $128      9     0   OUT
-   6  Dom du Rin du Bois Touraine Sauvign  12u/1cs           $52      7     0   OUT
-   7  LaMarca Prosecco 187ml               48u/2cs          $167     24     0   OUT
-   8  Groth Cabernet Sauvignon 750ml       2u/2cs            $76      2     0   OUT
-   9  Scaia Veneto Bianco 750ml            12u/1cs          $124      7     0   OUT
-  10  J Friederich Zeller Schwarze 750ml   12u/1cs           $71     11     0   OUT
-  11  Barefoot Rose 1.5L                   6u/1cs            $43      5     0   OUT
-  12  Sutter Home Red Moscato 187ml        12u/2cs           $56      9     0   OUT
-  13  Menage A Trois Pinot Grigio 750ml    12u/1cs           $83      7     0   OUT
-  14  Gallo Moscato 1.5L                   6u/1cs            $39      4     0   OUT
-  15  Dalho Soju Shot Lychee 34 375ml      12u/1cs           $45      8     0   OUT
-  16  Staglin Estate Chardonnay 750ml      1u/1cs            $59      1     0   OUT
-  17  Pigro Trentino Pinot Grigio          2u/2cs            $17      2     0   OUT
-  18  Vigin Moscato d' Asti 750ml          1u/1cs            $10      1     0   OUT
-  19  Indian Island Wita-Pa/ D             2u/2cs            $22      2     0   OUT
-  20  Barefoot Pinot Noir 250ml            18u/3cs          $108     17     0   0.2
-  ...and 274 more in the full list.
+   1  Croft Porto 2009 750ml               1u/1cs             $0      1     0   OUT
+   2  Sutter Home Red Moscato 187ml        6u/1cs            $28      8     0   OUT
+   3  90+ Cellars DOC Prosecco Lot 50 (si  312u/13cs        $847    320     0   OUT
+   4  Papi Sauvignon Blanc 750ml Case      1u/1cs             $0      1     0   OUT
+   5  LaMarca Prosecco 187ml               48u/2cs          $168     26     0   OUT
+   6  Ch du Costis Bourdeaux 750ml         12u/1cs          $128      9     0   OUT
+   7  Groth Cabernet Sauvignon 750ml       2u/2cs            $76      2     0   OUT
+   8  Scaia Veneto Bianco 750ml            12u/1cs          $124      7     0   OUT
+   9  J Friederich Zeller Schwarze 750ml   12u/1cs           $71     11     0   OUT
+  10  Barefoot Rose 1.5L                   6u/1cs            $43      5     0   OUT
+  11  Menage A Trois Pinot Grigio 750ml    12u/1cs           $83      7     0   OUT
+  12  Gallo Moscato 1.5L                   6u/1cs            $39      4     0   OUT
+  13  Dalho Soju Shot Lychee 34 375ml      12u/1cs           $45      8     0   OUT
+  14  Staglin Estate Chardonnay 750ml      1u/1cs            $59      1     0   OUT
+  15  Pigro Trentino Pinot Grigio          2u/2cs            $17      2     0   OUT
+  16  Vigin Moscato d' Asti 750ml          1u/1cs            $10      1     0   OUT
+  17  Indian Island Wita-Pa/ D             2u/2cs            $22      2     0   OUT
+  18  Gallo White Zinfandel 1.5L           6u/1cs            $40      7     0   0.6
+  19  Shania White 3L Box                  15u/5cs          $183     15     0   0.7
+  20  Livingston Red Rose 1.5L             6u/1cs            $52      4     0   0.9
+  ...and 271 more in the full list.
 
-  NEEDS REVIEW (185 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (179 items the system isn't fully sure about - check before ordering):
+    Croft Porto 2009 750ml                    No cost data - verify price; Margin over 95% - check retail
     Papi Sauvignon Blanc 750ml Case           No cost data - verify price; Margin over 95% - check retail
-    Soon Hari Apple-Mango Soju 375ml          Off buy-month - confirm timing
     LaMarca Prosecco 187ml                    Off buy-month - confirm timing
     Barefoot Rose 1.5L                        Off buy-month - confirm timing
     Gallo Moscato 1.5L                        Seasonal - last year ~2/wk vs 1 now, buy ahead?
-    Barefoot Pink Moscato 1.5L                Off buy-month - confirm timing
     Barefoot Moscato 1.5L                     Off buy-month - confirm timing
-    Barefoot Blueberry Moscato 1.5L           Off buy-month - confirm timing
-    Gallo White Zinfandel 1.5L                Seasonal - last year ~3/wk vs 2 now, buy ahead?
     Barefoot Mango Moscato 1.5L               Off buy-month - confirm timing
-    Barefoot Peach Moscato 1.5L               Off buy-month - confirm timing
-    Barefoot Riesling 1.5L                    Off buy-month - confirm timing
-    Black Box Buttery Chardonnay 3L Box       Off buy-month - confirm timing
-    Black Box Deep Dark Cabernet 3L Box       Off buy-month - confirm timing
-    Soon Hari Strawberry Soju 375ml           Off buy-month - confirm timing
-    ...and 170 more (see Needs Review tab).
+    Mark West Cabernet Sauvignon 750ml        Off buy-month - confirm timing
+    Barefoot Pink Moscato 1.5L                Off buy-month - confirm timing
+    Black Box Red Elegance 3L Box             Off buy-month - confirm timing
+    Joel Gott Light Bubbles Sauv Blanc 750ml  Off buy-month - confirm timing
+    Apothic Red 750ml                         Large buy ($4,631) - confirm; Buy-month stock-up ($4,631 to next deal) - confirm
+    Belle Glos Pinot Noir Las Alturas 750ml   Buy-month stock-up ($2,193 to next deal) - confirm
+    Barefoot Moscato 750ml                    Buy-month stock-up ($452 to next deal) - confirm
+    Bota Box Redvolution 3L Box               Margin looks off - check retail/cost
+    ...and 164 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (44 discontinued items still selling/low - run down stock):
-    AVA Grace Sauvignon Blanc 750ml             (would have bought 12u)
+  BEING REMOVED - DO NOT REORDER (45 discontinued items still selling/low - run down stock):
     Alexander Valley Vineyards Cab Sauv 750ml   (would have bought 12u)
-    Avaline White 750ml                         (would have bought 12u)
+    Bogle Cabernet Sauvignon 750ml              (would have bought 36u)
     Cannonball Chardonnay 750ml                 (would have bought 4u)
     Cavit Pinot Grigio 1.5L                     (would have bought 6u)
     Cavit Pinot Grigio 750ml                    (would have bought 24u)
     ChocoVine 750ml                             (would have bought 12u)
     Daou Cabernet Sauvignon 750ml               (would have bought 48u)
-    Franzia Cab Sauv 5L Box                     (would have bought 32u)
-    Franzia Chardonnay 5L Box                   (would have bought 92u)
+    Dom du Rin du Bois Touraine Sauvignon Blan  (would have bought 12u)
+    Franzia Cab Sauv 5L Box                     (would have bought 16u)
+    Franzia Chardonnay 5L Box                   (would have bought 72u)
+    Franzia Chillable Red 3L Box                (would have bought 6u)
     Franzia Chillable Red 5L Box                (would have bought 32u)
-    Franzia Crisp White 5L Box                  (would have bought 80u)
-    Franzia Moscato 5L Box                      (would have bought 52u)
-    Franzia Pink Moscato 5L Box                 (would have bought 16u)
-    Franzia Pinot Grigio 5L Box                 (would have bought 120u)
-    ...and 29 more (see Being Removed tab).
+    Franzia Crisp White 5L Box                  (would have bought 64u)
+    Franzia Moscato 5L Box                      (would have bought 48u)
+    Franzia Pink Moscato 5L Box                 (would have bought 24u)
+    ...and 30 more (see Being Removed tab).
 
-  WAIT FOR BUY-MONTH (16 routine deal items out of their buy month - $12,477 cheaper to buy in-month):
-    Barefoot Cab Sauv 1.5L                      Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+  WAIT FOR BUY-MONTH (22 routine deal items out of their buy month - $19,607 cheaper to buy in-month):
+    Barefoot Apple Moscato 1.5L                 Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Blueberry Moscato 1.5L             Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Barefoot Chardonnay 1.5L                    Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
-    Barefoot Pear Moscato 1.5L                  Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
-    Barefoot Pineapple Moscato 1.5L             Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Peach Moscato 1.5L                 Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Pinot Grigio 1.5L                  Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Riesling 1.5L                      Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot Strawberry Moscato 1.5L            Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
+    Barefoot White Zin 1.5L                     Wait for buy-month (Jan, Mar, Jun, Sep, Oct)
     Black Box Brilliant Cabernet 3L Box         Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
+    Black Box Buttery Chardonnay 3L Box         Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
+    Black Box Cab Sauv 3L Box                   Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Black Box Chardonnay 3L Box                 Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
+    Black Box Deep Dark Cabernet 3L Box         Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Black Box Merlot 3L Box                     Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
     Black Box Pinot Grigio 3L Box               Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    Black Box Pinot Noir 3L Box                 Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    Black Box Riesling 3L Box                   Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    Black Box Sauvignon Blanc 3L Box            Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    Black Box Tart Tangy Sauvignon Blanc 3L Bo  Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    Mark West Pinot Noir 750ml                  Wait for buy-month (Sep)
-    Pine Ridge Chen Blanc/Viognier 750ml        Wait for buy-month (Feb, May, Aug, Oct, Nov)
-    SeaGlass Pinot Gris 750ml                   Wait for buy-month (Oct, Nov)
-    ...and 1 more (see Buy-Month Wait tab).
+    ...and 7 more (see Buy-Month Wait tab).
