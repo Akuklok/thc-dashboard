@@ -9,7 +9,7 @@ upc,kind,target_wos,week,item
 088076184794,weekly,4.5,2026-11-12,Tanqueray Gin & Tonic RTD 4pk 12oz can
 18200200113,weekly,4.5,2026-11-12,Michelob Ultra
 087692021421,weekly,4.5,2026-11-12,Sun Cruiser Lemonade Iced Tea 8pk 12oz can
-001027,weekly,4.5,2026-11-12,Surly Furious 16oz can
+893354001515,weekly,4.5,2026-11-12,Surly Furious 12pk 12oz can
 087692003854,weekly,4.5,2026-11-12,Twisted Tea Raspberry
 616003203135,weekly,4.5,2026-11-12,Zing Zang RTD Bloody Mary 4pk 12oz can
 703669173619,weekly,4.5,2026-11-12,Klockow 22 Hop Rd Wet Hop Hazy Pale Ale 4pk 16oz can
@@ -75,7 +75,7 @@ upc,kind,target_wos,week,item
 001605,weekly,4.5,2026-11-12,Pryes Miraculum Midwest IPA
 850013268047,weekly,4.5,2026-11-12,Pryes Course Correct 4pk 16oz can
 810171362766,weekly,4.5,2026-11-12,Super Lyte Arctic Chill Variety Pack 8pk 12oz can
-865137000138,weekly,4.5,2026-11-12,Sociable Cider Werks Road Rash 4pk 16oz can
+865137000169,weekly,4.5,2026-11-12,Sociable Cider Werks Training Wheel 4pk 12oz can
 850018947015,weekly,4.5,2026-11-12,Wild State Variety Pack 8pk 12oz can
 089540409962,weekly,4.5,2026-11-12,Kahlua RTD White Russian 4pk 12oz can
 094922681836,weekly,4.5,2026-11-12,Weston O'Malley's Irish Cream
@@ -188,6 +188,7 @@ upc,kind,target_wos,week,item
 635985801979,weekly,4.5,2026-11-12,White Claw Vodka Soda Variety 8pk 12oz can
 635985803669,weekly,4.5,2026-11-12,White Claw Peach 19.2oz can
 635985200284,weekly,4.5,2026-11-12,White Claw Ruby Grapefruit 6pk 12oz can
+635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
 100423,weekly,4.5,2026-11-12,White Claw Black Cherry 16oz can
 100478,weekly,4.5,2026-11-12,White Claw Mango 16oz can
 635985000044,weekly,4.5,2026-11-12,White Claw Surge Cranberry 16oz can
@@ -216,5 +217,4 @@ upc,kind,target_wos,week,item
 635985800361,weekly,4.5,2026-11-12,White Claw Watermelon 12pk 12oz can
 635985800385,weekly,4.5,2026-11-12,White Claw Watermelon 19.2oz can
 635985800774,weekly,4.5,2026-11-12,White Claw Surge Blood Orange
-635985800804,weekly,4.5,2026-11-12,White Claw Surge Variety Pack 12pk 12oz can
 025569142008,weekly,4.5,2026-11-12,Summit Nialas Ambler N/A 6pk 12oz can
