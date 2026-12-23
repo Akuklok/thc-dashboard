@@ -1,35 +1,20 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Cottage Grove,1042207,083120103691,Franzia Sunset Blush 5L Box,664304,4,1.0,47.27,47.27,
-Chanhassen,1042224,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Cottage Grove,1042225,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Plymouth,1042226,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Rosemount,1042227,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Roseville,1042228,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-St. Louis Park,1042229,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Woodbury,1042231,088004025953,William Larue Weller Bourbon 750ml,720065,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Andover,1042222,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Chanhassen,1042224,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Cottage Grove,1042225,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Plymouth,1042226,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Rosemount,1042227,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Roseville,1042228,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-St. Louis Park,1042229,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Vadnais Heights,1042230,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Woodbury,1042231,088004027841,George T Stagg Bourbon 750ml,720066,3,0.33,371.25,123.75,Southern BTAC Allocations 2026
-Andover,1042222,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-Chanhassen,1042224,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-Cottage Grove,1042225,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-Plymouth,1042226,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-St. Louis Park,1042229,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,1.67,427.5,712.5,Southern BTAC Allocations 2026
-Vadnais Heights,1042230,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-Woodbury,1042231,089319123679,Old Rip Van Winkle 10yr 750ml,325021,3,0.33,427.5,142.5,Southern BTAC Allocations 2026
-St. Louis Park,1042229,089319123723,Pappy Van Winkle's 15yr 750ml,267979,3,1.0,738.0,738.0,Southern BTAC Allocations 2026
-Chanhassen,1042224,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
-Cottage Grove,1042225,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
-Plymouth,1042226,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
-Rosemount,1042227,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
-Roseville,1042228,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
-St. Louis Park,1042229,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
-Vadnais Heights,1042230,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.33,495.0,165.0,Southern BTAC Allocations 2026
-Woodbury,1042231,089319123730,Van Winkle Special Reserve 12yr 750ml,267991,3,0.67,495.0,330.0,Southern BTAC Allocations 2026
-St. Louis Park,1042229,089319123747,Pappy Van Winkle's 20yr 750ml,267974,3,0.33,900.0,300.0,Southern BTAC Allocations 2026
+Plymouth,1042253,080480015206,Bacardi Superior Light Rum 1.75L,298845,6,1.0,102.93,102.93,
+Plymouth,1042253,080480301002,Bombay Sapphire Gin 1.75L,11290,6,1.0,172.5,172.5,
+Plymouth,1042253,080480301026,Bombay Sapphire Gin 750ml,11292,12,1.0,211.0,211.0,
+Plymouth,1042253,080480545406,DOM B&B Liqueur 750ml,28784,12,1.0,308.16,308.16,
+Plymouth,1042253,080686934059,Suntory Hibiki Whisky 750ml,389170,6,1.0,450.0,0.0,
+Plymouth,1042463,083120102892,Franzia Crisp White 5L Box,664289,4,1.0,47.27,47.27,
+Plymouth,1042253,085246139417,Maker's Mark Bourbon 1.75L,9997,6,1.0,242.68,242.68,
+Plymouth,1042463,086891068008,Wairau River Sauvignon Blanc 750ml,643060,12,1.0,136.0,136.0,
+Plymouth,1042368,088352107264,St Brendans Irish Cream 750ml,24442,12,1.0,93.53,93.53,Store Request
+Plymouth,1042253,089540122700,Kahlua Liter,93165,12,1.0,158.67,158.67,
+Plymouth,1042253,089540122717,Kahlua 750ml,93175,12,1.0,267.06,267.06,
+Plymouth,1042253,089540333472,Beefeater Gin 1.75L,600817,6,1.0,134.61,134.61,
+Plymouth,1042253,096749908011,Lunazul Reposado Tequila Liter,186639,12,1.0,183.75,183.75,
+Plymouth,1042463,689352010082,Kim Crawford Sauvignon Blanc Illuminate 750ml,625292,12,1.0,128.4,128.4,
+Plymouth,1042463,816136025370,Avaline Red 750ml,665425,12,1.0,176.0,176.0,
+Plymouth,1042253,850015640032,Teremana Tequila Reposado 750ml,965146,6,1.0,157.5,157.5,
+Plymouth,1042463,852832000174,Mumm Napa Brut Rose 750ml,606007,12,1.0,160.0,160.0,
+Plymouth,1042253,855880008024,On the Rocks Old Fashioned 375ml,918254,12,1.0,103.19,103.19,
+Plymouth,1042463,892931000347,A to Z Pinot Noir 750ml,641899,12,1.0,136.0,136.0,

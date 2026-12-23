@@ -1,11 +1,2 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Minneapolis,1042085,198168590218,El Popo Avila Reposado Tequila 750ml,RevelPopoReposado,6,1.0,270.0,270.0,
-Bloomington,1042201,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
-Minneapolis,1042196,610854005016,Campbeltown Loch Blended Scotch Whisky 700ml,CampbelltownLochBlended,6,0.33,300.0,99.99,Campbeltown Allocation Q4
-Stillwater,1042200,610854006440,Longrow Peated Single Malt Scotch 700ml,LongrowSingleMalt,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Minneapolis,1042196,610854008598,Kilkerran 12 Year Old Single Malt 700ml,Kilkerran12Yr,6,0.17,469.98,78.35,Campbeltown Allocation Q4
-Stillwater,1042071,698450104463,Dos Amigos Tequila Reposado 750ml,DosAmigosReposado,12,1.0,275.63,275.63,
-Bloomington,1041760,761503253347,Lambert de Seyssel NV Petit Royal Brut 750ml,LambertSeysselPetitRoyal,12,1.0,240.0,240.0,Store Request
-Stillwater,1042071,852955008125,Lokal Vodka 1.75L,LokalVodka1.75,6,1.0,108.0,108.0,
-Bloomington,1041752,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,0.0,Distro
-Minneapolis,1041788,897097002020,Jacques Chaput NV Brut Champagne 750ml,Chaput,12,1.0,400.0,400.0,Distro
+Minnetonka,1042443,4260061877256,Battenfeld Spanier Gruner Sylvaner Trocken 750ml,BattenfeldGrunerSylvaner,12,1.0,152.0,152.0,

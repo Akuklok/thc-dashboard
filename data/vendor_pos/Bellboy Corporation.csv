@@ -1,93 +1,44 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Blaine,1042003,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Stillwater,1042054,014800582048,ReaLime Lime Juice 8oz,MIXRLIME,12,1.0,23.76,23.76,
-Blaine,1042003,01667135,Roses Sweetened Lime Juice 12oz,MIXRLJ12,6,1.0,22.4,22.4,
-Blaine,1042003,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Stillwater,1042054,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
-Blaine,1042003,031200200006,Ocean Spray Cranberry Juice,JUIOCC32,12,1.0,36.4,36.4,
-Blaine,1042003,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
-Blaine,1042003,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Stillwater,1042054,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
-Blaine,1042018,080244009236,Buffalo Trace 750ml,8368204,12,20.0,320.0,6400.01,Allocated
-Stillwater,1042024,080244009236,Buffalo Trace 750ml,8368204,12,3.0,320.0,960.0,Allocated
-Blaine,1042003,081753837822,Belvedere Vodka Organic 750ml,8581624,6,1.0,144.0,144.0,
-Stillwater,1042054,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,0.0,
-Blaine,1042003,08727707,Captain Morgan Spiced Rum 375ml,7868312,24,1.0,170.0,170.0,
-Blaine,1042003,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
-Blaine,1042018,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,10.0,295.0,2950.0,Allocated
-Stillwater,1042024,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
-Blaine,1042003,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,
-Stillwater,1042141,088110011307,Johnnie Walker Black 750ml,8063514,12,1.0,298.0,0.0,Store Request
-Blaine,1042003,088110110406,Tanqueray Gin Liter,7273415,12,1.0,231.0,231.0,
-Blaine,1042003,088352123080,Everclear Liter,8590515,12,1.0,169.5,169.5,
-Blaine,1042003,089156001123,SBOC Pimento Martini Olives 10oz,CON80112-6,6,1.0,31.28,31.28,
-Blaine,1042003,089156001314,SBOC Dirty Martini Mix 375ml,con00131,12,1.0,37.35,37.35,
-Blaine,1042018,400000025209,Don Julio 1942 Anejo Tequila 750ml,8491954,6,2.0,595.0,1190.0,Allocated
-Blaine,PO0000004986,660251268705,Azulejos Trophy Antler Head Anejo Tequila 750ml,8499384,2,1.0,300.0,0.0,Allocated
-Blaine,1042003,674545000605,Don Julio Reposado 375ml,8491942,12,1.0,225.0,225.0,
-Blaine,1042003,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,
-Blaine,1042003,791863140513,Fee Brothers Orange Bitters 5oz,mixfob,12,1.0,105.36,105.36,
-Blaine,1041730,810204641103,"90+ Cellars Lot 239 Brunello di Montalcino DOCG, Italy 750ml",2994094,12,1.0,263.5,263.5,Buyer's Select
-Blaine,1041730,810879020135,Ironside Cabernet 750ml,2990264,12,15.0,72.0,1080.0,Buyer's Select
-Stillwater,1041889,810879020135,Ironside Cabernet 750ml,2990264,12,1.0,72.0,72.0,Buyer's Select
-Blaine,1041730,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,2.0,79.5,159.0,Buyer's Select
-Stillwater,1041889,810879020586,90+ Cellars Zinfandel Lot 180 750ml,2990384,12,1.0,79.5,79.5,Buyer's Select
-Blaine,1041730,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
-Stillwater,1041889,810879020593,90+ Cellars Russian River Chardonnay Lot 130 750ml,2990374,12,1.0,106.0,106.0,Buyer's Select
-Blaine,1041730,810879020708,90+ Cellars Lot 50 Prosecco 1.5L,2991726,6,2.0,85.32,170.64,Buyer's Select
-Blaine,1041730,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,6.0,112.0,672.0,Buyer's Select
-Stillwater,1041889,810879020777,90+ Cellars Willamette Valley Pinot Noir Lot 137 750ml,2990364,12,2.0,112.0,224.0,Buyer's Select
-Blaine,1041730,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,4.0,101.84,407.36,Buyer's Select
-Stillwater,1041889,810879020838,90+ Cellars Lot 210 Paso Robles Cabernet Sauvignon  750ml,2993384,12,2.0,101.84,203.68,Buyer's Select
-Blaine,1041730,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,3.0,91.84,275.52,Buyer's Select
-Stillwater,1041889,810879020876,Ironside Reserve Pinot Noir 750ml,2990624,12,2.0,91.84,183.68,Buyer's Select
-Blaine,1041730,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,3.0,78.0,234.0,Buyer's Select
-Stillwater,1041889,810879020883,90+ Cellars Chianti Riserva DOCG,2990304,12,1.0,78.0,78.0,Buyer's Select
-Blaine,1042007,810879021361,Steel 43 Vodka 1.75L,8574409,6,7.0,103.0,721.0,Buyer's Select
-Stillwater,1042120,810879021361,Steel 43 Vodka 1.75L,8574409,6,1.0,103.0,103.0,Buyer's Select
-Blaine,1042007,810879021378,Steel 43 Vodka 750ml,8574404,12,3.0,100.0,300.0,Buyer's Select
-Blaine,1042007,810879021385,Steel 43 Vodka 50ml,8574408,120,1.0,85.0,85.0,Buyer's Select
-Blaine,1041730,810879021422,90+ Cellars Muscadet Sevre et Maine Sur Lie,2990344,12,1.0,90.0,90.0,Buyer's Select
-Blaine,1041730,810879021477,90+ Cellars Lambrusco 750ml,2990144,12,2.0,77.84,155.68,Buyer's Select
-Blaine,1041730,810879021538,90+ Cellars Lot 175 Rioja,2990324,12,2.0,79.37,158.74,Buyer's Select
-Blaine,1042007,810879021743,Wheel Horse Rye Whiskey 750ml,8360804,6,1.0,113.0,113.0,Buyer's Select
-Blaine,1041730,810879021903,90+ Cellars Montepulciano d'Abruzzo Lot 188 750ml,2990404,12,1.0,78.0,78.0,Buyer's Select
-Blaine,1042007,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,4.0,163.0,652.0,Buyer's Select
-Stillwater,1042120,810879022054,Zarpado Blanco Tequila 750ml,8498724,12,1.0,163.0,163.0,Buyer's Select
-Blaine,1042007,810879022085,Buddy's American Vodka 1.75L,8574449,6,5.0,78.0,390.0,Buyer's Select
-Blaine,1041730,810879022320,90+ Cellars Vinho Verde 750ml,2992604,12,2.0,64.0,128.0,Buyer's Select
-Blaine,1042007,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,2.0,102.0,204.0,Buyer's Select
-Stillwater,1042120,810879023631,Zarpado Reposado Tequila 750ml,8498734,6,2.0,102.0,204.0,Buyer's Select
-Blaine,1042007,810879023679,North Cross Triple Wood Irish Whiskey 750ml,7462104,6,1.0,74.0,74.0,Buyer's Select
-Stillwater,1041889,810879024911,Ironside Chardonnay 750ml,2991854,12,1.0,71.84,71.84,Buyer's Select
-Blaine,1041730,810879025734,90+ Cellars 2022 Lot 217 Chablis 750ml,2994024,12,1.0,192.0,192.0,Buyer's Select
-Stillwater,1042120,810879027141,Zarpado Anejo 750ml,8498744,6,1.0,136.0,136.0,Buyer's Select
-Blaine,1042007,810879027165,Flyer Vodka 1.75L,8574469,6,4.0,65.0,260.0,Buyer's Select
-Stillwater,1042120,810879027165,Flyer Vodka 1.75L,8574469,6,1.0,65.0,65.0,Buyer's Select
-Blaine,1042007,810879028353,Gunner Vodka 1.75L,8574579,6,2.0,63.0,126.0,Buyer's Select
-Blaine,1042003,850027414089,Panache Cider Brut Classic 750ml,850027414089,12,1.0,120.0,120.0,
-Blaine,1042003,850027414096,Panache Cider Brut Classic 375ml,850027414096,12,1.0,72.0,72.0,
-Blaine,1042003,852546003096,Tonka Vodka 1.75L,8563009,6,5.0,90.0,450.0,
-Blaine,1042003,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
-St. Louis Park,PO0000005004,860008354617,Lost Superior Minnesota Delight 750ml,8342014,6,1.0,138.0,0.0,
-Blaine,1041730,894655001037,90+ Cellars Sauvignon Blanc Marlborough 750ml,2992404,12,3.0,77.84,233.52,Buyer's Select
-Blaine,1041730,894655001228,90+ Cellars Lot 92 Merlot 750ml,2990544,12,3.0,77.84,233.52,Buyer's Select
-Blaine,1041730,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
-Stillwater,1041889,894655001259,90+ Cellars Cab Sauv Rutherford/Napa 750ml,2990204,12,1.0,141.37,141.37,Buyer's Select
-Blaine,1041730,894655001396,90+ Cellars French Fusion 750ml,2990134,12,2.0,79.37,158.74,Buyer's Select
-Stillwater,1041889,894655001396,90+ Cellars French Fusion 750ml,2990134,12,1.0,79.37,79.37,Buyer's Select
-Blaine,1041730,894655001426,90+ Cellars Old Vine Malbec 750ml,2990414,12,3.0,79.37,238.11,Buyer's Select
-Blaine,1041730,894655001440,90+ Cellars 2019 Lot 26 Barolo 750ml,2994004,12,1.0,213.5,213.5,Buyer's Select
-Stillwater,1041889,894655001488,90+ Cellars Lot 162 Cotes Du Rhone 750ml,2990574,12,1.0,79.5,79.5,Buyer's Select
-Blaine,1041730,894655001518,90+ Cellars Rose 750ml,2993304,12,1.0,79.37,79.37,Buyer's Select
-Stillwater,1041889,894655001518,90+ Cellars Rose 750ml,2993304,12,2.0,79.37,158.74,Buyer's Select
-Blaine,1041730,894655001600,90+ Cellars Pinot Grigio Trentino 750ml,2992204,12,9.0,78.0,702.0,Buyer's Select
-Blaine,1041730,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,2.0,81.32,162.64,Buyer's Select
-Stillwater,1041889,894655001679,90+ Cellars Sparkling Rose 750ml,2993374,12,1.0,81.32,81.32,Buyer's Select
-Blaine,1041730,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,17.0,81.32,1382.45,Buyer's Select
-Stillwater,1041889,894655001686,90+ Cellars DOC Prosecco Lot 50 750ml,2991724,12,1.0,81.32,81.32,Buyer's Select
-Stillwater,1041889,894655001716,90+ Cellars Cab Sauv California Lot 225 750ml,2990214,12,1.0,79.37,79.37,Buyer's Select
-Stillwater,1041889,894655001822,90+ Cellars Sauvignon Blanc Cali 750ml,2992414,12,2.0,78.0,156.0,Buyer's Select
-Blaine,1041730,894655001860,90+ Cellars Riesling Mosel 750ml,2992304,12,5.0,78.0,390.0,Buyer's Select
-Blaine,1041730,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,3.0,123.37,370.11,Buyer's Select
-Stillwater,1041889,894655001945,90+ Cellars RR Pinot Noir 750ml,2990604,12,1.0,123.37,123.37,Buyer's Select
+Stillwater,1042270,014800516470,Clamato Tomato Cocktail 64oz,MIXMCHG,8,1.0,47.98,47.98,
+Bloomington,1042366,01667135,Roses Sweetened Lime Juice 12oz,MIXRLJ12,6,1.0,22.4,22.4,Store Request
+Andover,1042287,029929115411,Licor 43 750ml,8289314,12,1.0,255.0,0.0,
+Rosemount,1042471,032085296559,NBA Can Cooler,CWS2965,1,1.0,3.5,3.5,
+Andover,1042287,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Rosemount,1042289,070655901304,Mr & Mrs T Bloody Mary Liter,MIXMMTBMLTR-6,6,1.0,27.5,27.5,
+Andover,1042287,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,0.0,
+Rosemount,1042289,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,198.0,
+Chanhassen,1042280,080244009236,Buffalo Trace 750ml,8368244,12,5.0,320.0,1600.0,Allocated
+Rosemount,1042283,080244009236,Buffalo Trace 750ml,8368244,12,7.0,320.0,2240.0,Allocated
+Stillwater,1042284,080244009236,Buffalo Trace 750ml,8368244,12,5.0,320.0,1600.0,Allocated
+Chanhassen,1042359,080432112908,Monkey 47 Gin Liter,7292015,6,0.5,320.0,160.0,Store Request
+Chanhassen,1042420,080960100682,Readers Riesling 750ml,1146054,12,2.0,92.0,184.0,Store Request
+Stillwater,1042270,081753837822,Belvedere Vodka Organic 750ml,8581624,6,1.0,144.0,144.0,
+Ramsey,1042304,082000742005,Captain Morgan 100 Proof 1.75L,7868329,6,1.0,140.3,140.3,
+Rosemount,1042289,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,153.95,
+Andover,1042287,082000771562,Crown Royal Regal Apple 750ml,6163204,12,2.0,230.0,0.0,
+Ramsey,1042304,082000771562,Crown Royal Regal Apple 750ml,6163204,12,1.0,230.0,230.0,
+Rosemount,1042289,082000771562,Crown Royal Regal Apple 750ml,6163204,12,1.0,230.0,230.0,
+Stillwater,1042270,082000771562,Crown Royal Regal Apple 750ml,6163204,12,1.0,230.0,230.0,
+Ramsey,1042304,082000776598,Crown Royal Vanilla 750ml,6163214,12,1.0,230.0,230.0,
+Chanhassen,1042355,083664869213,Reyka Vodka 750ml,8511014,6,1.0,89.0,89.0,
+Osseo,1042307,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
+Bloomington,1042323,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,1.0,295.0,295.0,Allocated
+Chanhassen,1042280,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
+Osseo,1042325,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,1.0,295.0,295.0,Allocated
+Ramsey,1042326,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,4.0,295.0,1180.0,Allocated
+Rosemount,1042283,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,4.0,295.0,1180.0,Allocated
+Stillwater,1042284,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
+Bloomington,1042323,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,1.0,305.0,305.0,Allocated
+Chanhassen,1042280,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,2.0,305.0,610.0,Allocated
+Osseo,1042325,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,2.0,305.0,610.0,Allocated
+Ramsey,1042326,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,1.0,305.0,305.0,Allocated
+Rosemount,1042283,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,3.0,305.0,915.0,Allocated
+Stillwater,1042284,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,3.0,305.0,915.0,Allocated
+Rosemount,1042289,089156001369,SBOC Blue Cheese Stuffed 5oz,CON001369,6,1.0,25.65,25.65,
+Rosemount,1042289,187229127289,Luxardo Maraschino Cherries 12oz,7274050,12,1.0,175.0,175.0,
+Osseo,1042307,721059707510,Espolon Reposado Tequila 750ml,8440184,12,1.0,270.0,270.0,
+Chanhassen,1042355,721059957502,Russell's Reserve 10yr 750ml,8364514,6,1.0,195.0,195.0,
+Andover,1042287,787790209645,Loon Liquors Old Fashioned 750ml,8331004,6,1.0,106.0,0.0,
+Chanhassen,1042355,787790209645,Loon Liquors Old Fashioned 750ml,8331004,6,1.0,106.0,106.0,
+Andover,1042287,855400005038,Jackson Morgan Salted Caramel Cream 750ml,7177114,6,1.0,111.0,0.0,
+Bloomington,1042346,855400005038,Jackson Morgan Salted Caramel Cream 750ml,7177114,6,1.0,111.0,111.0,

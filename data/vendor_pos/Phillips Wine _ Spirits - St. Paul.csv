@@ -1,33 +1,17 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Minneapolis,1042038,00851091006231,Buzzballz Biggies Snowglobe 1.75L,1718524,3,4.0,45.0,180.0,Closeout
-Minneapolis,1042041,00851091006231,Buzzballz Biggies Snowglobe 1.75L,1718524,3,4.0,0.0,0.0,Free Goods
-Minneapolis,1042041,00857641002517,Buzzballz Elf 187ml,1500831,24,4.0,0.0,0.0,Free Goods
-Minneapolis,1042038,00857641002517,Buzzballz Elf 187ml,1500831,24,4.0,51.45,205.8,Closeout
-Minneapolis,1041931,021296006507,Paul Masson Grande Amber Traveler,000022939,12,1.0,72.0,72.0,
-Minneapolis,1041931,050200003295,Sunny D Vodka Seltzer 4pk 12oz can,1860346,6,1.0,48.75,48.75,
-Minneapolis,1041931,080686294023,2 Gingers Liter,000019543,12,1.0,196.5,196.5,
-Minneapolis,1041931,080686294030,2 Gingers 50ml,000020104,96,1.0,64.0,64.0,
-Minneapolis,1041794,082242010450,Bota Box Cabernet Sauvignon 3L Box,001360875,3,1.0,44.0,0.0,
-Minneapolis,1041794,082242012362,Bota Box Pinot Noir 3L Box,001147004,3,1.0,44.0,44.0,
-Minneapolis,1041794,082242012935,Bota Box Sauvignon Blanc 3L Box,1608424,3,1.0,44.0,44.0,
-Minneapolis,1041789,082242013253,Bota Box Pinot Grigio 3L Box,001924757,3,1.0,0.0,0.0,Free Goods
-Minneapolis,1041794,082242016049,Bota Box Nighthawk Gold Sauv Blanc 3L Box,001931902,3,1.0,44.0,44.0,
-Minneapolis,1041794,082242016056,Bota Box Redvolution 3L Box,001137405,3,1.0,44.0,44.0,
-Minneapolis,1041794,082242018685,Bota Box Brightside Sauv Blanc/PG 3L Box,1467290,3,1.0,44.0,44.0,
-Minneapolis,1041931,087116018099,Phillips Vodka 1.75L,000040311,6,5.0,63.03,315.15,
-Minneapolis,1041931,087116048621,Phillips Peppermint 60pf Liter,000064758,12,2.0,108.78,217.56,
-Minneapolis,1041931,088004076573,Buzzballz Chiller Pink Lemonsqueezy 187ml,1635330,24,1.0,51.45,51.45,
-Minneapolis,1041931,088004076603,Buzzballz Biggie Pink Lemonsqueezy 1.75L,1894127,3,3.0,45.0,135.0,
-Minneapolis,1042038,088004089757,BuzzBallz Chillers Frankentini 187ml,1702676,24,4.0,51.45,205.8,Closeout
-Minneapolis,1042041,088004089757,BuzzBallz Chillers Frankentini 187ml,1702676,24,4.0,0.0,0.0,Free Goods
-Minneapolis,1041931,616003814225,Zing Zang Bloody Mary Mix 32oz,001616877,12,1.0,44.07,44.07,
-Minneapolis,1041931,721094199752,Gosling's Diet Ginger Beer 6pk 12oz can,1739707,4,3.0,16.77,50.31,
-Minneapolis,1041931,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,0.0,
-Minneapolis,1041931,851091006200,Buzzballz Biggies Tequila 'Rita 1.75L,1573924,3,1.0,45.0,45.0,
-Minneapolis,1041931,851091006217,Buzzballz Biggies Strawberry 'Rita 1.75L,1283694,3,1.0,45.0,45.0,
-Minneapolis,1041931,851091006347,BuzzBallz Biggies Berry Cherry Limeade 1.75L,1709950,3,5.0,45.0,180.0,
-Minneapolis,1042041,851091006774,Buzzballz Cookie Nookie 187ml,1375288,24,4.0,0.0,0.0,Free Goods
-Minneapolis,1042038,851091006774,Buzzballz Cookie Nookie 187ml,1375288,24,4.0,51.45,205.8,Closeout
-Minneapolis,1041931,857641002654,Buzzballz Strawberry 'Rita Chiller 187ml,1944597,24,1.0,51.45,51.45,
-Minneapolis,1041931,857674007985,BuzzBallz Berry Cherry Limeade 187ml,1190439,24,1.0,51.45,51.45,
-Minneapolis,1041794,876153004093,Castello del Poggio Prosecco 750ml,1753735,12,1.0,88.0,0.0,
+Stillwater,1042525,031259008929,Yellow Tail Chardonnay 750ml,000859006,12,1.0,64.0,0.0,
+Stillwater,1042525,081584013105,K J Vintner's Chardonnay 750ml,1121762,12,1.0,120.37,0.0,
+Stillwater,1042525,082242010412,Bota Box Cabernet Sauvignon 500ml,1947239,12,1.0,40.0,0.0,
+Stillwater,1042525,082242010450,Bota Box Cabernet Sauvignon 3L Box,001360875,3,1.0,44.0,0.0,
+Stillwater,1042525,082242011013,Bota Box Chardonnay 500ml,001601610,12,1.0,40.0,0.0,
+Stillwater,1042525,082242013314,Bota Box Pinot Grigio 500ml,001136664,12,1.0,40.0,0.0,
+Stillwater,1042525,082242016063,Bota Box Nighthawk Blk Bourbon Cabernet 3L Box,001735130,3,1.0,44.0,0.0,
+Stillwater,1042525,082242016094,Bota Box Nighthawk Black Lush Pinot Noir 3L Box,001358275,3,1.0,44.0,0.0,
+Stillwater,1042525,082242016780,Bota Box Breeze Pinot Grigio 3L Box,001887584,3,1.0,44.0,0.0,
+Stillwater,1042525,085200005796,SeaGlass Pinot Gris 750ml,000020359,12,1.0,90.32,0.0,
+Stillwater,1042363,087116048577,Phillips Creme De Cacao Liter,000064725,12,1.0,121.56,0.0,Store Request
+Stillwater,1042302,628451773108,Empress 1908 Gin 750ml,001753921,6,1.0,162.0,162.0,
+Stillwater,1042302,850003574103,Two Chicks New Fashioned 4pk 12oz can,001711623,6,1.0,49.45,49.45,
+Stillwater,1042302,850008153129,Campo Bravo Plata 50ml,1046867,72,1.0,50.0,50.0,
+Stillwater,1042525,861518002647,Rancho La Gloria Lime Maragrita RTD 1.5L,001945801,6,1.0,64.0,0.0,
+Stillwater,1042302,899682002842,Filthy Red Cherry 8oz,000027230,12,1.0,67.08,67.08,
