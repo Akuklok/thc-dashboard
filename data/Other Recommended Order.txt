@@ -1,30 +1,30 @@
 ==========================================================================
-  RECOMMENDED OTHER ORDER          Wednesday, Dec 23, 2026
+  RECOMMENDED OTHER ORDER          Thursday, Dec 24, 2026
 ==========================================================================
 
-  Gross need (all stores) .....  $     24,923
-  Coverable by transfer .......  $     13,810   (55%)
-  NET BUY from vendors ........  $      7,427   <- the order
+  Gross need (all stores) .....  $     28,306
+  Coverable by transfer .......  $     15,622   (55%)
+  NET BUY from vendors ........  $      9,002   <- the order
 
-  63 items   |   9,409 units to buy   |   3,093 units to rebalance
-  Transfers: 321 moves  -  258 urgent (101 stockouts, 157 under 2wk), 63 routine
+  66 items   |   9,890 units to buy   |   3,425 units to rebalance
+  Transfers: 340 moves  -  282 urgent (113 stockouts, 169 under 2wk), 58 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 8 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 10 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Non-Refundable Transaction           1209u/1209cs       $0   1209     0   OUT
-   2  Second Harvest Heartland Donation    6239u/6239cs       $0   6239     0   OUT
+   1  Non-Refundable Transaction           1271u/1271cs       $0   1271     0   OUT
+   2  Second Harvest Heartland Donation    6333u/6333cs       $0   6333     0   OUT
    3  Coors N/A 0.0 12pk 12oz can          2u/1cs            $23      2     0   OUT
    4  Tasting Reservation                  1u/1cs             $0      1     0   OUT
    5  Middletons Black & Mild Single       25u/1cs           $37     23     0   OUT
    6  Velo Pouch 9mg Wintergreen           70u/14cs         $589     70     0   OUT
    7  Velo Pouch 9mg Spearmint             45u/9cs          $379     47     0   OUT
    8  Velo Peppermint 9mg                  25u/5cs          $210     23     0   OUT
-   9  Sprite Winter Spiced Cranberry Zero  8u/4cs            $77      7     0   OUT
-  10  Charm Social Tonic Lemon Ginger 12o  10u/10cs          $24     10     0   OUT
-  11  Bag Fee                              373u/373cs         $0    373     0   OUT
+   9  Charm Social Tonic Lemon Ginger 12o  11u/11cs          $27     11     0   OUT
+  10  Sprite Winter Spiced Cranberry Zero  8u/4cs            $77      7     0   OUT
+  11  Bag Fee                              393u/393cs         $0    393     0   OUT
   12  Coke Holiday Creamy Vanilla 12pk 12  4u/2cs            $39      5     0   OUT
   13  Velo Smooth 9mg                      5u/1cs            $42      3     0   OUT
   14  Virginia Slim Menthol Silver         3u/3cs            $42      3     0   OUT
@@ -32,19 +32,21 @@
   16  Diet Pepsi 1.25L                     12u/1cs           $24     10     0   OUT
   17  Zyn Ultra Wintergreen Blast 9mg      5u/1cs            $43      3     0   OUT
   18  Nan's Spicy Bloody Mix 32oz          1u/1cs             $8      1     0   OUT
-  19  Monster Juice Mango Loco 16oz can    12u/12cs          $25     12     0   OUT
-  20  Lemon/Limes                          1u/1cs             $0      1     0   OUT
-  ...and 43 more in the full list.
+  19  Swisher Sweets Cigarillo             2u/2cs             $0      2     0   OUT
+  20  Monster Juice Mango Loco 16oz can    9u/9cs            $18      9     0   OUT
+  ...and 46 more in the full list.
 
-  NEEDS REVIEW (8 items the system isn't fully sure about - check before ordering):
+  NEEDS REVIEW (10 items the system isn't fully sure about - check before ordering):
     Non-Refundable Transaction                No cost data - verify price; Margin looks off - check retail/cost
     Second Harvest Heartland Donation         No cost data - verify price; Margin looks off - check retail/cost
     Tasting Reservation                       No cost data - verify price; Margin looks off - check retail/cost
     Bag Fee                                   No cost data - verify price; Margin over 95% - check retail
     Fever Tree Lemon Tonic 4pk 6.7oz btl      No cost data - verify price; Margin over 95% - check retail
+    Swisher Sweets Cigarillo                  No cost data - verify price; Margin over 95% - check retail
+    Monster Juice Mango Loco 16oz can         Seasonal - last year ~4/wk vs 2 now, buy ahead?
     Lemon/Limes                               No cost data - verify price; Margin looks off - check retail/cost
     Tip Item                                  No cost data - verify price; Margin looks off - check retail/cost
     Sprite Winter Spiced Cranberry 12pk 12oz  Seasonal - last year ~4/wk vs 1 now, buy ahead?
 
   BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
-    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 48u)
+    Fever Tree Ginger Beer 8pk 5oz can          (would have bought 51u)
