@@ -1,894 +1,957 @@
 Store,Supplier,Item,Product Code,Store OH,WOS,Order Cases,Order Units,Unit Cost,Order $
-Andover,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,7,0.6,4,48,9.33,448.0
-Andover,Am Craft Spirits,Liber & Co Old Fashioned Syrup 375ml,5061029440401,2,2.9,1,6,13.0,78.0
+Andover,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,5,60,9.33,560.0
+Andover,Am Craft Spirits,Liber & Co Old Fashioned Syrup 375ml,5061029440401,1,1.4,1,6,13.0,78.0
 Andover,Bellboy Corporation,Roses Grenadine Liter,016600000760,-1,-0.6,1,12,5.49,66.0
-Andover,Bellboy Corporation,The Royal Cherry 10oz,071943117131,0,0.0,1,6,3.49,21.0
+Andover,Bellboy Corporation,The Royal Cherry 10oz,071943117131,0,0.0,1,6,3.52,21.0
 Andover,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,2,12,3.79,46.0
 Andover,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,0,0.0,2,16,6.0,96.0
 Andover,Bellboy Corporation,Ocean Spray Orange Juice 32oz,031200007360,0,0.0,1,12,3.53,42.0
+Andover,Bellboy Corporation,Roses Grenadine 12oz,01667436,1,0.4,2,12,3.73,45.0
 Andover,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,2,0.9,1,12,4.42,53.0
-Andover,Bellboy Corporation,Roses Grenadine 12oz,01667436,3,1.4,1,6,3.73,22.0
-Andover,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,3,1.8,1,6,13.22,79.0
-Andover,Bellboy Corporation,Roses Grenadine 25oz,016600001040,6,1.8,1,12,5.87,70.0
+Andover,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,2,1.1,1,6,13.18,79.0
+Andover,Bellboy Corporation,Roses Grenadine 25oz,016600001040,5,1.5,1,12,5.87,70.0
+Andover,Bellboy Corporation,ReaLime 5oz,041409000062,8,1.8,1,24,0.99,24.0
 Andover,Bellboy Corporation,SBOC Pimento Martini Olives 10oz,089156001123,1,2.1,1,6,5.21,31.0
 Andover,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,6,2.1,1,12,3.11,37.0
-Andover,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,11,2.2,1,12,13.79,165.0
-Andover,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,6,3.2,1,12,1.98,24.0
-Andover,Bellboy Corporation,ReaLime 5oz,041409000062,12,3.2,1,24,0.99,24.0
+Andover,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,11,2.6,1,12,13.44,161.0
+Andover,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,6,3.7,1,12,1.98,24.0
 Andover,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,0,0.0,1,6,7.5,45.0
-Andover,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bold & Spicy 1.75L,070655910030,2,1.7,1,6,7.5,45.0
-Andover,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Kickled Mary Bloody Mary Mix 32oz,682131860038,4,2.9,1,12,7.39,89.0
+Andover,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Kickled Mary Bloody Mary Mix 32oz,682131860038,3,1.8,1,12,7.39,89.0
+Andover,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bold & Spicy 1.75L,070655910030,2,2.1,1,6,7.5,45.0
 Andover,"Capitol Beverage Sales, L.P.",Mr Pure Punch 32oz,072718100464,1,0.9,1,12,2.66,32.0
 Andover,"Capitol Beverage Sales, L.P.",Polar Diet Tonic Water w/Lime Liter,071537020670,9,1.1,2,24,0.7,17.0
 Andover,"Capitol Beverage Sales, L.P.",Mr Pure Ruby Red Grapefruit Juice 32oz,072718100075,4,2.9,1,12,2.6,31.0
-Andover,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,25,4.0,1,12,0.77,9.0
-Andover,Dahlheimer Beverage Monticello,1919 Zero Sugar Root Beer 12pk 16oz can,850045698263,1,0.4,5,10,15.32,153.0
-Andover,Dahlheimer Beverage Monticello,Remedy Bloody Mary Mix Liter,804879501176,1,1.1,1,12,5.5,66.0
-Andover,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,-2,-4.3,1,8,3.21,26.0
+Andover,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,23,3.4,1,12,0.77,9.0
+Andover,"Chas A. Bernick, Inc.",Mr Pure Pineapple Juice 16oz btl,072718601077,3,1.4,1,12,1.62,19.0
+Andover,Dahlheimer Beverage Monticello,1919 Zero Sugar Root Beer 12pk 16oz can,850045698263,1,0.4,5,10,15.29,153.0
+Andover,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,-4,-4.3,1,8,3.21,26.0
 Andover,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,-4,-3.4,1,8,3.21,26.0
 Andover,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,-2,-1.7,1,8,3.21,26.0
 Andover,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,-2,-1.4,1,8,3.21,26.0
-Andover,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,-4,-1.0,1,24,2.08,50.0
-Andover,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,-2,-0.5,2,16,3.21,51.0
-Andover,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,-2,-0.4,3,24,3.21,77.0
-Andover,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,-1,-0.3,7,14,9.61,135.0
-Andover,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,0,0.0,2,4,9.65,39.0
-Andover,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,0,0.0,1,8,3.21,26.0
+Andover,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,-5,-1.2,3,24,3.21,77.0
+Andover,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,-5,-1.1,1,24,2.08,50.0
+Andover,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,-3,-0.9,7,14,9.61,134.0
+Andover,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,-1,-0.9,3,6,9.65,58.0
+Andover,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,-1,-0.7,1,8,3.21,26.0
+Andover,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,-3,-0.6,3,24,3.21,77.0
+Andover,Great Lakes Coca-Cola Distribution,Monster Zero Ultra 16oz can,070847012474,2,0.6,1,24,2.09,50.0
 Andover,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,1,1.1,2,4,9.65,39.0
-Andover,Great Lakes Coca-Cola Distribution,Monster Zero Ultra 16oz can,070847012474,4,1.1,1,24,2.09,50.0
-Andover,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,8,1.6,1,24,2.07,50.0
-Andover,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,5,3.1,1,2,9.65,19.0
+Andover,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,7,1.4,1,24,2.07,50.0
+Andover,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,4,2.1,2,4,9.65,39.0
 Andover,Great Lakes Coca-Cola Distribution,Monster Ultra Punk Punch 16oz can,070847899617,3,3.2,1,24,2.11,51.0
 Andover,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,0,0.0,3,36,2.67,96.0
 Andover,Johnson Brothers - St. Paul,Master of Mixes Old Fashioned Liter,070491213326,3,1.6,1,12,3.67,44.0
 Andover,Johnson Brothers - St. Paul,Master of Mixes Margarita 1.75L,070491212770,2,2.1,1,6,6.33,38.0
-Andover,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,9,3.2,1,12,4.0,48.0
+Andover,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,9,3.5,1,12,4.0,48.0
 Andover,Joseph Zimmerley,Perfect Press Margarita Cocktail Mix,860000597524,0,0.0,6,6,17.25,104.0
 Andover,Joseph Zimmerley,Bootleg Cocktail Mix,860000597500,0,0.0,11,11,17.25,190.0
 Andover,Joseph Zimmerley,Luna Paloma Cocktail Mix,860000597517,2,1.7,3,3,17.21,52.0
 Andover,"M Amundson, LLP",Marlboro Silver 100s,02847829,3,0.6,2,20,12.75,255.0
+Andover,"M Amundson, LLP",Marlboro Red Label,02836823,10,3.6,1,10,12.7,127.0
 Andover,Mixly Cocktail Co.,Mixly Mojito Mix 750ml,860015755728,-1,-4.3,1,6,6.0,36.0
-Andover,Pepsi-Cola,Pepsi Diet 2L,012000171765,-1,-0.5,1,8,2.73,22.0
-Andover,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,0,0.0,1,8,2.73,22.0
+Andover,Pepsi-Cola,Pepsi Diet 2L,012000171765,-2,-1.0,2,16,2.73,44.0
+Andover,Pepsi-Cola,MTN Dew Diet 20oz btl,012000001345,-1,-0.4,1,24,1.58,38.0
+Andover,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,0,0.0,1,8,2.72,22.0
+Andover,Pepsi-Cola,Pepsi 2L,012000002304,0,0.0,1,8,2.76,22.0
 Andover,Pepsi-Cola,MTN Dew 20oz btl,012000001314,0,0.0,1,24,1.6,38.0
-Andover,Pepsi-Cola,MTN Dew Diet 20oz btl,012000001345,0,0.0,1,24,1.58,38.0
 Andover,Pepsi-Cola,Diet Dr Pepper 2L,078000083460,4,1.1,2,16,2.65,42.0
 Andover,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,2,1.7,1,8,2.79,22.0
-Andover,Pepsi-Cola,Schweppes Ginger Ale 12pk 12oz can,078000206166,1,2.1,1,2,6.78,14.0
-Andover,Pepsi-Cola,Pepsi 2L,012000002304,2,2.1,1,8,2.76,22.0
 Andover,Pepsi-Cola,Gatorade Gatorlyte Cherry Lime 20oz,052000049008,4,2.1,1,12,1.9,23.0
 Andover,Pepsi-Cola,Lipton Brisk Half & Half Liter,012000034015,5,2.1,1,15,1.68,25.0
 Andover,Pepsi-Cola,Dole Orange Juice 15oz,012000071744,4,2.4,1,12,2.02,24.0
-Andover,Pepsi-Cola,Gatorlyte Lemon Lime 20oz,052000052862,3,2.6,1,12,1.93,23.0
-Andover,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,65,3.6,1,15,1.42,21.0
+Andover,Pepsi-Cola,Gatorlyte Lemon Lime 20oz,052000052862,3,2.6,1,12,1.92,23.0
+Andover,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,59,3.4,1,15,1.42,21.0
+Andover,Pepsi-Cola,Dr. Pepper 2L,078000082463,5,3.6,1,8,2.77,22.0
 Andover,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,0,0.0,2,8,4.21,34.0
+Andover,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,0,0.0,4,16,4.19,67.0
 Andover,Phillips Wine & Spirits - St. Paul,Tres Agaves Bloody Mary Mix Liter,854125003091,0,0.0,1,12,5.87,70.0
 Andover,Phillips Wine & Spirits - St. Paul,Owen's Ginger Beer & Lime 750ml,861965000203,0,0.0,1,12,4.67,56.0
 Andover,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 12pk,721094199844,1,0.6,3,6,9.96,60.0
-Andover,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,0.6,3,12,4.19,50.0
 Andover,Phillips Wine & Spirits - St. Paul,Zing Zang Blazing Bloody Mary 32oz,616003895644,3,2.1,1,6,2.75,17.0
-Andover,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,4,2.9,1,6,4.65,28.0
-Andover,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,8,3.1,1,12,3.37,40.0
-Andover,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,4,3.4,1,6,2.42,15.0
-Andover,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,13,4.0,1,12,2.54,30.0
+Andover,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,4,2.9,1,6,4.63,28.0
+Andover,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 32oz,616003945219,2,2.9,1,12,3.33,40.0
+Andover,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,5,3.1,1,12,5.06,61.0
+Andover,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,3,3.2,1,6,2.35,14.0
+Andover,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,8,3.8,1,12,3.38,41.0
 Andover,SMASHD Drinks LLC,Smashd Party All Night Variety Pack 8pk 12oz can,850042642733,2,2.9,1,3,8.78,26.0
 Andover,Summer Lakes Beverage LLC,Lake Storm Lemonade Cocktail Mix,860000597548,0,0.0,10,10,17.25,172.0
 Andover,"True Brands, Inc.",Gleaming Cocktail Napkin,842094174607,0,0.0,1,4,1.59,6.0
 Andover,"True Brands, Inc.",Shotski Classic Shot Glass by True,876718048074,0,0.0,1,12,1.38,17.0
+Andover,"True Brands, Inc.",2 oz plastic shot glasses,842094181766,2,1.2,1,12,4.19,50.0
+Andover,"True Brands, Inc.",Elegant White and Black Wine Bag,876718002274,2,1.4,1,10,1.76,18.0
 Andover,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,2,1.4,1,20,1.91,38.0
-Andover,"True Brands, Inc.",2 oz plastic shot glasses,842094181766,3,1.6,1,12,4.19,50.0
-Andover,"True Brands, Inc.","16 oz Red Party Cups, 24 pack by True",876718030420,3,2.1,1,12,2.68,32.0
-Andover,"True Brands, Inc.",Elegant White and Black Wine Bag,876718002274,3,2.6,1,10,1.78,18.0
+Andover,"True Brands, Inc.","16 oz Red Party Cups, 24 pack by True",876718030420,3,2.6,1,12,2.68,32.0
 Andover,"True Brands, Inc.",Elegant Black and White Wine Bag,876718002298,4,3.4,1,10,1.95,19.0
-Andover,,Second Harvest Heartland Donation,400000025780,-943,-17.7,213,213,0.0,0.0
-Andover,,Non-Refundable Transaction,NON-REFUNDABLE,-347,-12.8,109,109,0.0,0.0
-Andover,,Fever Tree Light Ginger Beer 8pk 5oz can,812136033131,-2,-1.1,8,8,5.67,45.0
+Andover,,Second Harvest Heartland Donation,400000025780,-947,-18.5,205,205,0.0,0.0
+Andover,,Non-Refundable Transaction,NON-REFUNDABLE,-356,-12.7,112,112,0.0,0.0
 Andover,,MN Ice Rock,865839000238,-1,-0.3,13,13,5.49,71.0
 Andover,,Tip Item,TIP,0,0.0,28,28,0.0,0.0
-Andover,,Nan's Spicy Bloody Mix 32oz,714439500122,0,0.0,1,1,7.58,8.0
 Andover,,Virginia Slim Menthol Silver,02874425,0,0.0,3,3,13.97,42.0
 Andover,,MN Ice Cylinder,865839000221,0,0.0,2,2,5.49,11.0
-Andover,,MN Ice Sphere,865839000283,2,0.6,12,12,6.13,74.0
-Andover,,Winston Gold,01231932,2,1.0,7,7,12.5,88.0
-Andover,,MN Ice Small Bag,865839000252,47,1.6,72,72,1.25,90.0
-Andover,,Marlboro Gold,02838423,48,2.3,37,37,12.82,474.0
+Andover,,Winston Gold,01231932,0,0.0,10,10,0.0,0.0
+Andover,,MN Ice Sphere,865839000283,2,0.6,12,12,6.16,74.0
+Andover,,Fever Tree Light Ginger Beer 8pk 5oz can,812136033131,2,0.9,8,8,5.67,45.0
+Andover,,MN Ice Small Bag,865839000252,29,0.9,100,100,1.25,125.0
+Andover,,Marlboro Gold,02838423,44,2.1,41,41,12.84,526.0
 Blaine,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,0,0.0,1,6,11.97,72.0
-Blaine,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,11,0.7,5,60,9.33,560.0
+Blaine,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,7,0.4,6,72,9.33,672.0
+Blaine,Am Craft Spirits,Liber & Co Old Fashioned Syrup 375ml,5061029440401,1,0.9,1,6,13.0,78.0
 Blaine,Bellboy Corporation,SBOC Pimento Stuffed 5oz,089156001130,0,0.0,1,6,3.6,22.0
-Blaine,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,0,0.0,2,12,13.22,159.0
-Blaine,Bellboy Corporation,The Royal Cherry 10oz,071943117131,0,0.0,3,18,3.49,63.0
+Blaine,Bellboy Corporation,Mr & Mrs T Bloody Mary Liter,070655901304,0,0.0,1,6,4.58,27.0
+Blaine,Bellboy Corporation,Mr & Mrs T Bold & Spicy Liter,070655902301,0,0.0,1,6,4.59,28.0
+Blaine,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,2,12,3.79,46.0
+Blaine,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,0,0.0,2,12,13.18,158.0
+Blaine,Bellboy Corporation,The Royal Cherry 10oz,071943117131,0,0.0,3,18,3.52,63.0
+Blaine,Bellboy Corporation,Roses Grenadine 12oz,01667436,0,0.0,4,24,3.73,90.0
 Blaine,Bellboy Corporation,Spooky Sriracha 32oz,859579004441,0,0.0,1,12,18.72,225.0
 Blaine,Bellboy Corporation,Roses Grenadine Liter,016600000760,0,0.0,1,12,5.49,66.0
-Blaine,Bellboy Corporation,Roses Grenadine 12oz,01667436,1,0.2,4,24,3.73,90.0
-Blaine,Bellboy Corporation,Jose Cuervo  Margarita Salt 6oz,076381123454,1,0.5,1,12,2.23,27.0
-Blaine,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,1,0.7,1,6,3.79,23.0
-Blaine,Bellboy Corporation,Mr & Mrs T Bloody Mary Liter,070655901304,1,0.9,1,6,4.58,27.0
-Blaine,Bellboy Corporation,Fee Brothers Orange Bitters 5oz,791863140513,3,0.9,1,12,8.5,102.0
-Blaine,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,6,1.2,2,24,3.03,73.0
-Blaine,Bellboy Corporation,Roses Sweetened Lime Juice 12oz,01667135,3,1.4,1,6,3.73,22.0
-Blaine,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,4,1.9,1,8,6.0,48.0
-Blaine,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,17,1.9,2,24,13.79,331.0
-Blaine,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,6,2.0,1,12,3.11,37.0
-Blaine,Bellboy Corporation,Mr & Mrs T Bold & Spicy Liter,070655902301,2,2.1,1,6,4.59,28.0
-Blaine,Bellboy Corporation,Indian summer Orange Juice 64oz,041760029368,3,2.6,1,8,6.0,48.0
-Blaine,Bellboy Corporation,ReaLime 5oz,041409000062,12,3.2,1,24,0.99,24.0
-Blaine,Bellboy Corporation,Spooky Old Fashioned 32oz,859579004458,4,3.4,1,12,4.35,52.0
-Blaine,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,10,3.9,1,12,3.83,46.0
-Blaine,"Breakthru Beverage Minnesota Beer, LLC",Coors N/A 0.0 12pk 12oz can,071990001506,-2,-4.3,1,2,11.35,23.0
-Blaine,"Breakthru Beverage Minnesota Beer, LLC",Coors N/A 0.0 6pk 12oz can,071990001520,-1,-4.3,1,4,6.69,27.0
+Blaine,Bellboy Corporation,Jose Cuervo  Margarita Salt 6oz,076381123454,0,0.0,1,12,2.23,27.0
+Blaine,Bellboy Corporation,Fee Brothers Orange Bitters 5oz,791863140513,2,0.6,1,12,8.49,102.0
+Blaine,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,3,0.6,2,24,3.03,73.0
+Blaine,Bellboy Corporation,Roses Sweetened Lime Juice 12oz,01667135,2,1.0,2,12,3.73,45.0
+Blaine,Bellboy Corporation,Roses Grenadine 25oz,016600001040,3,1.3,1,12,5.87,70.0
+Blaine,Bellboy Corporation,Indian summer Orange Juice 64oz,041760029368,2,1.4,1,8,6.0,48.0
+Blaine,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,14,1.5,2,24,13.44,323.0
+Blaine,Bellboy Corporation,SBOC Blue Cheese Stuffed 5oz,089156001369,2,2.1,1,6,4.27,26.0
+Blaine,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,4,2.1,1,8,6.0,48.0
+Blaine,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,6,2.1,1,12,3.11,37.0
+Blaine,Bellboy Corporation,ReaLime 5oz,041409000062,10,2.4,1,24,0.99,24.0
+Blaine,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,4,2.9,1,12,4.58,55.0
+Blaine,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,9,3.2,1,12,3.72,45.0
+Blaine,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,9,3.5,1,12,4.42,53.0
+Blaine,"Breakthru Beverage Minnesota Beer, LLC",Coors N/A 0.0 6pk 12oz can,071990001520,-2,-4.3,1,4,6.69,27.0
 Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bold & Spicy 1.75L,070655910030,0,0.0,1,6,7.5,45.0
 Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Sweet & Sour Liter,070655912300,0,0.0,2,12,4.34,52.0
-Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,4,3.4,1,6,7.5,45.0
-Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Roses Sweetened Lime Liter,016600000739,9,3.9,1,12,6.32,76.0
+Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Sweet & Sour 1.75L,070655910054,1,0.9,1,6,7.26,44.0
+Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,3,2.1,1,6,7.5,45.0
+Blaine,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Roses Sweetened Lime Liter,016600000739,8,3.1,1,12,6.32,76.0
 Blaine,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,-1,-0.5,1,12,2.57,31.0
-Blaine,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,3,0.7,2,24,0.75,18.0
-Blaine,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,16,1.5,3,36,0.77,28.0
+Blaine,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,2,0.5,2,24,0.76,18.0
+Blaine,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,5,1.5,1,12,2.76,33.0
+Blaine,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,16,1.7,2,24,0.77,18.0
+Blaine,"Capitol Beverage Sales, L.P.",Curts Bloody Mary Mix 1 Quart,688677626787,5,1.9,1,12,5.42,65.0
 Blaine,"Capitol Beverage Sales, L.P.",Polar Diet Tonic Water w/Lime Liter,071537020670,12,2.0,2,24,0.7,17.0
-Blaine,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,9,3.2,1,12,2.76,33.0
-Blaine,"Capitol Beverage Sales, L.P.",Curts Bloody Mary Mix 1 Quart,688677626787,7,3.3,1,12,5.42,65.0
+Blaine,"Capitol Beverage Sales, L.P.",Mr Pure Apple Cranberry 32oz,072718101898,7,2.5,1,12,2.54,31.0
 Blaine,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 16oz,072718100709,3,3.2,1,12,0.82,10.0
-Blaine,Dahlheimer Beverage Monticello,1919 Zero Sugar Root Beer 12pk 16oz can,850045698263,0,0.0,1,2,15.32,31.0
-Blaine,Dahlheimer Beverage Monticello,Liquid Ice Blue 4pk 8oz can,858159001030,1,1.4,1,6,6.08,36.0
-Blaine,Dahlheimer Beverage Monticello,Fever Tree Ginger Ale 8pk 5oz can,812136030208,2,2.9,1,3,5.67,17.0
-Blaine,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,2,0.9,1,8,3.21,26.0
+Blaine,Dahlheimer Beverage Monticello,Liquid Ice Blue 4pk 8oz can,858159001030,-1,-0.9,1,6,6.08,36.0
+Blaine,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,1,0.4,2,16,3.21,51.0
 Blaine,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,9,1.9,1,24,2.09,50.0
-Blaine,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,16,3.4,1,8,3.21,26.0
-Blaine,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,8,3.8,1,2,9.65,19.0
-Blaine,Johnson Brothers - St. Paul,Master of Mixes Bloody Mary Liter,070491212251,0,0.0,1,12,1.6,19.0
-Blaine,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,30,2.8,2,24,2.67,64.0
-Blaine,Johnson Brothers - St. Paul,Jose Cuervo Light Marg. Mix 1.75L,811538011181,6,2.9,1,6,4.54,27.0
-Blaine,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,10,3.1,1,6,3.63,22.0
+Blaine,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 12pk 12oz can,049000037111,4,2.1,2,4,9.57,38.0
+Blaine,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,6,2.3,3,6,9.65,58.0
+Blaine,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,14,2.7,1,8,3.21,26.0
+Blaine,Great Lakes Coca-Cola Distribution,Monster Zero Ultra 16oz can,070847012474,10,3.9,1,24,2.09,50.0
+Blaine,Johnson Brothers - St. Paul,Master of Mixes Bloody Mary Liter,070491212251,0,0.0,1,12,1.62,19.0
+Blaine,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,22,1.8,3,36,2.67,96.0
+Blaine,Johnson Brothers - St. Paul,Jose Cuervo Light Marg. Mix 1.75L,811538011181,5,2.1,1,6,4.51,27.0
+Blaine,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,8,2.3,1,6,3.48,21.0
 Blaine,Joseph Zimmerley,Perfect Press Jalapeno Margarita Cocktail Mix,860000597531,0,0.0,8,8,17.22,138.0
 Blaine,Joseph Zimmerley,Luna Paloma Cocktail Mix,860000597517,3,2.1,3,3,17.21,52.0
 Blaine,Joseph Zimmerley,Perfect Press Margarita Cocktail Mix,860000597524,5,3.1,2,2,17.25,34.0
-Blaine,"M Amundson, LLP",Marlboro Menthol,02836124,2,2.9,1,10,13.27,133.0
+Blaine,"M Amundson, LLP",Marlboro Menthol,02836124,2,2.9,1,10,13.28,133.0
+Blaine,Mixly Cocktail Co.,Mixly Mojito Mix 750ml,860015755728,-1,-4.3,1,6,6.0,36.0
 Blaine,Mixly Cocktail Co.,Mixly Skinny Margarita Mix 750ml,860015755735,-1,-4.3,1,6,6.06,36.0
+Blaine,Pepsi-Cola,Schweppes Ginger Ale 12pk 12oz can,078000206166,1,0.7,3,6,6.03,36.0
 Blaine,Pepsi-Cola,Gatorade Gatorlyte Orange 20oz,052000047905,3,1.3,1,12,1.9,23.0
-Blaine,Pepsi-Cola,Schweppes Ginger Ale 12pk 12oz can,078000206166,2,1.7,2,4,6.78,27.0
+Blaine,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,1,1.4,1,2,9.58,19.0
 Blaine,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,7,1.7,1,12,1.92,23.0
-Blaine,Pepsi-Cola,Gatorlyte Glacier Freeze 20oz btl,052000054996,2,2.9,1,12,1.92,23.0
-Blaine,Pepsi-Cola,Celsius Tropical Vibe 12oz can,889392021394,5,3.6,1,12,1.69,20.0
-Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,0,0.0,1,6,2.42,15.0
-Blaine,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,0,0.0,1,12,4.96,59.0
-Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,1,0.1,3,36,2.54,91.0
-Blaine,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,1,0.3,4,16,4.19,67.0
-Blaine,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,1,0.3,1,12,12.06,145.0
+Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,0,0.0,1,4,6.53,26.0
+Blaine,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,0,0.0,4,16,4.19,67.0
+Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,0,0.0,1,6,2.35,14.0
+Blaine,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,0,0.0,1,12,5.06,61.0
+Blaine,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,0,0.0,1,12,12.07,145.0
+Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,1,0.1,3,36,2.51,90.0
+Blaine,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,3,0.5,4,24,4.63,111.0
 Blaine,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,4,1.2,3,12,4.21,51.0
-Blaine,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,6,1.2,3,18,4.65,84.0
-Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,1,1.4,1,4,6.52,26.0
+Blaine,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,3,1.4,1,6,4.43,27.0
 Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 1.75L,616003615167,3,1.6,1,6,6.69,40.0
 Blaine,Phillips Wine & Spirits - St. Paul,Watkins Orange Bitters 4oz,813724025057,3,1.6,1,12,6.29,75.0
-Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,8,2.6,1,6,1.6,10.0
-Blaine,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,5,3.1,1,6,4.44,27.0
+Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Sweet & Sour 32oz,616003112161,1,2.1,1,6,3.67,22.0
+Blaine,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,1,2.1,1,12,3.38,41.0
+Blaine,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,8,2.9,1,6,1.63,10.0
 Blaine,Phillips Wine & Spirits - St. Paul,Tres Agaves Bloody Mary Mix Liter,854125003091,4,3.4,1,12,5.87,70.0
-Blaine,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,6,2.0,1,12,9.0,108.0
-Blaine,Summer Lakes Beverage LLC,Lake Storm Lemonade Cocktail Mix,860000597548,2,1.2,5,5,17.25,86.0
-Blaine,"True Brands, Inc.",Soar - Winged Corkscrew,876718006791,2,2.1,1,12,2.98,36.0
-Blaine,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,5,2.4,1,20,1.91,38.0
+Blaine,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,6,2.1,1,12,9.0,108.0
+Blaine,Summer Lakes Beverage LLC,Lake Storm Lemonade Cocktail Mix,860000597548,2,1.4,4,4,17.25,69.0
+Blaine,"True Brands, Inc.",Soar - Winged Corkscrew,876718006791,1,0.9,1,12,2.98,36.0
+Blaine,"True Brands, Inc.",Maraca Plastic Recipe Shaker In Box,876718021893,2,1.7,1,12,3.92,47.0
+Blaine,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,4,1.7,1,20,1.91,38.0
+Blaine,"True Brands, Inc.",Assorted Retro Drinking Icon Wine Bags,876718032745,3,1.8,1,10,1.62,16.0
 Blaine,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,11,2.5,1,10,0.83,8.0
-Blaine,"True Brands, Inc.",Assorted Retro Drinking Icon Wine Bags,876718032745,4,2.9,1,10,1.62,16.0
+Blaine,"True Brands, Inc.",Football Flask,866740000331,2,2.9,1,4,17.84,71.0
 Blaine,"True Brands, Inc.",20 Red Shot Glasses,842094150915,4,2.9,1,12,1.63,20.0
-Blaine,"True Brands, Inc.",Big Jig: Double Jigger,876718029431,4,3.4,1,12,3.0,36.0
-Blaine,,Second Harvest Heartland Donation,400000025780,-422,-25.1,68,68,0.0,0.0
-Blaine,,Non-Refundable Transaction,NON-REFUNDABLE,-661,-12.4,213,213,0.0,0.0
+Blaine,,Second Harvest Heartland Donation,400000025780,-422,-27.4,62,62,0.0,0.0
+Blaine,,Non-Refundable Transaction,NON-REFUNDABLE,-685,-11.8,233,233,0.0,0.0
 Blaine,,Tasting Reservation,400000017044,-1,-4.3,1,1,0.0,0.0
-Blaine,,Tip Item,TIP,0,0.0,50,50,0.0,0.0
+Blaine,,Mixly Paloma Mix 750ml,860015755766,-1,-4.3,1,1,6.06,6.0
+Blaine,,Tip Item,TIP,0,0.0,56,56,0.0,0.0
 Blaine,,Marlboro Menthol 100s,02836425,0,0.0,1,1,13.02,13.0
-Blaine,,Charm Social Tonic Lemon Ginger 12oz can,400000025568,0,0.0,4,4,2.42,10.0
-Blaine,,MN Ice Sphere,865839000283,0,0.0,5,5,6.13,31.0
+Blaine,,Charm Social Tonic Lemon Ginger 12oz can,400000025568,0,0.0,5,5,2.42,12.0
+Blaine,,MN Ice Sphere,865839000283,0,0.0,5,5,6.16,31.0
 Blaine,,MN Ice Rock,865839000238,0,0.0,10,10,5.49,55.0
-Blaine,,Fever Tree Light Ginger Beer 8pk 5oz can,812136033131,3,0.9,11,11,5.67,62.0
-Blaine,,MN Ice Big Bag,865839000245,30,1.3,60,60,3.5,210.0
-Blaine,,MN Ice Small Bag,865839000252,111,2.7,52,52,1.25,65.0
-Blaine,,Curts Spicy Bloody Mary Mix 1 Quart,688677627890,8,3.1,3,3,5.42,16.0
+Blaine,,MN Ice Big Bag,865839000245,16,0.6,84,84,3.5,294.0
+Blaine,,Fever Tree Light Ginger Beer 8pk 5oz can,812136033131,3,1.0,10,10,5.67,57.0
+Blaine,,Curts Spicy Bloody Mary Mix 1 Quart,688677627890,5,1.5,9,9,5.42,49.0
+Blaine,,MN Ice Small Bag,865839000252,91,2.1,85,85,1.25,106.0
+Blaine,,Romeo y Julieta Reserva Real Toro,076452351687,3,2.6,2,2,5.75,12.0
 Bloomington,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,1,1.4,1,6,11.97,72.0
 Bloomington,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,0,0.0,1,8,6.0,48.0
 Bloomington,Bellboy Corporation,ReaLemon 5oz,014800582178,2,1.2,1,24,0.99,24.0
-Bloomington,Bellboy Corporation,SBOC Pimento Stuffed 5oz,089156001130,1,1.4,1,6,3.6,22.0
-Bloomington,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,1,1.4,1,12,3.83,46.0
+Bloomington,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,1,1.4,1,12,3.72,45.0
+Bloomington,Bellboy Corporation,SBOC Pimento Stuffed 5oz,089156001130,1,2.1,1,6,3.6,22.0
 Bloomington,Bellboy Corporation,Roses Grenadine 12oz,01667436,2,2.9,1,6,3.73,22.0
+Bloomington,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,5,3.6,1,12,4.42,53.0
 Bloomington,"Breakthru Beverage Minnesota Beer, LLC",1919 Root Beer 10pk 7.5oz can,850045698201,0,0.0,1,3,8.41,25.0
 Bloomington,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,10,3.6,1,12,2.57,31.0
 Bloomington,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,0,0.0,3,24,3.21,77.0
+Bloomington,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 20oz,025000058011,3,0.6,1,24,2.08,50.0
 Bloomington,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,2,0.7,2,16,3.21,51.0
-Bloomington,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 20oz,025000058011,4,0.8,1,24,2.07,50.0
 Bloomington,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,2,2.1,1,2,9.65,19.0
+Bloomington,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,6,2.3,1,8,3.21,26.0
 Bloomington,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,9,2.8,1,24,2.09,50.0
-Bloomington,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,7,3.0,1,8,3.21,26.0
 Bloomington,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,16,3.8,1,24,2.07,50.0
 Bloomington,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,0,0.0,1,12,4.0,48.0
 Bloomington,Pepsi-Cola,Alani Nu Purple Cotton Candy 12oz,810175042244,4,1.0,1,12,1.83,22.0
-Bloomington,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,2,1.7,1,12,5.74,69.0
-Bloomington,Red Bull Distribution Company,Red Bull Energy Drink 4pk 8oz can,611269108026,2,2.9,1,6,7.58,46.0
+Bloomington,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,2,1.7,1,12,5.73,69.0
+Bloomington,Red Bull Distribution Company,Red Bull Energy Drink 4pk 8oz can,611269108026,2,2.9,1,6,7.58,45.0
+Bloomington,"True Brands, Inc.",Assorted Retro Drinking Icon Wine Bags,876718032745,2,1.1,1,10,1.62,16.0
 Bloomington,"True Brands, Inc.","16 oz Red Party Cups, 24 pack by True",876718030420,2,1.7,1,12,2.68,32.0
-Bloomington,,Second Harvest Heartland Donation,400000025780,-279,-30.7,37,37,0.0,0.0
-Bloomington,,Non-Refundable Transaction,NON-REFUNDABLE,-93,-8.7,43,43,0.0,0.0
+Bloomington,,Second Harvest Heartland Donation,400000025780,-279,-34.2,33,33,0.0,0.0
+Bloomington,,Non-Refundable Transaction,NON-REFUNDABLE,-94,-9.4,41,41,0.0,0.0
 Bloomington,,Lime Juice 5oz,787359252020,-1,-4.3,1,1,0.0,0.0
 Bloomington,,Tip Item,TIP,0,0.0,2,2,0.0,0.0
-Bloomington,,MN Ice Sphere,865839000283,0,0.0,1,1,6.13,6.0
+Bloomington,,MN Ice Sphere,865839000283,0,0.0,1,1,6.16,6.0
 Bloomington,,MN Ice Rock,865839000238,0,0.0,5,5,5.49,27.0
 Bloomington,,Mr Pure Cranberry Juice 16oz,072718100709,11,3.9,1,1,0.82,1.0
-Chanhassen,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,8,2.3,1,12,9.33,112.0
+Chanhassen,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,6,1.5,1,12,9.33,112.0
 Chanhassen,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,1,6,3.79,23.0
-Chanhassen,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,4,1.9,1,12,13.79,165.0
-Chanhassen,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,2,2.1,1,6,13.22,79.0
-Chanhassen,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,2.6,1,6,3.49,21.0
+Chanhassen,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,0.9,1,6,13.18,79.0
+Chanhassen,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,4,1.9,1,12,13.44,161.0
+Chanhassen,Bellboy Corporation,Roses Grenadine 12oz,01667436,2,2.1,1,6,3.73,22.0
+Chanhassen,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,2.6,1,6,3.52,21.0
 Chanhassen,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Kickled Mary Bloody Mary Mix 32oz,682131860038,0,0.0,1,12,7.39,89.0
-Chanhassen,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,5,0.9,2,24,0.77,18.0
-Chanhassen,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,2,2.1,1,8,3.21,26.0
+Chanhassen,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,2,0.3,2,24,0.77,18.0
+Chanhassen,"Capitol Beverage Sales, L.P.",Polar Lime Tonic Water Liter,071537020366,2,1.2,1,12,0.85,10.0
+Chanhassen,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,10,3.6,1,12,2.57,31.0
+Chanhassen,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,1,0.9,1,8,3.21,26.0
+Chanhassen,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,3,1.8,1,8,3.21,26.0
 Chanhassen,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,4,2.9,1,2,9.65,19.0
 Chanhassen,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,4,2.9,1,8,3.21,26.0
-Chanhassen,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,25,3.7,1,24,2.08,50.0
+Chanhassen,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,8,3.8,1,2,9.65,19.0
+Chanhassen,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,25,3.8,1,24,2.08,50.0
 Chanhassen,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,7,2.3,1,12,2.67,32.0
-Chanhassen,"M Amundson, LLP",Marlboro Gold Pack 100s,02846529,2,0.5,2,20,12.77,255.0
-Chanhassen,Pepsi-Cola,Ocean Spray Cranberry Juice 15oz,012000021367,-2,-1.0,1,12,1.85,22.0
+Chanhassen,Pepsi-Cola,Ocean Spray Cranberry Juice 15oz,012000021367,-2,-1.1,1,12,1.86,22.0
 Chanhassen,Pepsi-Cola,Pepsi Diet Original 20oz,012000171741,0,0.0,1,24,1.64,39.0
 Chanhassen,Pepsi-Cola,Gatorade Gatorlyte Cherry Lime 20oz,052000049008,1,0.2,2,24,1.9,46.0
 Chanhassen,Pepsi-Cola,Gatorade Gatorlyte Mixed Berry 20oz btl,052000050820,1,0.4,1,12,1.92,23.0
-Chanhassen,Pepsi-Cola,Mountain Dew Kickstart Fruit 16oz can,012000110467,1,0.7,1,12,1.61,19.0
-Chanhassen,Pepsi-Cola,Gatorlyte Lemon Lime 20oz,052000052862,5,1.2,1,12,1.93,23.0
-Chanhassen,Pepsi-Cola,MTN Dew Kickstart Blk Chr 16oz can,012000043000,6,2.0,1,12,1.62,19.0
-Chanhassen,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,5,3.1,1,8,2.73,22.0
+Chanhassen,Pepsi-Cola,Mountain Dew Kickstart Fruit 16oz can,012000110467,1,0.9,1,12,1.61,19.0
+Chanhassen,Pepsi-Cola,Gatorlyte Lemon Lime 20oz,052000052862,4,1.0,2,24,1.92,46.0
+Chanhassen,Pepsi-Cola,MTN Dew Kickstart Blk Chr 16oz can,012000043000,6,2.1,1,12,1.62,19.0
+Chanhassen,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,5,3.1,1,8,2.72,22.0
 Chanhassen,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,5,3.6,1,12,1.92,23.0
 Chanhassen,Phillips Wine & Spirits - St. Paul,Watkins Orange Bitters 4oz,813724025057,-2,-1.7,1,12,6.29,75.0
-Chanhassen,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,1,1.1,1,4,6.52,26.0
+Chanhassen,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,1,1.1,1,4,6.53,26.0
 Chanhassen,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,2.1,1,4,4.19,17.0
-Chanhassen,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,2,2.9,1,12,5.74,69.0
-Chanhassen,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,6,3.7,1,12,3.37,40.0
-Chanhassen,,Non-Refundable Transaction,NON-REFUNDABLE,-184,-11.6,64,64,0.0,0.0
-Chanhassen,,Second Harvest Heartland Donation,400000025780,-1175,-7.4,636,636,0.0,0.0
-Chanhassen,,Tip Item,TIP,0,0.0,17,17,0.0,0.0
-Chanhassen,,American Spirit Yellow,047995855093,4,1.0,12,12,14.34,172.0
-Chanhassen,,MN Ice Rock,865839000238,7,1.0,21,21,5.49,115.0
+Chanhassen,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,2,2.9,1,12,5.73,69.0
+Chanhassen,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,6,3.7,1,12,3.38,41.0
+Chanhassen,,Non-Refundable Transaction,NON-REFUNDABLE,-185,-12.2,61,61,0.0,0.0
+Chanhassen,,Second Harvest Heartland Donation,400000025780,-1202,-7.8,616,616,0.0,0.0
+Chanhassen,,Tip Item,TIP,0,0.0,16,16,0.0,0.0
+Chanhassen,,Double Gift Bag,876718008641,0,0.0,1,1,0.0,0.0
+Chanhassen,,MN Ice Rock,865839000238,2,0.3,30,30,5.49,165.0
+Chanhassen,,MN Ice Sphere,865839000283,5,1.4,9,9,6.16,55.0
 Chanhassen,,MN Ice Shard,865839000276,4,1.9,5,5,5.54,28.0
-Chanhassen,,MN Ice Sphere,865839000283,8,2.9,4,4,6.13,25.0
-Chanhassen,,Marlboro Gold,02838423,12,3.0,4,4,12.82,51.0
+Chanhassen,,MN Ice Small Bag,865839000252,69,3.5,11,11,1.25,14.0
 Cottage Grove,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,1,12,9.33,112.0
 Cottage Grove,Bellboy Corporation,Mr & Mrs T Bloody Mary Liter,070655901304,0,0.0,1,6,4.58,27.0
-Cottage Grove,Bellboy Corporation,Roses Grenadine 12oz,01667436,1,0.4,2,12,3.73,45.0
+Cottage Grove,Bellboy Corporation,Roses Grenadine 12oz,01667436,0,0.0,2,12,3.73,45.0
 Cottage Grove,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,3,1.4,1,8,6.0,48.0
+Cottage Grove,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,1.6,1,6,3.52,21.0
+Cottage Grove,Bellboy Corporation,Twang Lime Beer Salt 1.4oz,023604231076,5,1.6,1,24,1.6,38.0
 Cottage Grove,Bellboy Corporation,Twang Beer Salt 1.4oz,023604231014,2,1.7,1,24,1.6,38.0
-Cottage Grove,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,7,3.0,1,12,4.59,55.0
-Cottage Grove,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,4,3.4,1,6,13.22,79.0
-Cottage Grove,Bellboy Corporation,Twang Lime Beer Salt 1.4oz,023604231076,8,3.4,1,24,1.6,38.0
-Cottage Grove,Bellboy Corporation,The Royal Cherry 10oz,071943117131,5,3.6,1,6,3.49,21.0
+Cottage Grove,Bellboy Corporation,NBA Can Cooler,032085296559,1,2.1,1,1,3.5,4.0
+Cottage Grove,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,2,2.1,1,6,3.79,23.0
+Cottage Grove,Bellboy Corporation,Indian summer Orange Juice 64oz,041760029368,3,2.6,1,8,6.0,48.0
+Cottage Grove,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,7,3.0,1,12,4.58,55.0
+Cottage Grove,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,4,3.4,1,12,3.11,37.0
+Cottage Grove,Bellboy Corporation,Roses Grenadine Liter,016600000760,5,3.6,1,12,5.49,66.0
 Cottage Grove,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,1,0.9,1,6,7.5,45.0
 Cottage Grove,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bold & Spicy 1.75L,070655910030,1,1.1,1,6,7.5,45.0
-Cottage Grove,"Capitol Beverage Sales, L.P.",Lift Bridge Root Beer 4pk 16oz can,685165383054,-1,-2.1,1,6,4.49,27.0
-Cottage Grove,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,5,1.9,1,8,3.21,26.0
+Cottage Grove,"Capitol Beverage Sales, L.P.",Mr Pure Papaya 32oz,072718100488,5,3.6,1,12,2.54,31.0
+Cottage Grove,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,2,0.6,2,16,3.21,51.0
+Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,4,1.7,1,8,3.21,26.0
 Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite 10pk 7.5oz can,049000067248,2,2.1,1,3,9.09,27.0
 Cottage Grove,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,4,2.9,1,8,3.21,26.0
+Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,19,2.9,1,8,3.21,26.0
 Cottage Grove,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,17,3.0,1,8,3.21,26.0
-Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,6,3.2,1,8,3.21,26.0
-Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,21,3.3,1,8,3.21,26.0
-Cottage Grove,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,3,0.8,2,24,2.67,64.0
-Cottage Grove,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,1,1.1,1,12,4.0,48.0
-Cottage Grove,"M Amundson, LLP",Camel Menthol Crush Green,01238838,11,2.8,1,10,12.99,130.0
-Cottage Grove,"M Amundson, LLP",Bic Colored Lighter,070330600065,7,3.0,1,50,1.14,57.0
-Cottage Grove,"M Amundson, LLP",Marlboro Red Label,02836823,6,3.2,1,10,12.71,127.0
-Cottage Grove,"M Amundson, LLP",Marlboro Menthol 72s,02896223,12,3.7,1,10,13.53,135.0
-Cottage Grove,Pepsi-Cola,Schweppes Diet Tonic Liter,078000219456,-3,-0.6,2,30,1.35,41.0
-Cottage Grove,Pepsi-Cola,Mountain Dew 12pk 12oz can,012000809965,0,0.0,2,4,9.44,38.0
-Cottage Grove,Pepsi-Cola,Pepsi Diet 2L,012000171765,0,0.0,1,8,2.73,22.0
-Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,0,0.0,1,8,2.73,22.0
+Cottage Grove,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 12pk 12oz can,049000037111,5,3.6,1,2,9.57,19.0
+Cottage Grove,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,0,0.0,1,12,4.0,48.0
+Cottage Grove,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,0,0.0,2,24,2.67,64.0
+Cottage Grove,Johnson Brothers - St. Paul,Master of Mixes Old Fashioned Liter,070491213326,4,2.4,1,12,3.67,44.0
+Cottage Grove,"M Amundson, LLP",Marlboro Menthol 72s,02896223,11,3.4,1,10,13.53,135.0
+Cottage Grove,"M Amundson, LLP",Marlboro Red Label,02836823,6,3.7,1,10,12.7,127.0
+Cottage Grove,Pepsi-Cola,Schweppes Diet Tonic Liter,078000219456,-5,-0.9,2,30,1.35,41.0
+Cottage Grove,Pepsi-Cola,Mountain Dew 12pk 12oz can,012000809965,0,0.0,2,4,9.43,38.0
+Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,0,0.0,1,8,2.72,22.0
 Cottage Grove,Pepsi-Cola,Diet Pepsi 1.25L,012000171734,0,0.0,1,12,1.99,24.0
+Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 1.25L,078000026399,2,1.1,1,12,1.99,24.0
 Cottage Grove,Pepsi-Cola,Pepsi 2L,012000002304,3,1.8,1,8,2.76,22.0
-Cottage Grove,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,5,1.9,2,8,4.53,36.0
 Cottage Grove,Pepsi-Cola,MTN Dew Diet 20oz btl,012000001345,4,1.9,1,24,1.58,38.0
-Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,2,2.1,1,4,4.98,20.0
+Cottage Grove,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,19,2.0,2,30,1.42,43.0
+Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,2,2.1,1,4,4.94,20.0
 Cottage Grove,Pepsi-Cola,MTN Dew Diet 2L,01274600,2,2.1,1,8,2.65,21.0
-Cottage Grove,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,23,2.7,1,15,1.42,21.0
-Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 12pk 12oz can,078000206166,2,2.9,1,2,6.78,14.0
-Cottage Grove,Pepsi-Cola,Schweppes Tonic 6pk 8oz can,078000032413,2,2.9,1,4,4.29,17.0
+Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 12pk 12oz can,078000206166,2,2.9,1,2,6.03,12.0
+Cottage Grove,Pepsi-Cola,Schweppes Tonic 6pk 8oz can,078000032413,2,2.9,1,4,4.28,17.0
 Cottage Grove,Pepsi-Cola,Mountain Dew Kickstart Orange 16oz can,012000110443,2,2.9,1,12,0.55,7.0
-Cottage Grove,Pepsi-Cola,Schweppes Ginger Ale 1.25L,078000026399,4,2.9,1,12,1.99,24.0
+Cottage Grove,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,5,3.1,1,4,4.54,18.0
 Cottage Grove,Pepsi-Cola,Gatorade Gatorlyte Cherry Lime 20oz,052000049008,3,3.2,1,12,1.9,23.0
-Cottage Grove,Pepsi-Cola,Gatorade Cool Blue 20oz,052000324815,6,3.2,1,24,1.86,45.0
 Cottage Grove,Pepsi-Cola,MTN Dew 2L,012000002335,4,3.4,1,8,2.73,22.0
 Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Blazing Bloody Mary 32oz,616003895644,0,0.0,1,6,2.75,17.0
-Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 32oz,616003945219,0,0.0,1,12,3.34,40.0
-Cottage Grove,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,0,0.0,1,12,12.06,145.0
-Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,4,1.2,2,12,1.6,19.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 32oz,616003945219,0,0.0,1,12,3.33,40.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,0,0.0,1,12,12.07,145.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,2,0.7,2,12,1.63,20.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,4,1.3,1,12,3.38,41.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,1.4,1,4,4.19,17.0
 Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 1.75L,616003615167,1,2.1,1,6,6.69,40.0
-Cottage Grove,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,6,2.3,1,12,3.37,40.0
-Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,7,3.3,1,12,2.54,30.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,3,2.6,1,4,4.21,17.0
+Cottage Grove,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,6,2.6,1,12,2.51,30.0
 Cottage Grove,Red Bull Distribution Company,Red Bull Apple 8oz can,611269002843,4,1.0,1,24,1.92,46.0
-Cottage Grove,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,4,2.9,1,12,9.0,108.0
+Cottage Grove,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,4,3.4,1,12,9.0,108.0
 Cottage Grove,"True Brands, Inc.",Assorted Sweater Wine Bag by Cakewalk,876718032479,0,0.0,1,10,0.67,7.0
-Cottage Grove,,Non-Refundable Transaction,NON-REFUNDABLE,-253,-10.0,101,101,0.0,0.0
-Cottage Grove,,Second Harvest Heartland Donation,400000025780,-3134,-9.8,1282,1282,0.0,0.0
-Cottage Grove,,Newport,02657512,-2,-4.3,2,2,13.53,27.0
+Cottage Grove,,Non-Refundable Transaction,NON-REFUNDABLE,-259,-10.1,103,103,0.0,0.0
+Cottage Grove,,Second Harvest Heartland Donation,400000025780,-3210,-9.8,1317,1317,0.0,0.0
 Cottage Grove,,Tip Item,TIP,0,0.0,7,7,0.0,0.0
-Cottage Grove,,MN Ice Shard,865839000276,0,0.0,5,5,5.54,28.0
-Cottage Grove,,MN Ice Small Bag,865839000252,44,1.1,124,124,1.25,155.0
-Cottage Grove,,MN Ice Cylinder,865839000221,1,2.1,1,1,5.49,5.0
-Cottage Grove,,Marlboro Gold,02838423,40,2.1,36,36,12.82,462.0
+Cottage Grove,,MN Ice Shard,865839000276,0,0.0,3,3,5.54,17.0
+Cottage Grove,,MN Ice Small Bag,865839000252,30,0.7,147,147,1.25,184.0
+Cottage Grove,,Marlboro Gold,02838423,76,4.0,1,1,12.84,13.0
 Minneapolis,Am Craft Spirits,Cry Baby Craig's Hot Sauce 5oz,714439500276,2,0.9,1,12,4.32,52.0
 Minneapolis,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,0,0.0,1,8,6.0,48.0
-Minneapolis,Bellboy Corporation,The Royal Cherry 10oz,071943117131,2,0.8,2,12,3.49,42.0
+Minneapolis,Bellboy Corporation,The Royal Cherry 10oz,071943117131,2,0.8,2,12,3.52,42.0
 Minneapolis,Bellboy Corporation,SBOC Pimento Martini Olives 10oz,089156001123,1,2.1,1,6,5.21,31.0
 Minneapolis,Bellboy Corporation,Roses Grenadine Liter,016600000760,6,2.1,1,12,5.49,66.0
-Minneapolis,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,9,3.5,1,12,4.59,55.0
+Minneapolis,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,9,3.9,1,12,4.58,55.0
+Minneapolis,Bellboy Corporation,ReaLemon 5oz,014800582178,27,3.9,1,24,0.99,24.0
 Minneapolis,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Ginger Ale 8pk 5oz can,812136030208,2,2.1,1,3,5.67,17.0
-Minneapolis,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,4,0.7,2,24,2.64,63.0
-Minneapolis,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,12,1.9,2,24,0.75,18.0
-Minneapolis,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,25,2.2,2,24,0.77,18.0
+Minneapolis,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,4,0.7,2,24,2.65,64.0
+Minneapolis,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,12,1.9,2,24,0.76,18.0
+Minneapolis,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,24,2.1,2,24,0.77,18.0
 Minneapolis,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,16,2.3,1,12,2.76,33.0
-Minneapolis,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,18,3.9,1,12,2.57,31.0
-Minneapolis,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,2,2.1,1,6,2.77,17.0
+Minneapolis,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,17,3.5,1,12,2.57,31.0
+Minneapolis,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,2,2.1,1,6,2.65,16.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,0,0.0,2,4,9.65,39.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Coke Holiday Creamy Vanilla 12pk 12oz can,049000561234,0,0.0,3,6,9.65,58.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry Zero 12pk 12oz can,049000549201,0,0.0,4,8,9.65,77.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry Zero 2L,049000546361,2,0.4,3,24,3.21,77.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry 2L,049000081152,12,1.2,4,32,3.21,103.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,4,1.4,4,8,9.65,77.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,3,1.0,5,10,9.65,96.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry 2L,049000081152,12,1.3,4,32,3.21,103.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Coke Holiday Creamy Vanilla Zero 20oz,04900056129,5,1.4,1,24,2.09,50.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Tropical Mix 12pk 12oz can,049000559071,1,1.5,1,2,9.65,19.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 12pk 12oz can,049000037111,5,1.6,4,8,9.57,77.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,8,1.7,6,12,9.61,115.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,16,1.7,1,24,2.07,50.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Fanta Orange 20oz,049000019162,14,1.8,1,24,2.04,49.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,9,1.9,5,10,9.61,96.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,18,1.9,1,24,2.07,50.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,40,2.0,5,40,3.21,128.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero 20oz,049000040869,14,2.0,1,24,2.09,50.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,16,2.1,2,16,3.21,51.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Seagrams Ginger Ale 2L,072979004181,21,2.7,2,16,3.21,51.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,35,2.8,2,16,3.21,51.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 12pk 12oz can,025000058387,2,2.1,1,2,9.65,19.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,16,2.3,2,16,3.21,51.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,33,2.6,3,24,3.21,77.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry 12pk 12oz can,049000081121,4,2.9,1,2,9.65,19.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero Cherry 20oz,049000047547,14,2.9,1,24,2.06,49.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,68,3.6,1,8,3.21,26.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Seagrams Ginger Ale 2L,072979004181,21,2.9,1,8,3.21,26.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke Zero Cherry 20oz,049000047547,14,2.9,1,24,2.07,50.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,15,3.4,2,4,9.65,39.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,65,3.4,2,16,3.21,51.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,56,3.6,1,8,3.21,26.0
 Minneapolis,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,22,3.6,1,24,2.09,50.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Monster Energy Juice Bad Apple 16oz can,070847899563,20,3.7,1,24,2.09,50.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,59,3.9,1,8,3.21,26.0
-Minneapolis,Great Lakes Coca-Cola Distribution,Coke 20oz,04904403,53,4.0,1,24,2.07,50.0
-Minneapolis,Johnson Brothers - St. Paul,Jose Cuervo Strawberry Margarita Mix 1.75L,811538011143,1,1.1,1,6,4.45,27.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Monster Energy Juice Bad Apple 16oz can,070847899563,20,3.9,1,24,2.09,50.0
+Minneapolis,Great Lakes Coca-Cola Distribution,Coke Cherry 2L,049000050165,25,4.0,1,8,3.19,26.0
+Minneapolis,Johnson Brothers - St. Paul,Jose Cuervo Strawberry Margarita Mix 1.75L,811538011143,1,1.1,1,6,4.72,28.0
 Minneapolis,Johnson Brothers - St. Paul,Master of Mixes Margarita Salt 8oz,070491522923,2,2.9,1,12,1.33,16.0
-Minneapolis,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,17,3.5,1,12,2.67,32.0
-Minneapolis,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,8,3.8,1,12,4.0,48.0
-Minneapolis,"M Amundson, LLP",Middletons Black & Mild Single,070137100188,-1,-0.2,1,25,1.48,37.0
-Minneapolis,"M Amundson, LLP",Zyn Pouch 3mg Spearmint,609249902016,0,0.0,1,5,8.41,42.0
+Minneapolis,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,7,3.0,1,12,4.0,48.0
+Minneapolis,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,16,3.1,1,12,2.67,32.0
+Minneapolis,"M Amundson, LLP",Middletons Black & Mild Single,070137100188,-3,-0.6,1,25,1.48,37.0
 Minneapolis,"M Amundson, LLP",Zyn Ultra Wintergreen Blast 9mg,609249986016,0,0.0,1,5,8.63,43.0
 Minneapolis,"M Amundson, LLP",Velo Smooth 9mg,840170618410,0,0.0,1,5,8.41,42.0
 Minneapolis,"M Amundson, LLP",Velo Peppermint 9mg,840170618236,0,0.0,5,25,8.42,210.0
 Minneapolis,"M Amundson, LLP",Velo Pouch 9mg Spearmint,840170618175,0,0.0,10,50,8.42,421.0
 Minneapolis,"M Amundson, LLP",Velo Pouch 9mg Wintergreen,840170618052,0,0.0,14,70,8.42,589.0
 Minneapolis,"M Amundson, LLP",Syx Spearmint 20mg,850064816266,2,0.3,6,30,7.09,213.0
-Minneapolis,"M Amundson, LLP",Velo Pouch 9mg Mint,840170618113,4,0.3,9,45,8.61,387.0
+Minneapolis,"M Amundson, LLP",Velo Pouch 9mg Mint,840170618113,3,0.3,9,45,8.61,387.0
 Minneapolis,"M Amundson, LLP",Loon Wintergreen 14mg,76461992090,6,1.0,4,20,6.0,120.0
 Minneapolis,"M Amundson, LLP",Zyn Pouch 6mg Cool Mint,609249900029,8,1.2,4,20,8.41,168.0
-Minneapolis,"M Amundson, LLP",Velo Spearmint 6mg,840170618144,11,1.3,5,25,8.61,215.0
 Minneapolis,"M Amundson, LLP",Syx Wild Cherry 6mg,850064816211,1,1.4,1,5,7.09,35.0
-Minneapolis,"M Amundson, LLP",Zyn Pouch 6mg Wintergreen,609249903082,12,1.4,5,25,8.41,210.0
+Minneapolis,"M Amundson, LLP",Velo Spearmint 6mg,840170618144,11,1.4,5,25,8.61,215.0
+Minneapolis,"M Amundson, LLP",Zyn Pouch 6mg Wintergreen,609249903082,12,1.4,5,25,8.47,212.0
 Minneapolis,"M Amundson, LLP",Velo Wintergreen 6mg,840170618021,13,1.7,4,20,8.41,168.0
 Minneapolis,"M Amundson, LLP",Syx Peppermint 20mg,850064816129,14,1.8,4,20,7.09,142.0
-Minneapolis,"M Amundson, LLP",Fre Pouch 12mg Mint,840158608389,49,1.8,13,65,7.61,494.0
-Minneapolis,"M Amundson, LLP",Camel Blue Box,01230739,5,1.9,1,10,13.21,132.0
-Minneapolis,"M Amundson, LLP",Bic Colored Lighter,070330600065,14,1.9,1,50,1.14,57.0
+Minneapolis,"M Amundson, LLP",Fre Pouch 12mg Mint,840158608389,49,1.9,11,55,7.61,418.0
+Minneapolis,"M Amundson, LLP",Bic Colored Lighter,070330600065,14,1.9,1,50,1.15,58.0
+Minneapolis,"M Amundson, LLP",Camel Blue Box,01230739,5,2.1,1,10,13.22,132.0
 Minneapolis,"M Amundson, LLP",Velo Mint 6mg,840170618083,16,2.3,3,15,8.53,128.0
 Minneapolis,"M Amundson, LLP",Velo Pouch 9mg Wild Berry,840170618472,21,2.3,4,20,8.57,171.0
 Minneapolis,"M Amundson, LLP",Zyn Ultra Menthol Ice 11mg,609249982117,7,2.5,1,5,8.63,43.0
-Minneapolis,"M Amundson, LLP",Marlboro 100s,02836328,17,2.5,2,20,12.76,255.0
-Minneapolis,"M Amundson, LLP",Zyn Ultra Fresh Spearmint 9mg,609249987013,2,2.9,1,5,8.63,43.0
-Minneapolis,"M Amundson, LLP",Zyn Pouch 6mg Peppermint,609249901194,11,2.9,1,5,8.41,42.0
-Minneapolis,"M Amundson, LLP",Fre Pouch 12mg Wintergreen,840158608440,88,3.7,2,10,7.61,76.0
+Minneapolis,"M Amundson, LLP",Marlboro 100s,02836328,17,2.6,1,10,12.77,128.0
+Minneapolis,"M Amundson, LLP",Zyn Pouch 6mg Peppermint,609249901194,11,3.4,1,5,8.41,42.0
+Minneapolis,"M Amundson, LLP",Fre Pouch 12mg Wintergreen,840158608440,87,3.8,2,10,7.61,76.0
 Minneapolis,Pepsi-Cola,Starry Caffeine Free Lemon Lime 20oz,012000221514,0,0.0,1,24,1.96,47.0
 Minneapolis,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,1,0.3,2,16,2.79,45.0
 Minneapolis,Pepsi-Cola,Dole Strawberry Lemonade 2L,012000064531,1,0.6,1,8,2.79,22.0
 Minneapolis,Pepsi-Cola,Alani Nu Strawberry Sunrise 12oz can,810030519133,1,0.7,1,12,1.79,21.0
-Minneapolis,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,11,2.0,1,12,1.92,23.0
-Minneapolis,Pepsi-Cola,Starry Caffeine Free Lemon Lime 12pk 12oz can,012000221606,2,2.1,1,2,9.63,19.0
+Minneapolis,Pepsi-Cola,MTN Dew Diet 2L,01274600,4,1.7,1,8,2.65,21.0
+Minneapolis,Pepsi-Cola,Starry Caffeine Free Lemon Lime 12pk 12oz can,012000221606,2,2.1,1,2,9.62,19.0
 Minneapolis,Pepsi-Cola,Alani Nu Purple Cotton Candy 12oz,810175042244,4,2.1,1,12,1.83,22.0
-Minneapolis,Pepsi-Cola,Alani Nu Pink Slush 12oz can,810030518501,5,2.7,1,12,1.83,22.0
-Minneapolis,Pepsi-Cola,Gatorlyte Glacier Freeze 20oz btl,052000054996,30,2.8,2,24,1.92,46.0
+Minneapolis,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,10,2.1,1,12,1.92,23.0
+Minneapolis,Pepsi-Cola,Gatorlyte Glacier Freeze 20oz btl,052000054996,28,2.5,2,24,1.92,46.0
 Minneapolis,Pepsi-Cola,Pepsi Diet 2L,012000171765,12,3.0,1,8,2.73,22.0
+Minneapolis,Pepsi-Cola,Alani Nu Pink Slush 12oz can,810030518501,5,3.1,1,12,1.83,22.0
 Minneapolis,Pepsi-Cola,Alani Nu Cotton Candy 12oz,810030519171,19,3.1,1,12,1.84,22.0
-Minneapolis,Pepsi-Cola,MTN Dew Diet 2L,01274600,6,3.2,1,8,2.65,21.0
-Minneapolis,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,4,1.7,1,12,3.37,40.0
+Minneapolis,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,4,1.7,1,12,3.38,41.0
+Minneapolis,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,2,2.9,1,12,5.06,61.0
 Minneapolis,Red Bull Distribution Company,Red Bull Winter Fuji Apple & Ginger 12oz can,611269002867,0,0.0,1,24,2.45,59.0
-Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 8oz can,611269991000,10,1.4,1,24,1.91,46.0
+Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 8oz can,611269991000,8,1.1,1,24,1.91,46.0
+Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 4pk 8oz can,611269108026,2,1.2,1,6,7.58,45.0
+Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 16oz can,611269546019,10,1.8,2,24,3.18,76.0
+Minneapolis,Red Bull Distribution Company,Red Bull Amber 12oz can,611269001303,8,1.9,1,24,2.4,58.0
 Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 12pk 8oz can,611269426724,1,2.1,1,2,21.8,44.0
-Minneapolis,Red Bull Distribution Company,Red Bull Amber 12oz can,611269001303,9,2.3,1,24,2.4,58.0
-Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 16oz can,611269546019,14,3.0,1,12,3.18,38.0
-Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,26,3.8,1,24,2.44,58.0
+Minneapolis,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,24,3.3,1,24,2.44,58.0
 Minneapolis,SMASHD Drinks LLC,Smashd Mango Margarita 12oz can,850042642740,0,0.0,1,24,0.0,0.0
 Minneapolis,"True Brands, Inc.",Assorted Herringbone Wine Bags,876718034756,2,1.4,1,10,0.98,10.0
-Minneapolis,"True Brands, Inc.",20 Red Shot Glasses,842094150915,40,2.5,2,24,1.63,39.0
-Minneapolis,"True Brands, Inc.","16 oz Red Party Cups, 50 pack by True",842094171217,31,3.7,3,3,4.0,12.0
+Minneapolis,"True Brands, Inc.",20 Red Shot Glasses,842094150915,38,2.4,3,36,1.63,59.0
+Minneapolis,"True Brands, Inc.",Mason Jar Shot Glass Set of 6,842094105076,4,3.4,1,6,2.93,18.0
+Minneapolis,"True Brands, Inc.","16 oz Red Party Cups, 50 pack by True",842094171217,31,3.8,2,2,4.0,8.0
 Minneapolis,,Non-Refundable Transaction,NON-REFUNDABLE,-110,-33.7,14,14,0.0,0.0
-Minneapolis,,Second Harvest Heartland Donation,400000025780,-4051,-10.0,1624,1624,0.0,0.0
+Minneapolis,,Second Harvest Heartland Donation,400000025780,-4075,-10.3,1583,1583,0.0,0.0
 Minneapolis,,Tip Item,TIP,0,0.0,53,53,0.0,0.0
-Minneapolis,,Bag Fee,400000024660,0,0.0,393,393,0.0,0.0
+Minneapolis,,Bag Fee,400000024660,0,0.0,385,385,0.0,0.0
 Minneapolis,,Fever Tree Lemon Tonic 4pk 6.7oz btl,812136031366,0,0.0,1,1,0.0,0.0
 Minneapolis,,Charm Social Tonic Lemon Ginger 12oz can,400000025568,0,0.0,4,4,2.42,10.0
-Minneapolis,,Monster Juice Mango Loco 16oz can,070847029014,0,0.0,10,10,2.05,21.0
-Minneapolis,,Fresca 12pk 12oz can,049000031058,3,1.6,6,6,9.65,58.0
-Minneapolis,,Newport  100,02657318,43,2.6,23,23,13.72,316.0
+Minneapolis,,Monster Juice Mango Loco 16oz can,070847029014,0,0.0,9,9,2.05,18.0
+Minneapolis,,Fresca 12pk 12oz can,049000031058,2,1.0,8,8,9.65,77.0
+Minneapolis,,Newport  100,02657318,40,2.5,24,24,13.72,329.0
+Minneapolis,,MN Ice Big Bag,865839000245,32,3.7,3,3,3.5,10.0
 Minneapolis,,Fanta Pinnapple 2 Ltr,049000050264,8,3.8,1,1,3.21,3.0
-Minneapolis,,Fanta Orange 2 Ltr,049000050257,9,3.9,1,1,3.21,3.0
+Minnetonka,Bellboy Corporation,Ocean Spray Orange Juice 32oz,031200007360,1,1.4,1,12,3.53,42.0
 Minnetonka,Bellboy Corporation,SBOC Pimento Martini Olives 10oz,089156001123,1,2.1,1,6,5.21,31.0
-Minnetonka,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,3.2,1,6,3.49,21.0
+Minnetonka,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,3.2,1,6,3.52,21.0
 Minnetonka,Bellboy Corporation,ReaLime 5oz,041409000062,6,3.7,1,24,0.99,24.0
-Minnetonka,"Capitol Beverage Sales, L.P.",Mr Pure Apple Cranberry 32oz,072718101898,0,0.0,1,12,2.55,31.0
+Minnetonka,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Barritt's Ginger Beer 6pk 12oz can,074993024770,1,2.1,1,4,6.3,25.0
+Minnetonka,"Capitol Beverage Sales, L.P.",Mr Pure Apple Cranberry 32oz,072718101898,0,0.0,1,12,2.54,31.0
 Minnetonka,"Capitol Beverage Sales, L.P.",Polar Diet Tonic Water Liter,071537020694,4,2.9,1,12,0.8,10.0
+Minnetonka,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,5,3.6,1,12,0.77,9.0
 Minnetonka,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,0,0.0,2,4,9.65,39.0
 Minnetonka,Great Lakes Coca-Cola Distribution,Fanta Orange 20oz,049000019162,0,0.0,1,24,2.04,49.0
 Minnetonka,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,3,3.2,1,8,3.21,26.0
-Minnetonka,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,3,3.2,1,12,2.67,32.0
-Minnetonka,Pepsi-Cola,Pepsi 12pk 12oz can,012000809941,0,0.0,1,2,9.61,19.0
-Minnetonka,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,0,0.0,1,4,4.98,20.0
+Minnetonka,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,3,3.2,1,8,3.21,26.0
+Minnetonka,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,2,1.7,1,12,2.67,32.0
+Minnetonka,Pepsi-Cola,Pepsi 12pk 12oz can,012000809941,0,0.0,1,2,9.6,19.0
+Minnetonka,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,0,0.0,1,4,4.94,20.0
 Minnetonka,Pepsi-Cola,Gatorade Gatorlyte Cherry Lime 20oz,052000049008,0,0.0,1,12,1.9,23.0
 Minnetonka,Pepsi-Cola,Starry Caffeine Free Lemon Lime 20oz,012000221514,0,0.0,1,24,1.96,47.0
 Minnetonka,Pepsi-Cola,Pepsi Diet Original 20oz,012000171741,0,0.0,1,24,1.64,39.0
 Minnetonka,Pepsi-Cola,Schweppes Diet Tonic 6pk 8oz,078000032635,2,2.1,1,4,4.51,18.0
 Minnetonka,Pepsi-Cola,Aquafina Water 20oz,01215908,6,2.9,1,24,1.43,34.0
-Minnetonka,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,17,3.8,1,15,1.42,21.0
+Minnetonka,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,16,3.4,1,15,1.42,21.0
 Minnetonka,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,0,0.0,1,4,4.19,17.0
 Minnetonka,Phillips Wine & Spirits - St. Paul,Owen's Ginger Beer & Lime 750ml,861965000203,0,0.0,1,12,4.67,56.0
-Minnetonka,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,2,0.8,1,12,3.37,40.0
+Minnetonka,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,3,1.2,1,12,3.38,41.0
 Minnetonka,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 12pk,721094199844,2,1.4,2,4,9.96,40.0
-Minnetonka,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,1.4,1,6,1.6,10.0
+Minnetonka,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,1.4,1,6,1.63,10.0
+Minnetonka,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,2,2.9,1,12,2.51,30.0
 Minnetonka,"True Brands, Inc.",Hammered Moscow Mule Copper Mugs by True,842094171750,0,0.0,1,6,17.93,108.0
 Minnetonka,"True Brands, Inc.",Burgundy Quilted Faux Leather Single Bottle Bag Cakewalk,842094116393,1,1.1,1,10,1.71,17.0
-Minnetonka,"True Brands, Inc.",Boho Cheers Single Bottle Wine Bag Cakewalk,842094116423,1,1.1,1,10,1.71,17.0
-Minnetonka,"True Brands, Inc.",Garden Party Assorted Wine Bags Cakewalk,842094109449,1,1.4,1,10,1.83,18.0
+Minnetonka,"True Brands, Inc.",Boho Cheers Single Bottle Wine Bag Cakewalk,842094116423,1,1.4,1,10,1.71,17.0
 Minnetonka,"True Brands, Inc.",Assorted Herringbone Wine Bags,876718034756,2,2.1,1,10,0.98,10.0
-Minnetonka,,Second Harvest Heartland Donation,400000025780,-187,-25.0,30,30,0.0,0.0
-Minnetonka,,Non-Refundable Transaction,NON-REFUNDABLE,-104,-16.5,26,26,0.0,0.0
-Minnetonka,,Tip Item,TIP,0,0.0,2,2,0.0,0.0
+Minnetonka,,Second Harvest Heartland Donation,400000025780,-188,-25.2,30,30,0.0,0.0
+Minnetonka,,Non-Refundable Transaction,NON-REFUNDABLE,-104,-17.1,25,25,0.0,0.0
+Minnetonka,,Tip Item,TIP,0,0.0,1,1,0.0,0.0
 Minnetonka,,Charm Social Tonic Lemon Ginger 12oz can,400000025568,0,0.0,2,2,2.42,5.0
-Osseo,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,10,2.1,1,12,9.33,112.0
+Osseo,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,7,1.3,2,24,9.33,224.0
 Osseo,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,1,6,3.79,23.0
-Osseo,Bellboy Corporation,ReaLime 5oz,041409000062,3,1.8,1,24,0.99,24.0
-Osseo,"Capitol Beverage Sales, L.P.",Mr Pure Apple Cranberry 32oz,072718101898,0,0.0,1,12,2.55,31.0
-Osseo,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,0,0.0,1,12,2.64,32.0
+Osseo,Bellboy Corporation,ReaLime 5oz,041409000062,1,0.5,1,24,0.99,24.0
+Osseo,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,0,0.0,1,12,2.65,32.0
 Osseo,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,7,3.3,1,12,0.77,9.0
-Osseo,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,0,0.0,1,6,2.77,17.0
+Osseo,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,0,0.0,1,6,2.65,16.0
 Osseo,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,0,0.0,1,8,3.21,26.0
 Osseo,Great Lakes Coca-Cola Distribution,Minute Maid Orange Juice 12oz btl,025000061530,0,0.0,1,24,1.67,40.0
 Osseo,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,1,0.6,1,8,3.21,26.0
 Osseo,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,1,1.4,1,2,9.65,19.0
-Osseo,"M Amundson, LLP",Marlboro Silver 100s,02847829,0,0.0,1,10,12.75,127.0
-Osseo,"M Amundson, LLP",Bic Colored Lighter,070330600065,0,0.0,1,50,1.14,57.0
+Osseo,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,8,3.8,1,12,2.67,32.0
+Osseo,"M Amundson, LLP",Marlboro Silver 100s,02847829,0,0.0,1,10,12.75,128.0
+Osseo,"M Amundson, LLP",Bic Colored Lighter,070330600065,0,0.0,1,50,1.15,58.0
 Osseo,"M Amundson, LLP",Camel Menthol Crush Silver,01239439,1,0.7,1,10,13.13,131.0
-Osseo,"M Amundson, LLP",Marlboro Gold Pack 100s,02846529,6,1.8,1,10,12.77,128.0
-Osseo,Pepsi-Cola,Gatorade Gatorlyte Watermelon 20oz,052000050622,-1,-0.9,1,12,1.9,23.0
+Osseo,"M Amundson, LLP",Marlboro Gold Pack 100s,02846529,3,0.8,2,20,12.77,255.0
+Osseo,Pepsi-Cola,Gatorade Gatorlyte Mixed Berry 20oz btl,052000050820,-1,-4.3,1,12,1.92,23.0
+Osseo,Pepsi-Cola,Gatorade Gatorlyte Watermelon 20oz,052000050622,-2,-1.4,1,12,1.9,23.0
+Osseo,Pepsi-Cola,Dr. Pepper 2L,078000082463,-1,-0.9,1,8,2.77,22.0
+Osseo,Pepsi-Cola,Starry Lemon Lime 10pk 8oz can,012000221460,0,0.0,1,3,6.17,19.0
 Osseo,Pepsi-Cola,MTN Dew 2L,012000002335,0,0.0,1,8,2.73,22.0
 Osseo,Pepsi-Cola,MTN Dew Diet 2L,01274600,0,0.0,1,8,2.65,21.0
-Osseo,Pepsi-Cola,Dr. Pepper 2L,078000082463,0,0.0,1,8,2.77,22.0
-Osseo,Pepsi-Cola,Ocean Spray Cranberry Juice 15oz,012000021367,1,0.3,2,24,1.85,44.0
-Osseo,Pepsi-Cola,Gatorade Fruit Punch 20oz,052000328660,1,0.6,1,24,1.81,44.0
+Osseo,Pepsi-Cola,Ocean Spray Cranberry Juice 15oz,012000021367,0,0.0,2,24,1.86,45.0
+Osseo,Pepsi-Cola,Gatorade Fruit Punch 20oz,052000328660,1,0.9,1,24,1.81,43.0
+Osseo,Pepsi-Cola,Diet Dr Pepper 2L,078000083460,2,1.2,1,8,2.65,21.0
 Osseo,Pepsi-Cola,Pepsi Diet Original 12pk 12oz can,012000171864,1,1.4,1,2,9.67,19.0
-Osseo,Pepsi-Cola,Diet Dr Pepper 2L,078000083460,3,1.8,1,8,2.65,21.0
-Osseo,Pepsi-Cola,Starry Lemon Lime 10pk 8oz can,012000221460,1,2.1,1,3,6.17,19.0
 Osseo,Pepsi-Cola,Pepsi 2L,012000002304,9,2.4,1,8,2.76,22.0
-Osseo,Pepsi-Cola,Pepsi Diet 2L,012000171765,13,2.4,2,16,2.73,44.0
-Osseo,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,10,3.1,1,8,2.79,22.0
-Osseo,Pepsi-Cola,Gatorade Cool Blue 20oz,052000324815,10,3.3,1,24,1.86,45.0
-Osseo,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,4,3.4,1,4,4.98,20.0
+Osseo,Pepsi-Cola,Pepsi Diet 2L,012000171765,13,2.5,1,8,2.73,22.0
+Osseo,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,9,2.6,1,8,2.79,22.0
+Osseo,Pepsi-Cola,Gatorade Cool Blue 20oz,052000324815,9,2.8,1,24,1.86,45.0
+Osseo,Pepsi-Cola,Schweppes Ginger Ale 20oz,078000206401,9,2.8,1,24,1.24,30.0
+Osseo,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,7,3.3,1,8,2.72,22.0
+Osseo,Pepsi-Cola,Schweppes Ginger Ale 6pk 8oz,078000002133,4,3.4,1,4,4.94,20.0
 Osseo,Pepsi-Cola,Dr Pepper 20oz,078000082401,10,3.9,1,24,1.56,38.0
-Osseo,Pepsi-Cola,Schweppes Ginger Ale 20oz,078000206401,11,3.9,1,24,1.24,30.0
-Osseo,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,3,1.8,1,6,1.6,10.0
-Osseo,Red Bull Distribution Company,Red Bull Energy Drink 8oz can,611269991000,0,0.0,2,48,1.91,92.0
-Osseo,,Non-Refundable Transaction,NON-REFUNDABLE,-74,-10.6,28,28,0.0,0.0
+Osseo,Phillips Wine & Spirits - St. Paul,Watkins Orange Bitters 4oz,813724025057,0,0.0,1,12,6.29,75.0
+Osseo,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,1,0.7,1,12,2.51,30.0
+Osseo,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,2,1.2,1,6,1.63,10.0
+Osseo,Red Bull Distribution Company,Red Bull Energy Drink 8oz can,611269991000,-3,-0.4,2,48,1.91,92.0
+Osseo,,Non-Refundable Transaction,NON-REFUNDABLE,-77,-10.6,29,29,0.0,0.0
 Osseo,,Tip Item,TIP,0,0.0,20,20,0.0,0.0
 Osseo,,Lemon/Limes,LL,0,0.0,1,1,0.0,0.0
 Osseo,,MN Ice Rock,865839000238,0,0.0,2,2,5.49,11.0
-Osseo,,MN Ice Small Bag,865839000252,16,0.7,74,74,1.25,92.0
-Osseo,,Grizzly Wintergreen Long Cut,04287115,2,0.8,9,9,10.03,90.0
+Osseo,,MN Ice Small Bag,865839000252,7,0.3,91,91,1.25,114.0
 Osseo,,Marlboro Menthol 100s,02836425,3,0.8,13,13,13.02,169.0
-Osseo,,Marlboro Gold,02838423,12,2.6,7,7,12.82,90.0
-Osseo,,Marlboro Medium Red Label 100s,02836920,10,3.6,2,2,12.59,25.0
-Osseo,,American Spirit Yellow,047995855093,6,3.7,1,1,14.34,14.0
+Osseo,,Grizzly Wintergreen Long Cut,04287115,2,0.9,8,8,10.04,80.0
+Osseo,,Marlboro Medium Red Label 100s,02836920,7,2.0,7,7,12.58,88.0
+Osseo,,Marlboro Gold,02838423,12,2.6,7,7,12.84,90.0
+Osseo,,American Spirit Yellow,047995855093,5,2.7,3,3,14.35,43.0
+Osseo,,Newport,02657512,12,3.7,2,2,13.55,27.0
 Plymouth,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,1,12,9.33,112.0
 Plymouth,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,1,6,3.79,23.0
-Plymouth,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,0,0.0,2,12,13.22,159.0
+Plymouth,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,0,0.0,2,12,13.18,158.0
 Plymouth,Bellboy Corporation,Roses Grenadine 25oz,016600001040,0,0.0,1,12,5.87,70.0
-Plymouth,Bellboy Corporation,Fee Brothers Orange Bitters 5oz,791863140513,0,0.0,1,12,8.5,102.0
-Plymouth,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,1,0.9,1,12,3.83,46.0
+Plymouth,Bellboy Corporation,Fee Brothers Orange Bitters 5oz,791863140513,0,0.0,1,12,8.49,102.0
 Plymouth,Bellboy Corporation,SBOC Pimento Martini Olives 10oz,089156001123,1,1.4,1,6,5.21,31.0
 Plymouth,Bellboy Corporation,Roses Grenadine Liter,016600000760,1,1.4,1,12,5.49,66.0
+Plymouth,Bellboy Corporation,Twang Lime Beer Salt 1.4oz,023604231076,1,1.4,1,24,1.6,38.0
+Plymouth,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,6,1.6,1,12,1.98,24.0
+Plymouth,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,9,1.8,1,12,13.44,161.0
+Plymouth,Bellboy Corporation,Roses Grenadine 12oz,01667436,3,2.1,1,6,3.73,22.0
 Plymouth,Bellboy Corporation,ReaLime 5oz,041409000062,6,2.3,1,24,0.99,24.0
-Plymouth,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,8,2.4,1,12,1.98,24.0
-Plymouth,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,11,2.4,1,12,13.79,165.0
 Plymouth,Bellboy Corporation,Indian summer Orange Juice 64oz,041760029368,3,2.6,1,8,6.0,48.0
-Plymouth,Bellboy Corporation,Roses Grenadine 12oz,01667436,4,3.4,1,6,3.73,22.0
-Plymouth,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,5,3.6,1,12,3.11,37.0
-Plymouth,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Barritt's Ginger Beer 6pk 12oz can,074993024770,1,1.1,1,4,6.25,25.0
+Plymouth,Bellboy Corporation,SBOC Blue Cheese Stuffed 5oz,089156001369,5,3.1,1,6,4.27,26.0
+Plymouth,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,4,3.4,1,12,3.11,37.0
+Plymouth,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Barritt's Ginger Beer 6pk 12oz can,074993024770,1,1.1,1,4,6.3,25.0
 Plymouth,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Sweet & Sour Liter,070655912300,2,2.9,1,6,4.34,26.0
-Plymouth,"Capitol Beverage Sales, L.P.",Curts Bloody Mary Mix 1 Quart,688677626787,4,3.4,1,12,5.42,65.0
+Plymouth,"Capitol Beverage Sales, L.P.",Curts Bloody Mary Mix 1 Quart,688677626787,3,2.1,1,12,5.42,65.0
+Plymouth,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,9,3.2,1,12,2.57,31.0
 Plymouth,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,0,0.0,1,8,3.21,26.0
 Plymouth,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,0,0.0,1,8,3.21,26.0
 Plymouth,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,1,0.5,4,8,9.65,77.0
-Plymouth,Great Lakes Coca-Cola Distribution,Fanta Orange 20oz,049000019162,3,1.2,1,24,2.04,49.0
+Plymouth,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,3,1.2,1,8,3.21,26.0
+Plymouth,Great Lakes Coca-Cola Distribution,Fanta Orange 20oz,049000019162,3,1.3,1,24,2.04,49.0
 Plymouth,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 12pk 12oz can,025000058387,1,1.4,1,2,9.65,19.0
-Plymouth,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,4,1.7,1,8,3.21,26.0
+Plymouth,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,5,1.8,1,8,3.21,26.0
 Plymouth,Great Lakes Coca-Cola Distribution,Minute Maid Pink Lemonade,025000058868,3,2.1,1,24,2.09,50.0
-Plymouth,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,6,2.3,1,8,3.21,26.0
+Plymouth,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,10,2.9,1,24,2.08,50.0
+Plymouth,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,6,3.2,1,2,9.65,19.0
 Plymouth,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,4,3.4,1,8,3.21,26.0
-Plymouth,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,11,3.4,1,24,2.08,50.0
 Plymouth,Johnson Brothers - St. Paul,Master of Mixes Margarita Salt 8oz,070491522923,1,1.1,1,12,1.33,16.0
 Plymouth,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,9,1.2,2,24,2.67,64.0
-Plymouth,"M Amundson, LLP",Marlboro Silver 100s,02847829,1,0.7,1,10,12.75,127.0
-Plymouth,"M Amundson, LLP",Camel Blue Box,01230739,10,3.1,1,10,13.21,132.0
-Plymouth,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,1,1.4,1,2,9.61,19.0
-Plymouth,Pepsi-Cola,Pepsi Diet 2L,012000171765,4,3.4,1,8,2.73,22.0
+Plymouth,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,2,2.9,1,6,3.48,21.0
+Plymouth,"M Amundson, LLP",Marlboro Silver 100s,02847829,1,0.7,1,10,12.75,128.0
+Plymouth,"M Amundson, LLP",Camel Blue Box,01230739,10,3.1,1,10,13.22,132.0
+Plymouth,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,1,1.4,1,2,9.58,19.0
+Plymouth,Pepsi-Cola,Pepsi Diet 2L,012000171765,3,2.1,1,8,2.73,22.0
 Plymouth,Pepsi-Cola,Gatorade Gatorlyte Watermelon 20oz,052000050622,5,3.6,1,12,1.9,23.0
 Plymouth,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,0,0.0,1,4,4.21,17.0
-Plymouth,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,1,0.3,2,24,3.37,81.0
-Plymouth,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,1,0.9,1,6,4.65,28.0
-Plymouth,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,1,1.1,1,12,12.06,145.0
-Plymouth,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,3,1.4,2,8,4.19,34.0
-Plymouth,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,1.4,1,6,1.6,10.0
+Plymouth,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,1,0.4,1,12,3.38,41.0
+Plymouth,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,0.9,2,8,4.19,34.0
+Plymouth,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,1,0.9,1,6,4.63,28.0
+Plymouth,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,1,1.1,1,12,12.07,145.0
+Plymouth,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,2.1,1,6,1.63,10.0
 Plymouth,Red Bull Distribution Company,Red Bull Winter Fuji Apple & Ginger 12oz can,611269002867,2,0.9,1,24,2.45,59.0
 Plymouth,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,3,1.6,1,24,2.44,58.0
+Plymouth,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,4,2.4,1,12,9.0,108.0
+Plymouth,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,7,3.8,1,48,8.74,419.0
 Plymouth,"True Brands, Inc.",Party Trio Assorted Wine Bags,876718031526,1,0.6,1,10,1.89,19.0
 Plymouth,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,2,1.2,1,20,1.91,38.0
 Plymouth,"True Brands, Inc.",Filled with Thanks Wine Bag,876718036620,2,1.4,1,10,1.38,14.0
+Plymouth,"True Brands, Inc.",Elegant Black and White Wine Bag,876718002298,6,1.7,1,10,1.95,19.0
 Plymouth,"True Brands, Inc.",For You Botanical Single Bottle Wine Bag by Cakewalk,842094109418,3,2.1,1,10,1.47,15.0
-Plymouth,"True Brands, Inc.",Elegant Black and White Wine Bag,876718002298,9,3.2,1,10,1.95,19.0
-Plymouth,,Non-Refundable Transaction,NON-REFUNDABLE,-241,-11.1,87,87,0.0,0.0
-Plymouth,,Second Harvest Heartland Donation,400000025780,-684,-8.2,333,333,0.0,0.0
+Plymouth,,Non-Refundable Transaction,NON-REFUNDABLE,-249,-11.5,87,87,0.0,0.0
+Plymouth,,Second Harvest Heartland Donation,400000025780,-712,-8.1,350,350,0.0,0.0
 Plymouth,,Tip Item,TIP,0,0.0,33,33,0.0,0.0
 Plymouth,,Swisher Sweets Cigarillo,02590539,0,0.0,2,2,0.0,0.0
 Plymouth,,MN Ice Cylinder,865839000221,0,0.0,4,4,5.49,22.0
-Plymouth,,MN Ice Rock,865839000238,1,0.9,4,4,5.49,22.0
+Plymouth,,MN Ice Rock,865839000238,0,0.0,6,6,5.49,33.0
 Plymouth,,MN Ice Shard,865839000276,2,1.2,5,5,5.54,28.0
-Plymouth,,MN Ice Sphere,865839000283,1,2.1,1,1,6.13,6.0
-Plymouth,,American Spirits Full Flavor Blue,047995855086,5,2.4,4,4,14.35,57.0
-Plymouth,,Marlboro Gold,02838423,17,2.5,11,11,12.82,141.0
-Plymouth,,MN Ice Big Bag,865839000245,22,3.5,4,4,3.5,14.0
-Ramsey,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,1,0.4,1,12,9.33,112.0
+Plymouth,,MN Ice Sphere,865839000283,1,2.1,1,1,6.16,6.0
+Plymouth,,American Spirits Full Flavor Blue,047995855086,5,2.7,3,3,14.36,43.0
+Plymouth,,Marlboro Gold,02838423,17,2.8,8,8,12.84,103.0
+Plymouth,,MN Ice Big Bag,865839000245,20,3.0,8,8,3.5,28.0
+Ramsey,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,1,12,9.33,112.0
 Ramsey,Bellboy Corporation,Rokz Jalapeno Salt 4oz,855439000653,0,0.0,1,6,3.79,23.0
 Ramsey,Bellboy Corporation,Rokz Bloody Mary Salt 4oz,855439000738,0,0.0,1,6,3.79,23.0
-Ramsey,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,1.4,1,6,13.22,79.0
-Ramsey,Bellboy Corporation,The Royal Cherry 10oz,071943117131,4,2.4,1,6,3.49,21.0
+Ramsey,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,1.4,1,6,13.18,79.0
+Ramsey,Bellboy Corporation,The Royal Cherry 10oz,071943117131,4,2.4,1,6,3.52,21.0
 Ramsey,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,-1,-1.4,1,12,2.76,33.0
-Ramsey,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,3,1.8,1,6,2.77,17.0
+Ramsey,"Chas A. Bernick, Inc.",Mr Pure Cranberry Juice 64oz,072718101546,2,1.1,1,6,2.65,16.0
 Ramsey,Dahlheimer Beverage Monticello,Fever Tree Blood Orange Ginger Beer 4pk 6.7oz btl,812136031816,2,2.9,1,6,3.87,23.0
 Ramsey,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,0,0.0,4,8,9.61,77.0
 Ramsey,Great Lakes Coca-Cola Distribution,Coke Cherry 2L,049000050165,0,0.0,1,8,3.19,26.0
 Ramsey,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,0,0.0,1,8,3.21,26.0
 Ramsey,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,0,0.0,1,24,2.08,50.0
-Ramsey,Great Lakes Coca-Cola Distribution,Coke 20oz,04904403,1,0.6,1,24,2.07,50.0
-Ramsey,Great Lakes Coca-Cola Distribution,Fresca 20oz,049000018066,1,0.9,1,24,2.05,49.0
+Ramsey,Great Lakes Coca-Cola Distribution,Coke 20oz,04904403,1,0.7,1,24,2.07,50.0
+Ramsey,Great Lakes Coca-Cola Distribution,Fresca 20oz,049000018066,1,0.9,1,24,2.04,49.0
 Ramsey,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,1,2.1,1,24,2.07,50.0
 Ramsey,Joseph Zimmerley,Luna Paloma Cocktail Mix,860000597517,0,0.0,1,1,17.21,17.0
-Ramsey,"M Amundson, LLP",Marlboro 100s,02836328,0,0.0,1,10,12.76,128.0
+Ramsey,"M Amundson, LLP",Marlboro 100s,02836328,0,0.0,1,10,12.77,128.0
+Ramsey,"M Amundson, LLP",Camel Blue Box,01230739,9,3.5,1,10,13.22,132.0
 Ramsey,Pepsi-Cola,Gatorade Gatorlyte Mixed Berry 20oz btl,052000050820,-1,-2.1,1,12,1.92,23.0
 Ramsey,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,0,0.0,1,12,1.92,23.0
-Ramsey,Pepsi-Cola,Mountain Dew 12pk 12oz can,012000809965,5,3.6,1,2,9.44,19.0
+Ramsey,Pepsi-Cola,Pepsi 2L,012000002304,4,2.4,1,8,2.76,22.0
+Ramsey,Pepsi-Cola,Pepsi Wild Cherry 20oz,01255906,7,3.3,1,24,1.63,39.0
+Ramsey,Pepsi-Cola,Mountain Dew 12pk 12oz can,012000809965,5,3.6,1,2,9.43,19.0
 Ramsey,Pepsi-Cola,Pepsi Diet 2L,012000171765,5,3.6,1,8,2.73,22.0
-Ramsey,Pepsi-Cola,Dr. Pepper 2L,078000082463,8,3.8,1,8,2.77,22.0
-Ramsey,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,2.9,1,4,4.19,17.0
-Ramsey,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,7,3.3,1,6,1.6,10.0
+Ramsey,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,7,3.3,1,6,1.63,10.0
 Ramsey,"True Brands, Inc.",20 Red Shot Glasses,842094150915,0,0.0,1,12,1.63,20.0
-Ramsey,,Non-Refundable Transaction,NON-REFUNDABLE,-107,-11.5,38,38,0.0,0.0
-Ramsey,,Second Harvest Heartland Donation,400000025780,-414,-8.4,197,197,0.0,0.0
+Ramsey,,Non-Refundable Transaction,NON-REFUNDABLE,-109,-12.3,36,36,0.0,0.0
+Ramsey,,Second Harvest Heartland Donation,400000025780,-415,-8.5,196,196,0.0,0.0
 Ramsey,,Tip Item,TIP,0,0.0,14,14,0.0,0.0
-Ramsey,,Marlboro Gold,02838423,10,2.0,10,10,12.82,128.0
-Ramsey,,Monster Rehab 16oz can,070847003229,6,2.3,5,5,2.04,10.0
-Ramsey,,MN Ice Rock,865839000238,6,2.9,3,3,5.49,16.0
-Ramsey,,MN Ice Small Bag,865839000252,65,3.9,3,3,1.25,4.0
+Ramsey,,Monster Rehab 16oz can,070847003229,5,1.8,7,7,2.04,14.0
+Ramsey,,MN Ice Rock,865839000238,4,1.9,5,5,5.49,27.0
+Ramsey,,Marlboro Gold,02838423,10,2.1,9,9,12.84,116.0
+Ramsey,,MN Ice Small Bag,865839000252,60,3.4,11,11,1.25,14.0
 Rosemount,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,2,24,9.33,224.0
-Rosemount,Bellboy Corporation,The Royal Cherry 10oz,071943117131,0,0.0,2,12,3.49,42.0
+Rosemount,Bellboy Corporation,The Royal Cherry 10oz,071943117131,-1,-0.4,2,12,3.52,42.0
+Rosemount,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,0,0.0,1,6,13.18,79.0
 Rosemount,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,0,0.0,1,12,4.42,53.0
-Rosemount,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,0.9,1,6,13.22,79.0
+Rosemount,Bellboy Corporation,Roses Grenadine 12oz,01667436,1,0.4,2,12,3.73,45.0
 Rosemount,Bellboy Corporation,Spooky Margarita Mix 32oz,859579004052,1,1.4,1,12,4.41,53.0
-Rosemount,Bellboy Corporation,Roses Grenadine 12oz,01667436,4,2.1,1,6,3.73,22.0
-Rosemount,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,19,3.5,1,12,13.79,165.0
+Rosemount,Bellboy Corporation,Fee Brothers Bitters 4oz,791863140506,3,2.6,1,12,8.7,104.0
+Rosemount,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,17,3.0,1,12,13.44,161.0
+Rosemount,Bellboy Corporation,Roses Grenadine 25oz,016600001040,5,3.1,1,12,5.87,70.0
+Rosemount,Bellboy Corporation,Mr & Mrs T Bloody Mary Liter,070655901304,5,3.6,1,6,4.58,27.0
 Rosemount,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Ginger Ale 8pk 5oz can,812136030208,0,0.0,1,3,5.67,17.0
 Rosemount,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,0,0.0,1,6,7.5,45.0
-Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,-1,-0.6,1,12,2.76,33.0
-Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,1,0.4,1,12,2.57,31.0
-Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,2,1.7,1,12,2.64,32.0
-Rosemount,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,8,1.9,1,12,0.77,9.0
+Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Orange Juice 32oz,072718100037,-2,-1.2,1,12,2.76,33.0
+Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,0,0.0,1,12,2.65,32.0
+Rosemount,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,0,0.0,1,12,2.57,31.0
+Rosemount,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,6,1.3,2,24,0.77,18.0
 Rosemount,"Capitol Beverage Sales, L.P.",Lift Bridge Root Beer 4pk 16oz can,685165383054,1,2.1,1,6,4.49,27.0
 Rosemount,"Chas A. Bernick, Inc.",Klarbrunn Sour Liter,028435398479,0,0.0,1,15,0.91,14.0
 Rosemount,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,0,0.0,1,8,3.21,26.0
 Rosemount,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,0,0.0,1,8,3.21,26.0
-Rosemount,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,1,0.4,1,24,2.09,50.0
-Rosemount,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,6,1.4,1,24,2.07,50.0
-Rosemount,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,13,3.3,1,8,3.21,26.0
+Rosemount,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,1,0.5,1,24,2.09,50.0
+Rosemount,Great Lakes Coca-Cola Distribution,Sprite 20oz,04976400,5,1.1,1,24,2.07,50.0
+Rosemount,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,9,1.9,2,16,3.21,51.0
 Rosemount,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,6,3.7,1,2,9.61,19.0
 Rosemount,Great Lakes Coca-Cola Distribution,Seagrams Ginger Ale 2L,072979004181,8,3.8,1,8,3.21,26.0
+Rosemount,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,13,4.0,1,8,3.21,26.0
 Rosemount,Johnson Brothers - St. Paul,Master of Mixes Old Fashioned Liter,070491213326,2,1.2,1,12,3.67,44.0
-Rosemount,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,3,2.6,1,6,3.63,22.0
-Rosemount,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,17,2.6,1,12,2.67,32.0
+Rosemount,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,2,1.4,1,6,3.48,21.0
+Rosemount,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,13,1.8,2,24,2.67,64.0
 Rosemount,Johnson Brothers - St. Paul,Lovejoy's Bloody Mary Mix 25oz,860005044801,5,3.6,1,12,10.5,126.0
 Rosemount,"M Amundson, LLP",Marlboro Silver,02847722,3,1.8,1,10,12.78,128.0
 Rosemount,Pepsi-Cola,Pepsi Diet 2L,012000171765,-1,-0.6,1,8,2.73,22.0
 Rosemount,Pepsi-Cola,Gatorade Gatorlyte Watermelon 20oz,052000050622,1,2.1,1,12,1.9,23.0
 Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Blazing Bloody Mary 32oz,616003895644,0,0.0,1,6,2.75,17.0
-Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,0.9,1,6,1.6,10.0
-Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,10,2.0,1,12,2.54,30.0
+Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,1,0.9,1,6,1.63,10.0
+Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,8,1.5,2,24,2.51,60.0
 Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Margarita Mix 1.75L,616003615167,1,2.1,1,6,6.69,40.0
+Rosemount,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,3,2.6,1,6,2.35,14.0
 Rosemount,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,6,3.2,1,4,4.19,17.0
+Rosemount,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,5,3.6,1,12,5.06,61.0
 Rosemount,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 6.7oz,075496002005,0,0.0,1,12,14.17,170.0
-Rosemount,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,0,0.0,1,48,8.74,420.0
+Rosemount,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,0,0.0,1,48,8.74,419.0
 Rosemount,"True Brands, Inc.",Assorted Herringbone Wine Bags,876718034756,0,0.0,1,10,0.98,10.0
 Rosemount,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,0,0.0,1,20,1.91,38.0
-Rosemount,"True Brands, Inc.",2 oz plastic shot glasses,842094181766,2,1.2,1,12,4.19,50.0
+Rosemount,"True Brands, Inc.",2 oz plastic shot glasses,842094181766,2,1.4,1,12,4.19,50.0
 Rosemount,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,5,3.6,1,10,0.83,8.0
 Rosemount,,Second Harvest Heartland Donation,400000025780,-45,-96.4,2,2,0.0,0.0
-Rosemount,,Non-Refundable Transaction,NON-REFUNDABLE,-166,-10.6,63,63,0.0,0.0
+Rosemount,,Non-Refundable Transaction,NON-REFUNDABLE,-169,-11.0,62,62,0.0,0.0
 Rosemount,,Tip Item,TIP,0,0.0,14,14,0.0,0.0
 Rosemount,,Fever Tree Light Ginger Beer 8pk 5oz can,812136033131,0,0.0,3,3,5.67,17.0
-Rosemount,,MN Ice Sphere,865839000283,0,0.0,8,8,6.13,49.0
+Rosemount,,MN Ice Sphere,865839000283,0,0.0,8,8,6.16,49.0
 Rosemount,,MN Ice Rock,865839000238,0,0.0,17,17,5.49,93.0
 Roseville,Am Craft Spirits,Liber & Co Lemon Lavander 375ml,5061029440418,-1,-4.3,1,6,13.5,81.0
 Roseville,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,0,0.0,1,6,11.97,72.0
 Roseville,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,1,12,9.33,112.0
 Roseville,Bellboy Corporation,Roses Sweetened Lime Juice 12oz,01667135,0,0.0,1,6,3.73,22.0
-Roseville,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,0.7,1,6,13.22,79.0
+Roseville,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,0.7,1,6,13.18,79.0
 Roseville,Bellboy Corporation,Roses Grenadine Liter,016600000760,2,0.9,1,12,5.49,66.0
 Roseville,Bellboy Corporation,SBOC Blue Cheese Stuffed 5oz,089156001369,2,1.4,1,6,4.27,26.0
 Roseville,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,3,1.6,1,12,3.11,37.0
 Roseville,Bellboy Corporation,Roses Grenadine 25oz,016600001040,3,1.8,1,12,5.87,70.0
 Roseville,Bellboy Corporation,SBOC Pimento Stuffed 5oz,089156001130,1,2.1,1,6,3.6,22.0
 Roseville,Bellboy Corporation,SBOC Pitted Green Olives 4oz,089156801082,1,2.1,1,6,3.17,19.0
+Roseville,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,4,2.1,1,12,1.98,24.0
+Roseville,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,16,2.1,2,24,13.44,323.0
 Roseville,Bellboy Corporation,Twang Beer Salt 1.4oz,023604231014,1,2.1,1,24,1.6,38.0
-Roseville,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,19,2.6,1,12,13.79,165.0
-Roseville,Bellboy Corporation,ReaLime 5oz,041409000062,12,3.2,1,24,0.99,24.0
+Roseville,Bellboy Corporation,The Royal Cherry 10oz,071943117131,5,2.7,1,6,3.52,21.0
+Roseville,Bellboy Corporation,ReaLime 5oz,041409000062,11,2.9,1,24,0.99,24.0
 Roseville,Bellboy Corporation,Roses Grenadine 12oz,01667436,4,3.4,1,6,3.73,22.0
-Roseville,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,5,3.6,1,12,3.83,46.0
-Roseville,Bellboy Corporation,The Royal Cherry 10oz,071943117131,6,3.7,1,6,3.49,21.0
-Roseville,"Breakthru Beverage Minnesota Beer, LLC",1919 Root Beer 10pk 7.5oz can,850045698201,2,1.2,2,6,8.41,50.0
-Roseville,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Espresso Martini 500ml,812136032349,2,1.4,1,8,5.1,41.0
+Roseville,Bellboy Corporation,Clamato Tomato Cocktail 32oz,014800513240,5,3.6,1,12,3.72,45.0
+Roseville,"Breakthru Beverage Minnesota Beer, LLC",1919 Root Beer 10pk 7.5oz can,850045698201,2,1.4,2,6,8.41,50.0
 Roseville,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Distillers Cola 4pk 6.7oz btl,812136030994,2,2.1,1,6,3.98,24.0
+Roseville,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Espresso Martini 500ml,812136032349,7,3.3,1,8,5.11,41.0
 Roseville,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bloody Mary 1.75L,070655910016,4,3.4,1,6,7.5,45.0
-Roseville,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,14,3.5,1,12,2.57,31.0
-Roseville,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,22,3.8,1,12,0.77,9.0
+Roseville,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,12,2.9,1,12,2.57,31.0
+Roseville,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,20,3.3,1,12,0.77,9.0
 Roseville,Charm LLC,Charm Social Tonic Lemon Ginger 4pk 12oz can,400000025575,2,2.9,1,6,9.67,58.0
-Roseville,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,-4,-1.9,2,16,3.21,51.0
 Roseville,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,-3,-1.4,5,10,9.61,96.0
-Roseville,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,-1,-1.1,2,4,9.65,39.0
-Roseville,Great Lakes Coca-Cola Distribution,Coke Diet 20oz,049000000450,-1,-0.6,1,24,2.08,50.0
-Roseville,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,0,0.0,7,14,9.65,135.0
 Roseville,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,0,0.0,1,8,3.21,26.0
 Roseville,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,0,0.0,1,8,3.21,26.0
-Roseville,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry 2L,049000081152,2,0.8,2,16,3.21,51.0
-Roseville,Great Lakes Coca-Cola Distribution,Seagrams Ginger Ale 2L,072979004181,6,2.6,1,8,3.21,26.0
-Roseville,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,6,3.2,1,2,9.65,19.0
-Roseville,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,2,0.7,1,12,2.67,32.0
-Roseville,Johnson Brothers - St. Paul,Master of Mixes Old Fashioned Liter,070491213326,2,1.7,1,12,3.67,44.0
+Roseville,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,3,0.9,6,12,9.65,116.0
+Roseville,Great Lakes Coca-Cola Distribution,Sprite Winter Spiced Cranberry 2L,049000081152,2,0.9,1,8,3.21,26.0
+Roseville,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,3,3.2,1,2,9.65,19.0
+Roseville,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,0,0.0,2,24,2.67,64.0
+Roseville,Johnson Brothers - St. Paul,Master of Mixes Old Fashioned Liter,070491213326,1,0.7,1,12,3.67,44.0
+Roseville,Johnson Brothers - St. Paul,Master of Mixes Bloody Mary Liter,070491212251,1,2.1,1,12,1.62,19.0
 Roseville,Johnson Brothers - St. Paul,Master of Mixes Margarita Salt 8oz,070491522923,3,3.2,1,12,1.33,16.0
-Roseville,Johnson Brothers - St. Paul,Master of Mixes Pina Colada Liter,070491212824,5,3.6,1,12,3.67,44.0
-Roseville,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,6,3.7,1,6,3.63,22.0
-Roseville,Joseph Zimmerley,Luna Paloma Cocktail Mix,860000597517,5,3.1,2,2,17.21,34.0
-Roseville,"M Amundson, LLP",Marlboro Silver 100s,02847829,4,0.7,2,20,12.75,255.0
-Roseville,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,0,0.0,3,6,9.61,58.0
+Roseville,Joseph Zimmerley,Luna Paloma Cocktail Mix,860000597517,4,2.1,4,4,17.21,69.0
+Roseville,"M Amundson, LLP",Marlboro Silver 100s,02847829,3,0.6,2,20,12.75,255.0
+Roseville,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,0,0.0,2,4,9.58,38.0
 Roseville,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,0,0.0,1,8,2.79,22.0
-Roseville,Pepsi-Cola,Gatorade Orange 20oz,052000328677,1,2.1,1,24,1.88,45.0
-Roseville,Pepsi-Cola,Gatorade Fruit Punch 20oz,052000328660,12,2.3,1,24,1.81,44.0
-Roseville,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,8,3.4,1,4,4.53,18.0
+Roseville,Pepsi-Cola,Gatorade Orange 20oz,052000328677,1,2.1,1,24,1.89,45.0
+Roseville,Pepsi-Cola,Gatorade Fruit Punch 20oz,052000328660,12,2.4,1,24,1.81,43.0
+Roseville,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,7,3.3,1,4,4.54,18.0
+Roseville,Pepsi-Cola,Pepsi Diet Original 20oz,012000171741,10,3.6,1,24,1.64,39.0
 Roseville,Pepsi-Cola,Dr. Pepper 2L,078000082463,7,3.8,1,8,2.77,22.0
+Roseville,Pepsi-Cola,Schweppes Club Soda Liter,078000203455,40,3.9,1,15,1.42,21.0
 Roseville,Pepsi-Cola,Schweppes Tonic Liter,078000218459,25,4.0,1,15,1.36,20.0
 Roseville,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 12pk,721094199844,0,0.0,1,2,9.96,20.0
 Roseville,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,0,0.0,2,8,4.19,34.0
-Roseville,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,1,0.6,1,6,4.65,28.0
-Roseville,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,5,2.4,1,12,3.37,40.0
+Roseville,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,1,0.6,1,6,4.63,28.0
+Roseville,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,4,1.7,1,12,3.38,41.0
 Roseville,Phillips Wine & Spirits - St. Paul,Tres Agaves Strawberry Mix Liter,854125003220,3,2.6,1,12,5.76,69.0
-Roseville,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,4,3.4,1,12,5.74,69.0
-Roseville,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,16,3.6,1,12,2.54,30.0
+Roseville,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,14,3.0,1,12,2.51,30.0
+Roseville,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,3,3.2,1,6,1.63,10.0
+Roseville,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,4,3.4,1,12,5.73,69.0
 Roseville,Red Bull Distribution Company,Red Bull Coconut Edition 12oz can,611269321210,0,0.0,1,24,2.34,56.0
-Roseville,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,1,0.2,1,24,2.44,58.0
-Roseville,Red Bull Distribution Company,Red Bull Sugar Free 8oz can,611269101713,13,2.9,1,24,1.9,46.0
-Roseville,Red Bull Distribution Company,Red Bull Winter Fuji Apple & Ginger 12oz can,611269002867,7,3.8,1,24,2.45,59.0
+Roseville,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,1,0.3,1,24,2.44,58.0
+Roseville,Red Bull Distribution Company,Red Bull Winter Fuji Apple & Ginger 12oz can,611269002867,5,2.4,1,24,2.45,59.0
+Roseville,Red Bull Distribution Company,Red Bull Sugar Free 8oz can,611269101713,12,2.7,1,24,1.9,46.0
 Roseville,SMASHD Drinks LLC,Smashd Party All Day Variety Pack 8pk 12oz can,850042642726,0,0.0,1,3,8.85,27.0
 Roseville,Southern Glazer's Wine & Spirits of MN,Angostura Orange Bitters 4oz,075496331143,3,1.6,1,12,9.0,108.0
-Roseville,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,13,4.0,1,48,8.74,420.0
+Roseville,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,12,3.4,1,48,8.74,419.0
 Roseville,"True Brands, Inc.",Vineyard Bouquet Wine Gift Bag by Cakewa,876718043451,-7,-3.3,1,10,1.35,13.0
-Roseville,"True Brands, Inc.",Party Trio Assorted Wine Bags,876718031526,-6,-2.1,2,20,1.89,38.0
+Roseville,"True Brands, Inc.",Party Trio Assorted Wine Bags,876718031526,-7,-2.3,2,20,1.89,38.0
 Roseville,"True Brands, Inc.",Birthday Cake Wine Gift Bag by Cakewalk,876718027857,0,0.0,1,10,0.98,10.0
 Roseville,"True Brands, Inc.",Truetap: Double-Hinged Corkscrew in Red,842094171897,0,0.0,1,12,3.24,39.0
 Roseville,"True Brands, Inc.",For You Botanical Single Bottle Wine Bag by Cakewalk,842094109418,1,0.7,1,10,1.47,15.0
 Roseville,"True Brands, Inc.",1-Bottle Corks Wine Bag,876718008429,2,0.8,1,10,0.82,8.0
-Roseville,"True Brands, Inc.",Elegant White and Black Wine Bag,876718002274,6,1.7,1,10,1.78,18.0
-Roseville,"True Brands, Inc.",Fizz: Chrome Champagne Stopper,876718005329,4,2.4,1,12,2.65,32.0
+Roseville,"True Brands, Inc.",Elegant White and Black Wine Bag,876718002274,6,1.7,1,10,1.76,18.0
 Roseville,"True Brands, Inc.",Screw It Wine Bag by Cakewalk,876718037443,2,2.9,1,10,1.39,14.0
-Roseville,"True Brands, Inc.",Dehydrated Blood Orange by Collins 1.3 oz,842094118670,9,3.9,1,12,4.71,57.0
-Roseville,,Non-Refundable Transaction,NON-REFUNDABLE,-434,-12.7,137,137,0.0,0.0
-Roseville,,Second Harvest Heartland Donation,400000025780,-1844,-10.4,710,710,0.0,0.0
+Roseville,"True Brands, Inc.",Fizz: Chrome Champagne Stopper,876718005329,4,2.9,1,12,2.65,32.0
+Roseville,"True Brands, Inc.",Dehydrated Blood Orange by Collins 1.3 oz,842094118670,8,3.1,1,12,4.71,57.0
+Roseville,,Non-Refundable Transaction,NON-REFUNDABLE,-454,-12.1,151,151,0.0,0.0
+Roseville,,Second Harvest Heartland Donation,400000025780,-1880,-10.5,719,719,0.0,0.0
 Roseville,,Tip Item,TIP,0,0.0,22,22,0.0,0.0
-Roseville,,Coke Cherry 12pk 12oz can,049000031034,0,0.0,1,1,9.62,10.0
 Roseville,,MN Ice Cylinder,865839000221,0,0.0,4,4,5.49,22.0
-Roseville,,MN Ice Sphere,865839000283,1,0.4,9,9,6.13,55.0
+Roseville,,MN Ice Sphere,865839000283,0,0.0,10,10,6.16,62.0
 Roseville,,MN Ice Rock,865839000238,3,1.2,8,8,5.49,44.0
-Roseville,,Mr Pure Orange Juice 64oz,072718101522,5,2.7,3,3,3.46,10.0
-Roseville,,American Spirit Yellow,047995855093,26,2.8,12,12,14.34,172.0
+Roseville,,Mr Pure Orange Juice 64oz,072718101522,5,2.7,3,3,3.56,11.0
+Roseville,,American Spirit Yellow,047995855093,25,3.0,9,9,14.35,129.0
 St. Louis Park,Am Craft Spirits,Liber & Co Blood Orange 500ml,614409550181,0,0.0,1,12,11.0,132.0
 St. Louis Park,Am Craft Spirits,Liber & Co Old Fashioned Syrup 375ml,5061029440401,3,3.2,1,6,13.0,78.0
+St. Louis Park,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,4,3.4,1,6,11.97,72.0
+St. Louis Park,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,4,3.4,1,12,9.33,112.0
 St. Louis Park,Bellboy Corporation,SBOC Pimento Stuffed 5oz,089156001130,0,0.0,1,6,3.6,22.0
 St. Louis Park,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,1,0.1,3,36,3.03,109.0
 St. Louis Park,Bellboy Corporation,Spooky Sriracha 32oz,859579004441,2,1.4,1,12,18.72,225.0
-St. Louis Park,Bellboy Corporation,ReaLemon 5oz,014800582178,8,2.0,1,24,0.99,24.0
+St. Louis Park,Bellboy Corporation,ReaLemon 5oz,014800582178,7,1.9,1,24,0.99,24.0
+St. Louis Park,Bellboy Corporation,Roses Grenadine 12oz,01667436,3,2.1,1,6,3.73,22.0
 St. Louis Park,Bellboy Corporation,Roses Grenadine Liter,016600000760,1,2.1,1,12,5.49,66.0
-St. Louis Park,Bellboy Corporation,ReaLime 5oz,041409000062,21,2.6,1,24,0.99,24.0
+St. Louis Park,Bellboy Corporation,ReaLime 5oz,041409000062,18,2.3,1,24,0.99,24.0
+St. Louis Park,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,4,2.4,1,6,13.18,79.0
+St. Louis Park,Bellboy Corporation,Indian summer Orange Juice 64oz,041760029368,3,2.6,1,8,6.0,48.0
 St. Louis Park,Bellboy Corporation,Rokz Lime Margarita Salt 4oz,855439000691,3,3.2,1,6,3.79,23.0
+St. Louis Park,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,3,3.2,1,8,6.0,48.0
 St. Louis Park,Bellboy Corporation,Mr & Mrs T Bloody Mary Liter,070655901304,4,3.4,1,6,4.58,27.0
 St. Louis Park,Bellboy Corporation,SBOC Blue Cheese Stuffed 5oz,089156001369,4,3.4,1,6,4.27,26.0
-St. Louis Park,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,5,3.6,1,6,13.22,79.0
-St. Louis Park,Bellboy Corporation,SBOC Dirty Martini Mix 375ml,089156001314,6,3.7,1,12,3.11,37.0
-St. Louis Park,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Espresso Martini 500ml,812136032349,0,0.0,1,8,5.1,41.0
-St. Louis Park,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Ginger Ale 8pk 5oz can,812136030208,3,1.8,2,6,5.67,34.0
-St. Louis Park,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Roses Sweetened Lime Liter,016600000739,3,1.8,1,12,6.32,76.0
-St. Louis Park,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,15,1.2,3,36,0.77,28.0
-St. Louis Park,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,8,2.1,1,12,0.75,9.0
-St. Louis Park,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,6,2.9,1,12,2.64,32.0
-St. Louis Park,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,12,3.2,1,12,2.57,31.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,0,0.0,2,4,9.65,39.0
+St. Louis Park,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Ginger Ale 8pk 5oz can,812136030208,-1,-0.4,4,12,5.67,68.0
+St. Louis Park,"Breakthru Beverage Minnesota Beer, LLC",Fever Tree Espresso Martini 500ml,812136032349,0,0.0,1,8,5.11,41.0
+St. Louis Park,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Roses Sweetened Lime Liter,016600000739,3,2.1,1,12,6.32,76.0
+St. Louis Park,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,15,1.4,3,36,0.77,28.0
+St. Louis Park,"Capitol Beverage Sales, L.P.",Polar Lemon Sour Liter,071537020069,6,1.6,1,12,0.76,9.0
+St. Louis Park,"Capitol Beverage Sales, L.P.",Mr Pure Pineapple Juice 32oz,072718100631,5,2.1,1,12,2.65,32.0
+St. Louis Park,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,11,2.8,1,12,2.57,31.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,0,0.0,1,2,9.65,19.0
 St. Louis Park,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,0,0.0,3,24,3.21,77.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,2,0.5,2,16,3.21,51.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,1,0.2,2,16,3.21,51.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,5,1.0,8,16,9.65,154.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,2,1.4,1,8,3.21,26.0
 St. Louis Park,Great Lakes Coca-Cola Distribution,Coke Zero 12pk 12oz can,049000042559,3,1.8,2,4,9.65,39.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,8,1.9,5,10,9.65,96.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,3,2.1,1,8,3.21,26.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,8,3.4,1,8,3.21,26.0
-St. Louis Park,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,9,3.9,1,2,9.61,19.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,6,2.0,4,8,9.61,77.0
+St. Louis Park,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,7,3.0,1,8,3.21,26.0
 St. Louis Park,Huxley Beverages Inc.,"Huxley Energy Drink Tangerine 12oz can
-",198168814321,1,0.5,1,12,1.8,22.0
+",198168814321,1,0.6,1,12,1.8,22.0
 St. Louis Park,Huxley Beverages Inc.,"Huxley Energy Drink Strawberry 12oz can
 ",198168560549,1,0.7,1,12,1.8,22.0
-St. Louis Park,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,10,1.2,2,24,2.67,64.0
-St. Louis Park,Johnson Brothers - St. Paul,Jose Cuervo Strawberry Margarita Mix 1.75L,811538011143,1,2.1,1,6,4.45,27.0
-St. Louis Park,"M Amundson, LLP",Marlboro 100s,02836328,0,0.0,2,20,12.76,255.0
+St. Louis Park,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,4,0.4,3,36,2.67,96.0
+St. Louis Park,Johnson Brothers - St. Paul,Jose Cuervo Strawberry Margarita Mix 1.75L,811538011143,1,2.1,1,6,4.72,28.0
+St. Louis Park,"M Amundson, LLP",Marlboro 100s,02836328,0,0.0,2,20,12.77,255.0
 St. Louis Park,"M Amundson, LLP",Marlboro Silver,02847722,1,0.4,1,10,12.78,128.0
-St. Louis Park,"M Amundson, LLP",Bic Colored Lighter,070330600065,12,1.9,1,50,1.14,57.0
+St. Louis Park,"M Amundson, LLP",Bic Colored Lighter,070330600065,11,1.7,1,50,1.15,58.0
 St. Louis Park,Pepsi-Cola,Dr. Pepper Diet 12pk 12oz can,078000083163,0,0.0,1,2,8.82,18.0
 St. Louis Park,Pepsi-Cola,Pepsi 2L,012000002304,0,0.0,1,8,2.76,22.0
 St. Louis Park,Pepsi-Cola,Starry Caffeine Free Lemon Lime 2L,012000221477,0,0.0,1,8,2.79,22.0
 St. Louis Park,Pepsi-Cola,MTN Dew 2L,012000002335,1,0.6,1,8,2.73,22.0
-St. Louis Park,Pepsi-Cola,Dr Pepper 20oz,078000082401,11,1.4,1,24,1.56,38.0
-St. Louis Park,Pepsi-Cola,Gatorade Gatorlyte Zero Strawberry Kiwi 20oz btl,052000052855,13,1.7,2,24,1.91,46.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,0,0.0,1,6,4.65,28.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,0,0.0,1,6,4.44,27.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,4,1.3,3,12,4.19,50.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,4,1.4,1,12,5.74,69.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,10,1.8,2,24,3.37,81.0
+St. Louis Park,Pepsi-Cola,Dr Pepper 20oz,078000082401,10,1.4,1,24,1.56,38.0
+St. Louis Park,Pepsi-Cola,Gatorade Gatorlyte Zero Strawberry Kiwi 20oz btl,052000052855,12,1.6,2,24,1.91,46.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,0,0.0,1,6,4.63,28.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,0,0.0,1,6,4.43,27.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,0,0.0,1,12,12.07,145.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,0.7,3,12,4.19,50.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Tres Agaves Margarita Mix Liter,854125003039,3,1.0,1,12,5.73,69.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,10,1.8,2,24,3.38,81.0
 St. Louis Park,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 12pk,721094199844,2,2.1,1,2,9.96,20.0
-St. Louis Park,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,1,2.1,1,12,12.06,145.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,5,3.1,1,6,1.63,10.0
+St. Louis Park,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,10,3.9,1,12,2.51,30.0
 St. Louis Park,Red Bull Distribution Company,Red Bull Coconut Edition 12oz can,611269321210,0,0.0,1,24,2.34,56.0
 St. Louis Park,Red Bull Distribution Company,Red Bull Sugar Free 8oz can,611269101713,1,0.1,2,48,1.9,91.0
 St. Louis Park,Red Bull Distribution Company,Red Bull Energy Drink 8oz can,611269991000,1,0.2,1,24,1.91,46.0
-St. Louis Park,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,7,0.9,2,48,2.44,117.0
-St. Louis Park,Red Bull Distribution Company,Red Bull Sugar Free 4pk 8oz can,611269109009,2,2.1,1,6,7.45,45.0
+St. Louis Park,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,6,0.7,2,48,2.44,117.0
+St. Louis Park,Red Bull Distribution Company,Red Bull Sugar Free 4pk 8oz can,611269109009,1,0.9,1,6,7.45,45.0
 St. Louis Park,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 6.7oz,075496002005,2,1.1,1,12,14.17,170.0
-St. Louis Park,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,17,3.6,1,48,8.74,420.0
-St. Louis Park,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,0,0.0,2,20,0.83,17.0
-St. Louis Park,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,6,0.7,2,40,1.91,76.0
+St. Louis Park,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,15,2.9,1,48,8.74,419.0
+St. Louis Park,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,-1,-0.3,2,20,0.83,17.0
+St. Louis Park,"True Brands, Inc.",No-Mess Glitter Bow Assorted Wine Bag by Cakewalk,842094109456,2,0.2,2,40,1.91,76.0
 St. Louis Park,"True Brands, Inc.",Dehydrated Orange by Collins 1.3 oz,842094117536,3,1.4,1,12,4.71,57.0
-St. Louis Park,"True Brands, Inc.",Dehydrated Blood Orange by Collins 1.3 oz,842094118670,5,2.4,1,12,4.71,57.0
-St. Louis Park,,Second Harvest Heartland Donation,400000025780,-2278,-16.3,560,560,0.0,0.0
-St. Louis Park,,Non-Refundable Transaction,NON-REFUNDABLE,-406,-14.9,110,110,0.0,0.0
-St. Louis Park,,Tip Item,TIP,0,0.0,35,35,0.0,0.0
+St. Louis Park,"True Brands, Inc.",Dehydrated Blood Orange by Collins 1.3 oz,842094118670,4,1.7,1,12,4.71,57.0
+St. Louis Park,,Second Harvest Heartland Donation,400000025780,-2306,-16.8,550,550,0.0,0.0
+St. Louis Park,,Non-Refundable Transaction,NON-REFUNDABLE,-413,-14.9,112,112,0.0,0.0
+St. Louis Park,,Tip Item,TIP,0,0.0,34,34,0.0,0.0
 St. Louis Park,,MN Ice Cylinder,865839000221,0,0.0,6,6,5.49,33.0
-St. Louis Park,,MN Ice Sphere,865839000283,0,0.0,8,8,6.13,49.0
-St. Louis Park,,MN Ice Rock,865839000238,0,0.0,18,18,5.49,99.0
-St. Louis Park,,MN Ice Big Bag,865839000245,9,0.6,52,52,3.5,182.0
-St. Louis Park,,MN Ice Small Bag,865839000252,61,1.6,96,96,1.25,120.0
-St. Louis Park,,American Spirit Yellow,047995855093,4,2.4,3,3,14.34,43.0
+St. Louis Park,,MN Ice Sphere,865839000283,0,0.0,8,8,6.16,49.0
+St. Louis Park,,MN Ice Rock,865839000238,0,0.0,17,17,5.49,93.0
+St. Louis Park,,MN Ice Big Bag,865839000245,4,0.2,62,62,3.5,217.0
+St. Louis Park,,MN Ice Small Bag,865839000252,40,0.9,133,133,1.25,166.0
+St. Louis Park,,American Spirit Yellow,047995855093,3,1.6,5,5,14.35,72.0
+St. Louis Park,,Newport  100,02657318,8,2.9,4,4,13.72,55.0
 Stillwater,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,0,0.0,1,12,9.33,112.0
-Stillwater,Bellboy Corporation,Roses Grenadine 12oz,01667436,2,1.0,2,12,3.73,45.0
-Stillwater,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,1.4,1,6,13.22,79.0
+Stillwater,Bellboy Corporation,Roses Grenadine 12oz,01667436,0,0.0,2,12,3.73,45.0
+Stillwater,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,1.4,1,6,13.18,79.0
+Stillwater,Bellboy Corporation,The Royal Cherry 10oz,071943117131,4,3.4,1,6,3.52,21.0
 Stillwater,"Capitol Beverage Sales, L.P.",Polar Club Soda Liter,071537020045,0,0.0,2,24,0.77,18.0
-Stillwater,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,3,1.6,1,12,2.57,31.0
+Stillwater,"Capitol Beverage Sales, L.P.",Mr Pure Cranberry Juice 32oz,072718100358,2,1.0,1,12,2.57,31.0
 Stillwater,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,0,0.0,1,8,3.21,26.0
+Stillwater,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,2,1.1,1,8,3.21,26.0
 Stillwater,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,1,1.4,1,2,9.61,19.0
-Stillwater,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,3,1.8,1,8,3.21,26.0
 Stillwater,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,4,3.4,1,2,9.65,19.0
 Stillwater,Huxley Beverages Inc.,"Huxley Energy Drink Strawberry 12oz can
 ",198168560549,1,2.1,1,12,1.8,22.0
-Stillwater,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,1,2.1,1,12,4.0,48.0
-Stillwater,Pepsi-Cola,MTN Dew 20oz btl,012000001314,-2,-0.5,1,24,1.6,38.0
+Stillwater,Johnson Brothers - St. Paul,Finest Call Sweet & Sour Liter,070491801950,0,0.0,1,12,4.0,48.0
+Stillwater,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,9,3.0,1,12,2.67,32.0
+Stillwater,"M Amundson, LLP",Marlboro Silver,02847722,7,3.0,1,10,12.78,128.0
+Stillwater,Pepsi-Cola,MTN Dew 20oz btl,012000001314,-3,-0.7,1,24,1.6,38.0
 Stillwater,Pepsi-Cola,Dr. Pepper Diet 12pk 12oz can,078000083163,0,0.0,1,2,8.82,18.0
 Stillwater,Pepsi-Cola,Gatorade Gatorlyte Strawberry Kiwi 20oz,052000047912,6,1.5,1,12,1.92,23.0
-Stillwater,Phillips Wine & Spirits - St. Paul,Filthy Red Cherry 8oz,899682002842,0,0.0,1,12,4.96,59.0
-Stillwater,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,2,2.1,1,4,4.19,17.0
-Stillwater,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,4,2.1,1,12,2.54,30.0
-Stillwater,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,4,2.9,1,6,4.44,27.0
+Stillwater,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,1,0.9,1,4,4.19,17.0
+Stillwater,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,3,2.1,1,12,2.51,30.0
+Stillwater,Phillips Wine & Spirits - St. Paul,Cock n Bull Light Ginger Beer 4pk 12oz btl,072924112046,4,2.9,1,6,4.43,27.0
 Stillwater,Red Bull Distribution Company,Red Bull Sugar Free 4pk 8oz can,611269109009,2,2.1,1,6,7.45,45.0
-Stillwater,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,0,0.0,1,48,8.74,420.0
+Stillwater,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 4oz,075496000407,0,0.0,1,48,8.74,419.0
 Stillwater,"True Brands, Inc.",Shotski Classic Shot Glass by True,876718048074,2,2.1,1,12,1.38,17.0
 Stillwater,Walmart,Aquafina 16.9oz,012000013119,5,3.6,1,32,0.22,7.0
-Stillwater,,Second Harvest Heartland Donation,400000025780,-1326,-9.1,583,583,0.0,0.0
-Stillwater,,Non-Refundable Transaction,NON-REFUNDABLE,-160,-8.3,78,78,0.0,0.0
+Stillwater,,Second Harvest Heartland Donation,400000025780,-1363,-9.5,577,577,0.0,0.0
+Stillwater,,Non-Refundable Transaction,NON-REFUNDABLE,-167,-8.2,82,82,0.0,0.0
 Stillwater,,Tip Item,TIP,0,0.0,9,9,0.0,0.0
 Stillwater,,Charm Social Tonic Lemon Ginger 12oz can,400000025568,0,0.0,1,1,2.42,2.0
-Stillwater,,MN Ice Sphere,865839000283,1,0.9,4,4,6.13,25.0
-Stillwater,,Marlboro Gold,02838423,8,2.4,6,6,12.82,77.0
+Stillwater,,MN Ice Sphere,865839000283,1,0.9,4,4,6.16,25.0
+Stillwater,,Marlboro Gold,02838423,7,2.5,5,5,12.84,64.0
+Stillwater,,MN Ice Rock,865839000238,5,3.6,1,1,5.49,5.0
 Vadnais Heights,Am Craft Spirits,Dashfire Old Fashioned Bitters 100ml,753677291584,0,0.0,1,6,10.12,61.0
-Vadnais Heights,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,9,2.6,1,12,9.33,112.0
+Vadnais Heights,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,7,1.9,1,12,9.33,112.0
 Vadnais Heights,Bellboy Corporation,Rokz Lime Margarita Salt 4oz,855439000691,0,0.0,1,6,3.79,23.0
-Vadnais Heights,Bellboy Corporation,The Royal Cherry 10oz,071943117131,3,1.2,2,12,3.49,42.0
-Vadnais Heights,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,3,1.4,1,12,3.03,36.0
+Vadnais Heights,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,1,0.4,1,12,3.03,36.0
+Vadnais Heights,Bellboy Corporation,The Royal Cherry 10oz,071943117131,2,0.7,2,12,3.52,42.0
+Vadnais Heights,Bellboy Corporation,ReaLime 5oz,041409000062,6,1.5,1,24,0.99,24.0
+Vadnais Heights,Bellboy Corporation,Roses Grenadine 12oz,01667436,4,2.4,1,6,3.73,22.0
 Vadnais Heights,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,3,2.6,1,8,6.0,48.0
 Vadnais Heights,Bellboy Corporation,Spooky Green Olive Bloody Mary,859579004557,2,2.9,1,12,4.42,53.0
-Vadnais Heights,Bellboy Corporation,Roses Grenadine 12oz,01667436,5,3.6,1,6,3.73,22.0
-Vadnais Heights,Bellboy Corporation,ReaLime 5oz,041409000062,11,3.9,1,24,0.99,24.0
+Vadnais Heights,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,4,3.4,1,12,4.58,55.0
+Vadnais Heights,Bellboy Corporation,ReaLemon 5oz,014800582178,4,3.4,1,24,0.99,24.0
 Vadnais Heights,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Mr & Mrs T Bold & Spicy 1.75L,070655910030,2,2.1,1,6,7.5,45.0
+Vadnais Heights,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Kickled Mary Extra Spicy 32oz,682131859995,1,2.1,1,12,7.33,88.0
+Vadnais Heights,"Capitol Beverage Sales, L.P.",Mr Pure Apple Cranberry 32oz,072718101898,0,0.0,1,12,2.54,31.0
 Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 12pk 12oz can,049000037111,-1,-0.9,3,6,9.57,57.0
-Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,1,0.4,2,16,3.21,51.0
-Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,3,1.0,2,16,3.21,51.0
+Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,1,0.3,2,16,3.21,51.0
+Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite Diet Zero 2L,049000050172,1,0.5,1,8,3.21,26.0
 Vadnais Heights,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,2,1.2,1,8,3.21,26.0
-Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,4,2.1,1,24,2.09,50.0
+Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite Zero 20oz,049000037197,3,1.4,1,24,2.09,50.0
 Vadnais Heights,Great Lakes Coca-Cola Distribution,Coke 20oz,04904403,10,2.1,1,24,2.07,50.0
 Vadnais Heights,Great Lakes Coca-Cola Distribution,Fresca 2L,049000050288,3,2.6,1,8,3.21,26.0
+Vadnais Heights,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,6,2.9,2,4,9.65,39.0
 Vadnais Heights,Great Lakes Coca-Cola Distribution,Coke Zero 2L,049000050141,6,2.9,1,8,3.21,26.0
-Vadnais Heights,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,14,3.3,1,8,3.21,26.0
+Vadnais Heights,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,13,3.1,1,8,3.21,26.0
 Vadnais Heights,Huxley Beverages Inc.,"Huxley Energy Drink Tangerine 12oz can
 ",198168814321,1,2.1,1,12,1.8,22.0
-Vadnais Heights,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,2,0.7,1,12,2.67,32.0
-Vadnais Heights,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,2,1.4,1,6,3.63,22.0
-Vadnais Heights,"M Amundson, LLP",Marlboro,02835727,6,0.8,3,30,12.83,385.0
-Vadnais Heights,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,-1,-0.9,1,8,2.73,22.0
-Vadnais Heights,Pepsi-Cola,Starry Caffeine Free Lemon Lime 12pk 12oz can,012000221606,0,0.0,2,4,9.63,39.0
-Vadnais Heights,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,0,0.0,1,2,9.61,19.0
+Vadnais Heights,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,1,0.3,2,24,2.67,64.0
+Vadnais Heights,Johnson Brothers - St. Paul,Jose Cuervo Margarita Mix 1.75L,811538011150,2,1.4,1,6,3.48,21.0
+Vadnais Heights,"M Amundson, LLP",Marlboro,02835727,4,0.5,3,30,12.84,385.0
+Vadnais Heights,Pepsi-Cola,Schweppes Ginger Ale 2L,078000206463,-1,-0.9,1,8,2.72,22.0
+Vadnais Heights,Pepsi-Cola,Starry Caffeine Free Lemon Lime 12pk 12oz can,012000221606,0,0.0,2,4,9.62,38.0
+Vadnais Heights,Pepsi-Cola,Dr. Pepper 12pk 12oz can,078000082166,0,0.0,1,2,9.58,19.0
 Vadnais Heights,Pepsi-Cola,Starry Lemon Lime 10pk 8oz can,012000221460,0,0.0,1,3,6.17,19.0
 Vadnais Heights,Pepsi-Cola,Diet Dr Pepper 2L,078000083460,0,0.0,1,8,2.65,21.0
-Vadnais Heights,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,2,0.5,3,18,4.65,84.0
-Vadnais Heights,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,2,1.2,2,8,4.21,34.0
-Vadnais Heights,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,6,1.4,1,12,3.37,40.0
-Vadnais Heights,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,2,2.1,1,6,1.6,10.0
-Vadnais Heights,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,7,3.8,1,12,2.54,30.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,1,0.5,2,8,4.21,34.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,2,0.5,3,18,4.63,83.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Filthy Olive Brine 8oz,899682002286,4,0.9,2,24,3.38,81.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,2,2.1,1,6,1.63,10.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Gosling's Ginger Beer 6pk 12oz can,721094199707,3,3.2,1,4,4.19,17.0
+Vadnais Heights,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Mix 32oz,616003814225,7,3.8,1,12,2.51,30.0
 Vadnais Heights,"True Brands, Inc.",Assorted Cheers Wine Bags by Cakewalk,876718034732,0,0.0,1,10,2.19,22.0
 Vadnais Heights,"True Brands, Inc.",Filled with Thanks Wine Bag,876718036620,1,1.4,1,10,1.38,14.0
-Vadnais Heights,,Second Harvest Heartland Donation,400000025780,-144,-23.7,25,25,0.0,0.0
-Vadnais Heights,,Non-Refundable Transaction,NON-REFUNDABLE,-165,-10.6,63,63,0.0,0.0
+Vadnais Heights,,Second Harvest Heartland Donation,400000025780,-145,-25.9,23,23,0.0,0.0
+Vadnais Heights,,Non-Refundable Transaction,NON-REFUNDABLE,-168,-10.9,62,62,0.0,0.0
+Vadnais Heights,,MN Ice Big Bag,865839000245,-5,-0.6,35,35,3.5,122.0
 Vadnais Heights,,Tip Item,TIP,0,0.0,14,14,0.0,0.0
-Vadnais Heights,,MN Ice Big Bag,865839000245,0,0.0,31,31,3.5,108.0
-Vadnais Heights,,MN Ice Small Bag,865839000252,21,1.5,36,36,1.25,45.0
-Woodbury,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,2,1.4,1,6,11.97,72.0
-Woodbury,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,10,3.1,1,12,9.33,112.0
+Vadnais Heights,,MN Ice Small Bag,865839000252,17,1.2,40,40,1.25,50.0
+Woodbury,Am Craft Spirits,"Jack Rudy Cherries, Bourbon 14oz",859975003598,1,0.6,1,6,11.97,72.0
+Woodbury,Am Craft Spirits,Flaherty's Tom & Jerry Batter 14oz,027356123450,8,2.1,1,12,9.33,112.0
 Woodbury,Bellboy Corporation,Roses Grenadine 12oz,01667436,0,0.0,2,12,3.73,45.0
 Woodbury,Bellboy Corporation,Roses Grenadine 25oz,016600001040,0,0.0,1,12,5.87,70.0
-Woodbury,Bellboy Corporation,The Royal Cherry 10oz,071943117131,1,0.4,2,12,3.49,42.0
-Woodbury,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,2,1.4,1,12,4.42,53.0
-Woodbury,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,3,1.6,1,6,13.22,79.0
+Woodbury,Bellboy Corporation,The Royal Cherry 10oz,071943117131,1,0.4,2,12,3.52,42.0
+Woodbury,Bellboy Corporation,Traverse City Cherries 21oz,859122005246,1,0.4,2,12,13.18,158.0
+Woodbury,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,9,1.3,2,24,3.03,73.0
+Woodbury,Bellboy Corporation,Roses Grenadine Liter,016600000760,3,1.4,1,12,5.49,66.0
 Woodbury,Bellboy Corporation,Spooky Sweet & Sour 32oz,859579004113,2,1.7,1,12,4.35,52.0
 Woodbury,Bellboy Corporation,Clamato Tomato Cocktail 64oz,014800516470,3,1.8,1,8,6.0,48.0
-Woodbury,Bellboy Corporation,Ocean Spray Cranberry Juice,031200200006,12,2.0,2,24,3.03,73.0
-Woodbury,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,3,2.1,1,12,4.59,55.0
-Woodbury,Bellboy Corporation,Roses Grenadine Liter,016600000760,4,2.1,1,12,5.49,66.0
-Woodbury,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,10,2.5,1,12,13.79,165.0
-Woodbury,Bellboy Corporation,Spooky Horseradish Bloody Mary 32oz,859579004014,2,2.9,1,12,4.41,53.0
+Woodbury,Bellboy Corporation,Spooky Dill Pickle Bloody Mix 32oz,859579004434,2,2.1,1,12,4.42,53.0
+Woodbury,Bellboy Corporation,Luxardo Maraschino Cherries 12oz,187229127289,9,2.3,1,12,13.44,161.0
+Woodbury,Bellboy Corporation,Dole Pineapple Juice 46oz,038900008086,3,2.6,1,12,4.58,55.0
 Woodbury,Bellboy Corporation,ReaLime Lime Juice 8oz,014800582048,11,3.4,1,12,1.98,24.0
 Woodbury,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Kick Ass Bloody Mary Mix Classic 32oz,857459003003,4,2.1,1,12,4.5,54.0
 Woodbury,"Breakthru Beverage Minnesota Wine & Spirits, LLC",Roses Sweetened Lime Liter,016600000739,5,3.1,1,12,6.32,76.0
-Woodbury,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,20,2.0,3,24,3.21,77.0
-Woodbury,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,5,2.1,1,8,3.21,26.0
+Woodbury,Great Lakes Coca-Cola Distribution,Coke Diet 2L,049000050110,16,1.5,4,32,3.21,103.0
+Woodbury,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 2L,025000053818,4,1.7,1,8,3.21,26.0
 Woodbury,Great Lakes Coca-Cola Distribution,Sprite 12pk 12oz can,049000028928,9,3.2,2,4,9.65,39.0
+Woodbury,Great Lakes Coca-Cola Distribution,Coke 12pk 12oz can,049000028904,12,3.2,2,4,9.65,39.0
 Woodbury,Great Lakes Coca-Cola Distribution,Coke Diet 12pk 12oz can,049000028911,11,3.6,1,2,9.61,19.0
-Woodbury,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,9,1.8,1,12,2.67,32.0
-Woodbury,"M Amundson, LLP",Bic Colored Lighter,070330600065,0,0.0,1,50,1.14,57.0
-Woodbury,"M Amundson, LLP",Marlboro 100s,02836328,1,0.3,2,20,12.76,255.0
-Woodbury,"M Amundson, LLP",Marlboro Silver,02847722,6,2.1,1,10,12.78,128.0
-Woodbury,"M Amundson, LLP",Dole Pineapple Juice 6pk 6oz can,038900009472,6,2.6,1,8,4.7,38.0
-Woodbury,Pepsi-Cola,Schweppes Tonic 6pk 8oz can,078000032413,-1,-0.4,3,12,4.29,51.0
+Woodbury,Great Lakes Coca-Cola Distribution,Sprite 2L,049000050158,23,3.7,1,8,3.21,26.0
+Woodbury,Great Lakes Coca-Cola Distribution,Minute Maid Lemonade 20oz,025000058011,20,3.7,1,24,2.08,50.0
+Woodbury,Great Lakes Coca-Cola Distribution,Coke 2L,049000050103,18,3.9,1,8,3.21,26.0
+Woodbury,Johnson Brothers - St. Paul,Master of Mixes Simple Syrup 375ml,070491352070,7,1.4,2,24,2.67,64.0
+Woodbury,Joseph Zimmerley,Perfect Press Jalapeno Margarita Cocktail Mix,860000597531,4,2.4,3,3,17.22,52.0
+Woodbury,"M Amundson, LLP",Bic Colored Lighter,070330600065,0,0.0,1,50,1.15,58.0
+Woodbury,"M Amundson, LLP",Marlboro 100s,02836328,1,0.4,1,10,12.77,128.0
+Woodbury,"M Amundson, LLP",Dole Pineapple Juice 6pk 6oz can,038900009472,5,2.1,1,8,4.7,38.0
+Woodbury,"M Amundson, LLP",Marlboro Silver,02847722,6,2.3,1,10,12.78,128.0
+Woodbury,Pepsi-Cola,Schweppes Tonic 6pk 8oz can,078000032413,-2,-0.8,3,12,4.28,51.0
+Woodbury,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,6,2.0,2,8,4.54,36.0
 Woodbury,Pepsi-Cola,Dr Pepper Diet 20oz,078000083408,6,2.3,1,24,1.63,39.0
 Woodbury,Pepsi-Cola,Gatorade Lemon Lime 20oz,052000328684,2,2.9,1,24,1.67,40.0
-Woodbury,Pepsi-Cola,Schweppes Club Soda 6pk 8oz,078000032420,8,3.1,1,4,4.53,18.0
-Woodbury,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,0,0.0,1,6,2.42,15.0
-Woodbury,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,1,1.4,1,4,6.52,26.0
+Woodbury,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 6pk 8oz can,616003737555,0,0.0,1,4,6.53,26.0
+Woodbury,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary Dill Pickles 32oz,616003616232,0,0.0,1,6,2.35,14.0
 Woodbury,Phillips Wine & Spirits - St. Paul,Gosling's Diet Ginger Beer 6pk 12oz can,721094199752,2,1.7,1,4,4.21,17.0
-Woodbury,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,3,2.6,1,12,12.06,145.0
-Woodbury,Phillips Wine & Spirits - St. Paul,Zing Zang Bloody Mary 1.75L,616003708777,4,3.4,1,6,1.6,10.0
-Woodbury,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,21,2.0,1,24,2.44,58.0
+Woodbury,Phillips Wine & Spirits - St. Paul,Cock n Bull Ginger Beer 4pk 12oz btl,072924012131,4,2.4,1,6,4.63,28.0
+Woodbury,Phillips Wine & Spirits - St. Paul,Filthy Black Cherries 11oz,899682002873,3,2.6,1,12,12.07,145.0
+Woodbury,Red Bull Distribution Company,Red Bull Energy Drink 12oz can,611269818994,19,1.8,1,24,2.44,58.0
 Woodbury,Red Bull Distribution Company,Red Bull Sugar Free 16oz can,611269546026,4,2.1,1,12,3.15,38.0
-Woodbury,Red Bull Distribution Company,Red Bull Energy Drink 4pk 8oz can,611269108026,6,3.7,1,6,7.58,46.0
-Woodbury,Red Bull Distribution Company,Red Bull Sugar Free 8oz can,611269101713,33,3.9,1,24,1.9,46.0
-Woodbury,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 6.7oz,075496002005,5,3.1,1,12,14.17,170.0
+Woodbury,Red Bull Distribution Company,Red Bull Energy Drink 4pk 8oz can,611269108026,5,3.1,1,6,7.58,45.0
+Woodbury,Southern Glazer's Wine & Spirits of MN,Angostura Aromatic Bitters 6.7oz,075496002005,5,3.6,1,12,14.17,170.0
+Woodbury,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,0,0.0,1,10,0.83,8.0
 Woodbury,"True Brands, Inc.",Gunmetal Hawthorne Strainer by Viski,842094154739,0,0.0,1,12,8.3,100.0
-Woodbury,"True Brands, Inc.",Wine Stain Gift Bag,876718025310,1,0.6,1,10,0.83,8.0
-Woodbury,"True Brands, Inc.",Bubbles Single Bottle Bag,842094171057,1,0.9,1,10,1.37,14.0
+Woodbury,"True Brands, Inc.",Dehydrated Orange by Collins 1.3 oz,842094117536,1,0.7,1,12,4.71,57.0
+Woodbury,"True Brands, Inc.",Bubbles Single Bottle Bag,842094171057,1,0.9,1,10,1.36,14.0
 Woodbury,"True Brands, Inc.",1-Bottle Corks Wine Bag,876718008429,2,1.4,1,10,0.82,8.0
-Woodbury,"True Brands, Inc.",Dehydrated Orange by Collins 1.3 oz,842094117536,2,1.7,1,12,4.71,57.0
 Woodbury,"True Brands, Inc.",Shotski Classic Shot Glass by True,876718048074,1,2.1,1,12,1.38,17.0
-Woodbury,"True Brands, Inc.",Big Jig: Double Jigger,876718029431,2,2.9,1,12,3.0,36.0
-Woodbury,,Non-Refundable Transaction,NON-REFUNDABLE,-329,-12.5,106,106,0.0,0.0
-Woodbury,,Second Harvest Heartland Donation,400000025780,-106,-10.3,42,42,0.0,0.0
-Woodbury,,MN Ice Rock,865839000238,-1,-1.1,4,4,5.49,22.0
-Woodbury,,Tip Item,TIP,0,0.0,14,14,0.0,0.0
+Woodbury,"True Brands, Inc.",Big Jig: Double Jigger,876718029431,2,2.9,1,12,2.99,36.0
+Woodbury,,Non-Refundable Transaction,NON-REFUNDABLE,-335,-12.9,104,104,0.0,0.0
+Woodbury,,Second Harvest Heartland Donation,400000025780,-106,-11.4,38,38,0.0,0.0
+Woodbury,,MN Ice Rock,865839000238,-2,-1.7,5,5,5.49,27.0
+Woodbury,,Tip Item,TIP,0,0.0,17,17,0.0,0.0
 Woodbury,,MN Ice Cylinder,865839000221,0,0.0,2,2,5.49,11.0
-Woodbury,,Marlboro Gold,02838423,1,0.2,22,22,12.82,282.0
-Woodbury,,MN Ice Sphere,865839000283,1,0.5,8,8,6.13,49.0
-Woodbury,,Newport  100,02657318,3,1.1,9,9,13.72,124.0
-Woodbury,,MN Ice Big Bag,865839000245,22,2.4,16,16,3.5,56.0
+Woodbury,,MN Ice Sphere,865839000283,0,0.0,10,10,6.16,62.0
+Woodbury,,Marlboro Gold,02838423,1,0.2,22,22,12.84,282.0
+Woodbury,,Newport  100,02657318,2,0.7,10,10,13.72,137.0
+Woodbury,,MN Ice Big Bag,865839000245,21,2.3,16,16,3.5,56.0
 Woodbury,,Top Ten Corkscrew,400000009049,3,2.6,2,2,0.45,1.0
+Woodbury,,MN Ice Small Bag,865839000252,49,3.6,7,7,1.25,9.0
