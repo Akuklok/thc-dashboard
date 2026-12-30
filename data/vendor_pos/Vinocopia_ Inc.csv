@@ -1,4 +1,14 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Rosemount,1042319,850004208113,Drink Wisconsinbly Brandy Old Fashined RTD 12oz 4pk Cans,53354,6,1.0,67.5,67.5,
-Rosemount,1042483,855708006638,Piattelli Grand Res Malbec 750ml,45412,12,1.0,152.0,152.0,
-Rosemount,1042483,855708006652,"Piattelli Reserve Cabernet, Cafayete 750ml",45452,12,1.0,112.0,112.0,
+Blaine,1042990,855708006638,Piattelli Grand Res Malbec 750ml,45412,12,1.0,0.0,0.0,Free Goods
+Andover,1042975,855708006645,"Piattelli Reserve Malbec, Cafayate 750ml",45442,12,1.0,0.0,0.0,Free Goods
+Roseville,1043133,855708006645,"Piattelli Reserve Malbec, Cafayate 750ml",45442,12,1.0,0.0,0.0,Free Goods
+Blaine,1042935,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,0.0,0.0,Vinocopia Free Goods
+Roseville,1042933,858173008015,Post Meridiem Old Fashioned 100ml RTD,54699,24,1.0,0.0,0.0,Vinocopia Free Goods
+Andover,1042930,858173008190,Post Meridiem Espresso Martini 100ml RTD,54739,24,1.0,0.0,0.0,Vinocopia Free Goods
+Roseville,1042933,858173008190,Post Meridiem Espresso Martini 100ml RTD,54739,24,1.0,0.0,0.0,Vinocopia Free Goods
+Vadnais Heights,1042934,858173008190,Post Meridiem Espresso Martini 100ml RTD,54739,24,1.0,0.0,0.0,Vinocopia Free Goods
+Plymouth,1042939,858173008572,Post Meridiem White Russian 100ml RTD,54704,24,1.0,0.0,0.0,Vinocopia Free Goods
+Stillwater,1042940,858173008572,Post Meridiem White Russian 100ml RTD,54704,24,1.0,0.0,0.0,Vinocopia Free Goods
+Vadnais Heights,1042934,858173008572,Post Meridiem White Russian 100ml RTD,54704,24,1.0,0.0,0.0,Vinocopia Free Goods
+Roseville,1043133,875752000390,"Piattelli Reserve Malbec, Mendoza 750ml",45312,12,1.0,0.0,0.0,Free Goods
+Andover,1042975,8809018211536,Han Jan Peach 375ml,16504,20,1.0,0.0,0.0,Free Goods

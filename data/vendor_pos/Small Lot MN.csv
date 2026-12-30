@@ -1,9 +1,4 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Stillwater,1041363,181856000052,Colle Corviano Sangiovese,ITCCSANG22,12,1.0,88.0,88.0,
-Blaine,1041194,181856000250,Colle Corviano Pinot Grigio 750ml,5158,12,1.0,88.0,88.0,
-Cottage Grove,1041230,181856000250,Colle Corviano Pinot Grigio 750ml,5158,12,1.0,88.0,88.0,
-Blaine,1041194,181856000892,Colle Corviano Cerasuolo Rose 750ml,ITCCRSE24,12,1.0,88.0,88.0,
-Chanhassen,1041219,767946628643,Fritz Muller Rose Spritzer 750ml,1644,12,1.0,160.0,160.0,
-Stillwater,1041363,767946628643,Fritz Muller Rose Spritzer 750ml,1644,12,1.0,160.0,160.0,
-Stillwater,1041367,850042151716,Maison Noir 'Sheeps Clothing' Pinot Noir 750ml,4064,12,1.0,176.0,176.0,Store Request
-Cottage Grove,1041230,8570988003068,Woolpack Sauvignon Blanc 750ml,3794,12,1.0,120.0,120.0,
+Andover,1042984,181856000250,Colle Corviano Pinot Grigio 750ml,5158,12,1.0,88.0,88.0,
+Blaine,1043006,181856000250,Colle Corviano Pinot Grigio 750ml,5158,12,4.0,88.0,352.0,Store Request
+Andover,1042984,181856000892,Colle Corviano Cerasuolo Rose 750ml,ITCCRSE24,12,1.0,88.0,88.0,

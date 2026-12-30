@@ -1,15 +1,100 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Rosemount,1042471,032085296559,NBA Can Cooler,CWS2965,1,1.0,3.5,3.5,
-Rosemount,1042289,070655901304,Mr & Mrs T Bloody Mary Liter,MIXMMTBMLTR-6,6,1.0,27.5,27.5,
-Rosemount,1042289,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,198.0,
-Rosemount,1042283,080244009236,Buffalo Trace 750ml,8368244,12,7.0,320.0,2240.0,Allocated
-Rosemount,1042289,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,0.0,
-Rosemount,1042289,082000771562,Crown Royal Regal Apple 750ml,6163204,12,1.0,230.0,230.0,
-Osseo,1042307,08731409,Captain Morgan Spiced Rum 50ml,7868318,120,1.0,79.0,79.0,
-Osseo,1042325,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,1.0,295.0,295.0,Allocated
-Rosemount,1042283,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,4.0,295.0,1180.0,Allocated
-Osseo,1042325,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,2.0,305.0,610.0,Allocated
-Rosemount,1042283,088004021344,Eagle Rare Single Barrel 750ml,8391024,6,3.0,305.0,915.0,Allocated
-Rosemount,1042289,089156001369,SBOC Blue Cheese Stuffed 5oz,CON001369,6,1.0,25.65,25.65,
-Rosemount,1042289,187229127289,Luxardo Maraschino Cherries 12oz,7274050,12,1.0,175.0,175.0,
-Osseo,1042307,721059707510,Espolon Reposado Tequila 750ml,8440184,12,1.0,270.0,270.0,
+Andover,1042806,014800516470,Clamato Tomato Cocktail 64oz,MIXMCHG,8,1.0,47.98,47.98,
+Bloomington,1042715,014800516470,Clamato Tomato Cocktail 64oz,MIXMCHG,8,1.0,47.98,47.98,
+Blaine,1042714,016600000760,Roses Grenadine Liter,MIXRGL,12,1.0,69.5,69.5,
+Blaine,1042714,016600001040,Roses Grenadine 25oz,mixrg25,12,1.0,70.5,70.5,
+Blaine,1042714,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
+Stillwater,1042750,01667436,Roses Grenadine 12oz,mixrg12,6,1.0,22.4,22.4,
+Ramsey,1042718,038900008086,Dole Pineapple Juice 46oz,JUIDP46,12,1.0,55.8,55.8,
+Andover,1042806,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Blaine,1042714,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Ramsey,1042718,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Rosemount,1042809,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Stillwater,1042750,050037014501,Disaronno Amaretto 750ml,6264514,12,1.0,252.0,252.0,
+Blaine,1042714,070655901304,Mr & Mrs T Bloody Mary Liter,MIXMMTBMLTR-6,6,1.0,27.5,27.5,
+Blaine,1042714,070655902301,Mr & Mrs T Bold & Spicy Liter,MIXMMTRSLTR-6,6,1.0,27.5,27.5,
+Rosemount,1042809,071845098309,Coco Lopez Cream of Coconut 15oz,Mix101378,12,1.0,60.0,60.0,
+Andover,1042806,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
+Blaine,1042714,071943117131,The Royal Cherry 10oz,CONCH10-6,6,1.0,21.15,21.15,
+Blaine,1042714,076381123454,Jose Cuervo  Margarita Salt 6oz,mix12345,12,1.0,26.73,26.73,
+Ramsey,1042718,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,198.0,
+Stillwater,1042750,080244003715,Buffalo Trace Bourbon Cream 750ml,8368214,12,1.0,198.0,198.0,
+Andover,1042806,080432586174,Redbreast 12 Yr 750ml,8359514,6,1.0,295.0,295.0,
+Blaine,1042714,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
+Bloomington,1042715,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
+Ramsey,1042718,080480016210,Bacardi Superior Light Rum 50ml,7866638,120,1.0,66.0,66.0,
+Blaine,1042662,080660001159,1792 Full Proof 750ml,8272824,6,1.0,201.0,201.0,Allocated
+Rosemount,1042665,080660001159,1792 Full Proof 750ml,8272824,6,1.0,201.0,201.0,Allocated
+Andover,1042977,080960100644,Readers Cabernet Sauvignon 750ml,1146004,12,1.0,137.0,137.0,Month End
+Blaine,1043001,080960100644,Readers Cabernet Sauvignon 750ml,1146004,12,2.0,137.0,274.0,Store Request
+Blaine,1043001,080960100682,Readers Riesling 750ml,1146054,12,2.0,92.0,184.0,Store Request
+Chanhassen,1042695,081753837822,Belvedere Vodka Organic 750ml,8581624,6,1.0,144.0,144.0,
+Blaine,1042788,082000742005,Captain Morgan 100 Proof 1.75L,7868329,6,1.0,140.3,140.3,Bellboy December Month End
+Ramsey,1042791,082000742005,Captain Morgan 100 Proof 1.75L,7868329,6,2.0,140.3,280.6,Bellboy December Month End
+Rosemount,1042792,082000742005,Captain Morgan 100 Proof 1.75L,7868329,6,1.0,140.3,140.3,Bellboy December Month End
+Rosemount,1042792,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,153.95,Bellboy December Month End
+Stillwater,1042803,082000766834,Captain Morgan White Liter,7868215,12,1.0,153.95,153.95,Bellboy December Month End
+Bloomington,1042802,082000766858,Captain Morgan White 1.75L,7868219,6,1.0,98.5,98.5,Bellboy December Month End
+Blaine,1042714,083664869213,Reyka Vodka 750ml,8511014,6,1.0,89.0,89.0,
+Stillwater,1042750,083664869213,Reyka Vodka 750ml,8511014,6,1.0,89.0,89.0,
+Rosemount,1042809,084848720313,Lazzaroni Amaretto 750ml,6295914,6,1.0,120.0,120.0,
+Andover,1042805,087000007604,Crown Royal Canadian 375ml,6863112,24,1.0,295.95,295.95,Bellboy December Month End
+Chanhassen,1042794,087000202078,Captain Morgan Private Stock Liter,7868335,12,1.0,287.0,287.0,Bellboy December Month End
+Rosemount,1042792,087000202078,Captain Morgan Private Stock Liter,7868335,12,1.0,287.0,287.0,Bellboy December Month End
+Blaine,1042714,087236700362,The Botanist Islay Gin 750ml,7295104,6,1.0,167.0,167.0,
+Andover,1042821,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,11.0,295.0,3245.0,Allocated
+Blaine,1042662,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,17.0,295.0,5015.0,Allocated
+Bloomington,1042822,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,1.0,295.0,295.0,Allocated
+Chanhassen,1042823,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,6.0,295.0,1770.0,Allocated
+Rosemount,1042665,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,7.0,295.0,2065.0,Allocated
+Stillwater,1042829,088004005498,E.H. Taylor Small Batch 750ml,8361934,6,5.0,295.0,1475.0,Allocated
+Andover,1042821,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,5.0,305.0,1525.0,Allocated
+Blaine,1042662,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,11.0,305.0,3355.0,Allocated
+Bloomington,1042822,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,1.0,305.0,305.0,Allocated
+Chanhassen,1042823,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,1.0,305.0,305.0,Allocated
+Ramsey,1042844,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,1.0,305.0,305.0,Allocated
+Rosemount,1042665,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,2.0,305.0,610.0,Allocated
+Stillwater,1042829,088004021344,Eagle Rare Single Barrel 750ml,8391004,6,3.0,305.0,915.0,Allocated
+Blaine,1042714,088004139940,Sazerac Rye 750ml,8360914,6,1.0,120.0,120.0,
+Blaine,1042788,088076163171,Johnnie Walker Black 1.75L,8063519,6,1.0,286.0,286.0,Bellboy December Month End
+Stillwater,1042803,088110011307,Johnnie Walker Black 750ml,8063514,12,1.0,298.0,298.0,Bellboy December Month End
+Blaine,1042788,088110110406,Tanqueray Gin Liter,7273415,12,1.0,231.0,231.0,Bellboy December Month End
+Bloomington,1042802,088110110406,Tanqueray Gin Liter,7273415,12,1.0,231.0,231.0,Bellboy December Month End
+Blaine,1042788,695521151586,Plantation 3 Stars Silver Liter,7872715,6,1.0,101.0,101.0,Bellboy December Month End
+Bloomington,1042802,695521151586,Plantation 3 Stars Silver Liter,7872715,6,1.0,101.0,101.0,Bellboy December Month End
+Andover,1042805,695521152989,Citadelle Jardin D'Ete Gin 750ml,7268464,6,1.0,124.0,124.0,Bellboy December Month End
+Chanhassen,1042794,695521152989,Citadelle Jardin D'Ete Gin 750ml,7268464,6,1.0,124.0,124.0,Bellboy December Month End
+Andover,1042805,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,Bellboy December Month End
+Blaine,1042788,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,Bellboy December Month End
+Rosemount,1042792,695521154822,Planteray Original Dark Rum Liter,7872705,6,1.0,101.0,101.0,Bellboy December Month End
+Andover,PO0000005062,695521155997,Citadelle N/A Gin 750ml,7268494,6,0.17,0.0,0.0,
+Chanhassen,PO0000005063,695521155997,Citadelle N/A Gin 750ml,7268494,6,0.17,0.0,0.0,
+Andover,1042977,717071911714,Willamette Valley Whole Clust P. Noir 750ml,2400634,12,1.0,180.0,180.0,Month End
+Blaine,1042993,717071911714,Willamette Valley Whole Clust P. Noir 750ml,2400634,12,1.0,180.0,180.0,Month End
+Rosemount,1043121,717071911714,Willamette Valley Whole Clust P. Noir 750ml,2400634,12,1.0,180.0,180.0,Month End
+Blaine,1042993,717071919703,Willamette Valley Pinot Gris 750ml,2402214,12,1.0,138.0,138.0,Month End
+Blaine,1042714,721059957502,Russell's Reserve 10yr 750ml,8364514,6,1.0,195.0,195.0,
+Bloomington,1042715,721059957502,Russell's Reserve 10yr 750ml,8364514,6,1.0,195.0,195.0,
+Rosemount,1042809,721059957502,Russell's Reserve 10yr 750ml,8364514,6,1.0,195.0,195.0,
+Blaine,1042714,721059987509,Frangelico Liqueur 750ml,7196414,12,1.0,284.0,284.0,
+Rosemount,1042792,787790209645,Loon Liquors Old Fashioned 750ml,8331004,6,1.0,106.0,106.0,Bellboy December Month End
+Stillwater,1042803,787790209645,Loon Liquors Old Fashioned 750ml,8331004,6,1.0,106.0,106.0,Bellboy December Month End
+Rosemount,1042742,853826005007,Breckenridge Bourbon Whiskey 750ml,8396004,6,1.0,0.0,0.0,Bellboy December Free Goods
+Andover,1042805,855400005038,Jackson Morgan Salted Caramel Cream 750ml,7177114,6,1.0,111.0,111.0,Bellboy December Month End
+Blaine,1042887,855400005038,Jackson Morgan Salted Caramel Cream 750ml,7177114,6,1.0,0.0,0.0,Bellboy December Free Goods
+Blaine,1042788,855400005045,Jackson Morgan Peaches & Cream 750ml,7177174,6,1.0,111.0,111.0,Bellboy December Month End
+Andover,1042805,855400005090,Jackson Morgan Grasshopper Pie 750ml,7177284,6,1.0,111.0,111.0,Bellboy December Month End
+Blaine,1042788,855400005090,Jackson Morgan Grasshopper Pie 750ml,7177284,6,1.0,111.0,111.0,Bellboy December Month End
+Rosemount,1042792,855400005090,Jackson Morgan Grasshopper Pie 750ml,7177284,6,1.0,111.0,111.0,Bellboy December Month End
+Bloomington,1042802,855400005168,Jackson Morgan Salted Caramel Cream 50ml,7177118,60,1.0,115.0,115.0,Bellboy December Month End
+Blaine,1042788,855400005267,Jackson Morgan Banana Pudding Cream 750ml,7177104,6,1.0,111.0,111.0,Bellboy December Month End
+Bloomington,1042886,855400005281,Jackson Morgan Banana Pudding Cream 50ml,7177108,60,1.0,115.0,115.0,Store Request
+Andover,1042806,855439000738,Rokz Bloody Mary Salt 4oz,7204,6,1.0,22.75,22.75,
+Blaine,1042714,855439000738,Rokz Bloody Mary Salt 4oz,7204,6,1.0,22.75,22.75,
+Andover,1042806,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
+Blaine,1042714,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
+Rosemount,1042809,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
+Stillwater,1042750,859122005246,Traverse City Cherries 21oz,7274090,6,1.0,80.5,80.5,
+Rosemount,1042809,859579004434,Spooky Dill Pickle Bloody Mix 32oz,900421,12,1.0,53.0,53.0,
+Blaine,1042714,859579004441,Spooky Sriracha 32oz,900422,12,1.0,53.0,53.0,
+Chanhassen,1042695,887341340060,Aperol Aperitivo 375ml,7158822,12,1.0,110.45,110.45,

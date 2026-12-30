@@ -1,6 +1,9 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Blaine,1042399,089419000160,La Vieille Ferme Rose 3L Box,18023,6,2.0,112.0,224.0,
-Ramsey,1042470,089419000160,La Vieille Ferme Rose 3L Box,18023,6,1.0,112.0,112.0,
-Rosemount,1042482,089419000160,La Vieille Ferme Rose 3L Box,18023,6,1.0,112.0,112.0,
-Andover,1042381,089419002102,Caparzo Toscona Sangiovese,26286,12,1.0,120.0,120.0,
-Blaine,1042397,089419164039,MAN Vintners Sauvignon Blanc 750ml,26823,12,1.0,112.0,112.0,Store Request
+Plymouth,1043100,089419000160,La Vieille Ferme Rose 3L Box,18023,6,1.0,112.0,112.0,
+Plymouth,1043100,089419000177,La Vieille Ferme Rose 750ml,26912,12,1.0,92.0,92.0,
+Roseville,1043148,089419000177,La Vieille Ferme Rose 750ml,26912,12,1.0,92.0,92.0,
+St. Louis Park,1043173,089419000177,La Vieille Ferme Rose 750ml,26912,12,3.0,92.0,276.0,
+St. Louis Park,1043173,5600379041236,Raza Vinho Verde 750ml,26969,12,1.0,88.0,88.0,
+Roseville,1043147,663997000172,Skouras Moscofilero,24478,12,1.0,176.0,176.0,Store Request
+Ramsey,1043112,747846010083,Hakutsuru Draft Sake 300ml,7665,20,1.0,104.0,104.0,
+St. Louis Park,1043172,850080994511,Scaia Veneto Bianco 750ml,21076,12,1.0,136.0,136.0,Store Request
