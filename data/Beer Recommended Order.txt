@@ -2,60 +2,57 @@
   RECOMMENDED BEER ORDER          Thursday, Dec 31, 2026
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 30 - refreshes automatically)
+  Gross need (all stores) .....  $    364,924
+  Coverable by transfer .......  $    182,426   (50%)
+  NET BUY from vendors ........  $    157,180   <- the order
 
-  Gross need (all stores) .....  $    346,114
-  Coverable by transfer .......  $    175,399   (51%)
-  NET BUY from vendors ........  $    145,417   <- the order
-
-  446 items   |   12,835 units to buy   |   15,439 units to rebalance
-  Transfers: 1,461 moves  -  1212 urgent (501 stockouts, 711 under 2wk), 249 routine
+  469 items   |   13,607 units to buy   |   15,927 units to rebalance
+  Transfers: 1,498 moves  -  1250 urgent (504 stockouts, 746 under 2wk), 248 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
   >> 30 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Tucher Brau Dunkles Hefe Weizen      1u/1cs             $8      1     0   OUT
-   2  Modist Brewing Dreamyard 16oz can    1u/1cs             $1      1     0   OUT
-   3  BlackStack DDH 755 Nectaron 4pk 16o  2u/2cs            $25      2     0   OUT
-   4  Truly Spiked Wild Berry 6pk 12oz ca  1u/1cs             $7      1     0   OUT
-   5  Good Boy Peach 4pk 12oz can          1u/1cs            $10      1     0   OUT
-   6  Michelob Golden Draft 24pk 12oz can  2u/2cs            $39      2     0   OUT
+   1  Modist Brewing Dreamyard 16oz can    1u/1cs             $1      1     0   OUT
+   2  BlackStack DDH 755 Nectaron 4pk 16o  2u/2cs            $25      2     0   OUT
+   3  Truly Spiked Wild Berry 6pk 12oz ca  1u/1cs             $7      1     0   OUT
+   4  Good Boy Peach 4pk 12oz can          1u/1cs            $10      1     0   OUT
+   5  Michelob Golden Draft 24pk 12oz can  2u/2cs            $39      2     0   OUT
+   6  Jack Daniel's CC Watermelon 6pk 12o  1u/1cs             $7      1     0   OUT
    7  Blake's Kinder Series                4u/1cs            $34      3     0   OUT
    8  Hop Butcher That Tingle Your Spine   1u/1cs            $13      1     0   OUT
    9  Schilling Grapefruit and Chill 6pk   3u/3cs            $26      3     0   OUT
   10  Downeast Blackberry 6 Gallon         1u/1cs            $90      1     0   OUT
-  11  Guinness Zero 15oz can               3u/3cs             $0      3     0   OUT
-  12  Cayman Jack Margarita                2u/2cs             $0      2     0   OUT
-  13  Cayman Jack Cuban Mojito             1u/1cs             $0      1     0   OUT
-  14  Headflyer Gold Medal Lager 4pk 16oz  13u/13cs         $106     13     0   OUT
-  15  Michelob Golden Draft 24pk 16oz can  1u/1cs             $0      1     0   OUT
-  16  Drekker Slang Du Jour Sour 4pk 16oz  2u/2cs            $34      2     0   OUT
+  11  Fair State Pils 6pk 12oz can         4u/1cs            $36      3     0   OUT
+  12  Guinness Zero 15oz can               3u/3cs             $0      3     0   OUT
+  13  Cayman Jack Margarita                2u/2cs             $0      2     0   OUT
+  14  Cayman Jack Cuban Mojito             1u/1cs             $0      1     0   OUT
+  15  Headflyer Gold Medal Lager 4pk 16oz  13u/13cs         $106     13     0   OUT
+  16  Michelob Golden Draft 24pk 16oz can  1u/1cs             $0      1     0   OUT
   17  Back Channel Brewing Rail King Pale  12u/2cs          $140     11     0   OUT
-  18  Tucher Festbier 4pk 16oz can         2u/2cs            $19      2     0   OUT
-  19  HeadFlyer Wicked Jump Shot 4pk 16oz  13u/13cs         $118     13     0   OUT
+  18  HeadFlyer Wicked Jump Shot 4pk 16oz  12u/12cs         $109     12     0   OUT
+  19  Tucher Festbier 4pk 16oz can         2u/2cs            $19      2     0   OUT
   20  Junkyard You're Wizard Larry 4pk 16  6u/1cs            $72      5     0   OUT
-  ...and 426 more in the full list.
+  ...and 449 more in the full list.
 
   NEEDS REVIEW (30 items the system isn't fully sure about - check before ordering):
     Guinness Zero 15oz can                    No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Margarita                     No cost data - verify price; Margin over 95% - check retail
     Cayman Jack Cuban Mojito                  No cost data - verify price; Margin over 95% - check retail
     Michelob Golden Draft 24pk 16oz can       No cost data - verify price; Margin over 95% - check retail
-    Inbound Fruit of the Loop 4pk 16oz can    Seasonal - last year ~5/wk vs 1 now, buy ahead?
+    Smirnoff Grape Escape Shorties 200ml      No cost data - verify price; Margin over 95% - check retail
+    Inbound Fruit of the Loop 4pk 16oz can    Seasonal - last year ~4/wk vs 1 now, buy ahead?
     Jack Daniels Ginger Splash                No cost data - verify price; Margin over 95% - check retail
     Four Loko                                 No cost data - verify price; Margin over 95% - check retail
+    Ursa Minor Drunk Gandalf 4pk 16oz can     No cost data - verify price; Margin over 95% - check retail
+    Miller High Life 24pk 16oz can            Seasonal - last year ~2/wk vs 1 now, buy ahead?
     Unmapped Purgatory Pils 4pk 16oz can      Seasonal - last year ~4/wk vs 3 now, buy ahead?
-    Ursa Minor Drunk Gandalf 4pk 16oz can     Margin looks off - check retail/cost
     White Claw 0.0 Black Cherry 6pk 12oz can  Seasonal - last year ~6/wk vs 1 now, buy ahead?
-    Miller High Life 24pk 16oz can            No cost data - verify price; Margin over 95% - check retail; Seasonal - last year ~2/wk vs 1 now, buy ahead?
     Carbliss Lemon 4pk 12oz can               Seasonal - last year ~5/wk vs 3 now, buy ahead?
-    Mystery Beer 24pk                         Large buy ($4,014) - confirm; Seasonal - last year ~262/wk vs 115 now, buy ahead?
     Wild State Imperial Hazy Honeycrisp 5 Ga  No cost data - verify price; Margin over 95% - check retail
     Brewing Projekt Dare Might Things IPA 12  No cost data - verify price; Margin over 95% - check retail
     ...and 15 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (2 discontinued items still selling/low - run down stock):
-    Athletic Brew Free Wave Hazy IPA 6pk 12oz   (would have bought 12u)
+  BEING REMOVED - DO NOT REORDER (1 discontinued items still selling/low - run down stock):
     Beatbox Fruit Punch  500ml                  (would have bought 12u)
