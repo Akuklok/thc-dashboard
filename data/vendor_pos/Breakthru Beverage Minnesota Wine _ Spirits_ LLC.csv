@@ -1,187 +1,51 @@
 ﻿Location,PO #,UPC,Description,Vendor Item #,Units/Case,Cases,Case Cost,Ext Cost,Notes
-Roseville,1043138,012354001046,Penfold's Max's Shiraz/Cab 750ml,9237991,6,1.0,72.0,72.0,Month End
-Bloomington,1043014,012354001350,19 Crimes Cabernet 750ml,9185754,12,1.0,72.0,72.0,Month End
-St. Louis Park,1043159,012354001350,19 Crimes Cabernet 750ml,9185754,12,1.0,72.0,0.0,Month End
 Cottage Grove,1043041,012354001688,19 Crimes Banished Dark Red 750ml,9240897,12,1.0,72.0,72.0,Month End
 Cottage Grove,1043041,012354001947,19 Crimes Hard Chardonnay 750ml,9261038,12,2.0,72.0,144.0,Month End
-Roseville,1043138,012354001947,19 Crimes Hard Chardonnay 750ml,9261038,12,1.0,72.0,72.0,Month End
-St. Louis Park,1043159,012354001947,19 Crimes Hard Chardonnay 750ml,9261038,12,1.0,72.0,0.0,Month End
 Cottage Grove,1043041,012354004290,19 Crimes Cali Red 750ml,9439503,12,2.0,88.0,176.0,Month End
-Vadnais Heights,1043191,012354004290,19 Crimes Cali Red 750ml,9439503,12,1.0,88.0,88.0,Month End
 Cottage Grove,1042746,070655910016,Mr & Mrs T Bloody Mary 1.75L,9004806,6,1.0,45.0,45.0,
 Cottage Grove,1043041,082896003044,Bonterra Equinox Red 750ml,9755617,12,1.0,104.0,104.0,Month End
 Minnetonka,1043070,082896003044,Bonterra Equinox Red 750ml,9755617,12,1.0,104.0,104.0,Month End
-Roseville,1043138,082896003044,Bonterra Equinox Red 750ml,9755617,12,1.0,104.0,104.0,Month End
-Bloomington,1043014,082896004157,Bonterra Pinot Gris 750ml,9712245,12,1.0,88.0,88.0,Month End
 Cottage Grove,1043041,082896004157,Bonterra Pinot Gris 750ml,9712245,12,1.0,88.0,88.0,Month End
-Vadnais Heights,1043197,082896004171,1000 Stories High Alc Cabernet Sauvignon 750ml,9753518,12,1.0,120.0,120.0,Store Request
-Plymouth,1043093,082896062621,Bonterra Sauvignon Blanc 750ml,9709791,12,1.0,88.0,88.0,Month End
 Cottage Grove,1043041,082896780402,Bonterra Cabernet Sauvignon 750ml,9733071,12,1.0,104.0,104.0,Month End
-Plymouth,1043093,082896780402,Bonterra Cabernet Sauvignon 750ml,9733071,12,2.0,104.0,208.0,Month End
-Roseville,1043138,082896780402,Bonterra Cabernet Sauvignon 750ml,9733071,12,1.0,104.0,104.0,Month End
-Stillwater,1043180,082896780402,Bonterra Cabernet Sauvignon 750ml,9733071,12,2.0,104.0,208.0,Month End
-Roseville,1043138,082896780419,Bonterra Chardonnay 750ml,9700108,12,1.0,88.0,88.0,Month End
-St. Louis Park,1043159,082896780419,Bonterra Chardonnay 750ml,9700108,12,1.0,88.0,0.0,Month End
 Cottage Grove,1042857,083664868735,Sailor Jerry Spiced Rum 1.75L,9001703,6,1.0,112.5,112.5,Breakthru December Month End
-Vadnais Heights,1042787,083664868735,Sailor Jerry Spiced Rum 1.75L,9001703,6,1.0,112.5,112.5,Breakthru December Month End
-Chanhassen,1042786,083664868780,Hendrick's Gin Liter,9001723,6,1.0,189.0,189.0,Breakthru December Month End
 Minnetonka,1042860,083664868780,Hendrick's Gin Liter,9001723,6,1.0,189.0,189.0,Breakthru December Month End
-Plymouth,1042876,083664868780,Hendrick's Gin Liter,9001723,6,1.0,189.0,189.0,Breakthru December Month End
-St. Louis Park,1042859,083664868780,Hendrick's Gin Liter,9001723,6,1.0,189.0,189.0,Breakthru December Month End
 Woodbury,1042851,083664868780,Hendrick's Gin Liter,9001723,6,1.0,189.0,189.0,Breakthru December Month End
-Stillwater,1042850,083664868919,Milagro Silver Tequila 750ml,9001700,6,1.0,107.0,107.0,Breakthru December Month End
-Bloomington,1042785,083664868940,Milagro Reposado Tequila 750ml,9001701,6,1.0,107.0,107.0,Breakthru December Month End
-St. Louis Park,1042859,083664869282,Reyka Vodka Liter,9001706,6,1.0,108.0,108.0,Breakthru December Month End
-Chanhassen,1042786,083664869725,Reyka Vodka 1.75L,9019698,6,1.0,157.5,157.5,Breakthru December Month End
-Roseville,1042734,083664869725,Reyka Vodka 1.75L,9019698,6,1.0,157.5,157.5,Breakthru December Month End
 Cottage Grove,1042857,083664869756,Hendrick's Gin 1.75L,9070208,6,1.0,270.0,270.0,Breakthru December Month End
-St. Louis Park,1042859,083664869756,Hendrick's Gin 1.75L,9070208,6,2.0,270.0,540.0,Breakthru December Month End
-Roseville,1042734,083664869800,Raynal VSOP 750ml,9019467,12,1.0,144.9,144.9,Breakthru December Month End
-Roseville,1042734,083664871681,Balvenie 14 Year Caribbean 750ml,9115429,6,1.0,376.0,376.0,Breakthru December Month End
-St. Louis Park,1042859,083664875481,Hendrick's Another Gin 750ml,9784563,6,1.0,148.5,148.5,Breakthru December Month End
-Chanhassen,1042786,083664990436,Hendrick's Gin 750ml,9018599,6,1.0,148.5,148.5,Breakthru December Month End
-Roseville,1042734,083664990436,Hendrick's Gin 750ml,9018599,6,1.0,148.5,148.5,Breakthru December Month End
-Vadnais Heights,1042787,083664990436,Hendrick's Gin 750ml,9018599,6,1.0,148.5,148.5,Breakthru December Month End
-Roseville,1043138,084692400546,Louis Jadot Beaujolais Village 750ml,9750767,12,2.0,104.0,208.0,Month End
-St. Louis Park,1043159,084692400546,Louis Jadot Beaujolais Village 750ml,9750767,12,2.0,104.0,0.0,Month End
-Stillwater,1043180,084692400546,Louis Jadot Beaujolais Village 750ml,9750767,12,1.0,104.0,104.0,Month End
-Vadnais Heights,1043191,084692400546,Louis Jadot Beaujolais Village 750ml,9750767,12,1.0,104.0,104.0,Month End
-Roseville,1043138,084692418541,Louis Jadot Macon Village 750ml,9740610,12,1.0,128.0,128.0,Month End
-St. Louis Park,1043159,085798028726,Alexander Valley Vineyards Cab Sauv 750ml,1207349,12,1.0,184.0,0.0,Month End
-Chanhassen,1043026,086785000039,Cavit Pinot Grigio 1.5L,9735200,6,1.0,60.0,60.0,Month End
 Cottage Grove,1043041,086785000039,Cavit Pinot Grigio 1.5L,9735200,6,1.0,60.0,60.0,Month End
-Stillwater,1043180,086785000084,Cavit Pinot Grigio 750ml,9735727,12,1.0,80.0,80.0,Month End
 Cottage Grove,1043047,086785110738,Roscato Rosso Dolce 750ml,9736068,12,2.0,104.0,208.0,Store Request
-Cottage Grove,1043220,086785110790,Roscato Black Cherry 750ml,9735782,12,1.0,96.0,96.0,Month End
-St. Louis Park,1043168,086785732046,Recanati Yasmin Red 750ml,9736501,12,1.0,120.0,120.0,Store Request
-Plymouth,1043093,086785750354,Callia Alta Malbec 750ml,9736195,12,1.0,112.0,112.0,Month End
-Bloomington,1043014,087872630139,Stella Rosa Rosso 750ml,9747142,12,1.0,104.0,104.0,Month End
-Vadnais Heights,1043191,087872630139,Stella Rosa Rosso 750ml,9747142,12,1.0,104.0,104.0,Month End
+Cottage Grove,1043220,086785110790,Roscato Black Cherry 750ml,9735782,12,1.0,96.0,0.0,Month End
 Cottage Grove,1043041,087872630931,Stella Rosa Blueberry 750ml,9746454,12,1.0,104.0,104.0,Month End
 Cottage Grove,1043041,087872633369,Stella Rosa Black 750ml,9746390,12,1.0,104.0,104.0,Month End
-Vadnais Heights,1043191,087872633369,Stella Rosa Black 750ml,9746390,12,1.0,104.0,104.0,Month End
-Bloomington,1043014,087872633406,Stella Rosa Red 750ml,9746834,12,1.0,104.0,104.0,Month End
-Cottage Grove,1043047,087872633406,Stella Rosa Red 750ml,9746834,12,1.0,104.0,104.0,Store Request
-Vadnais Heights,1043191,087872633406,Stella Rosa Red 750ml,9746834,12,1.0,104.0,104.0,Month End
-Roseville,1042819,088004000073,Taaka Vodka 375ml,9031610,24,1.0,57.94,57.94,
-Bloomington,1042785,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
-Chanhassen,1042786,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
+Cottage Grove,1043047,087872633406,Stella Rosa Red 750ml,9746834,12,1.0,104.0,0.0,Store Request
 Cottage Grove,1042857,088004009281,Fireball Whisky 1.75L,9148530,6,4.0,99.0,396.0,Breakthru December Month End
 Minnetonka,1042860,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
-Roseville,1042734,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
-St. Louis Park,1042859,088004009281,Fireball Whisky 1.75L,9148530,6,3.0,99.0,297.0,Breakthru December Month End
-Stillwater,1042850,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
-Vadnais Heights,1042787,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
 Woodbury,1042851,088004009281,Fireball Whisky 1.75L,9148530,6,1.0,99.0,99.0,Breakthru December Month End
 Cottage Grove,1042746,088004009588,Dr.McGillicuddy's Wild Grape 50ml,9219498,120,1.0,71.05,71.05,
-Bloomington,1042854,088004010126,Taaka Vodka 1.75L,9031608,6,1.0,52.71,52.71,
-Vadnais Heights,1042848,088004011543,Taaka Vodka 750ml,9031611,12,1.0,54.0,54.0,
-Roseville,1042734,088004012724,Platinum Vodka 1.75L,9220003,6,1.0,58.33,58.33,Breakthru December Month End
 Woodbury,1042851,088004012724,Platinum Vodka 1.75L,9220003,6,1.0,58.33,58.33,Breakthru December Month End
-Chanhassen,1042786,088004012755,Platinum Vodka 750ml,9220002,12,1.0,67.33,67.33,Breakthru December Month End
 Cottage Grove,1042857,088004012755,Platinum Vodka 750ml,9220002,12,1.0,67.33,67.33,Breakthru December Month End
-Vadnais Heights,1042787,088004012755,Platinum Vodka 750ml,9220002,12,1.0,67.33,67.33,Breakthru December Month End
-Roseville,1042819,088004020323,Dr Mcgillicuddy Butterscotch 50ml,9219489,120,1.0,71.05,71.05,
-Plymouth,1042876,088004022754,Platinum Vodka Liter,9231167,12,1.0,99.0,99.0,Breakthru December Month End
-Roseville,PO0000005069,088004026141,Fris Vodka 1.75L,9612242,6,2.0,5.0,0.0,
-St. Louis Park,PO0000005070,088004026141,Fris Vodka 1.75L,9612242,6,2.0,5.0,0.0,
-St. Louis Park,1042741,088004026141,Fris Vodka 1.75L,9612242,6,1.0,42.5,42.5,
-Bloomington,1042854,088004029296,Fireball Party Bucket,9295393,6,1.0,71.05,71.05,
-Plymouth,1042747,088004029296,Fireball Party Bucket,9295393,6,1.0,71.05,71.05,
-St. Louis Park,1042741,088004029296,Fireball Party Bucket,9295393,6,1.0,71.05,71.05,
 Cottage Grove,1042746,088004034757,Buffalo Trace Bourbon Cream 50ml,9621077,120,1.0,81.2,81.2,
-Plymouth,1042747,088004034757,Buffalo Trace Bourbon Cream 50ml,9621077,120,1.0,81.2,81.2,
 Cottage Grove,1042746,088004035785,Yukon Jack 50ml,9408478,120,1.0,71.05,71.05,
 Cottage Grove,1042857,088004036157,Seagrams VO Canadian 1.75L,9016376,6,1.0,63.0,63.0,Breakthru December Month End
 Woodbury,1042851,088004036157,Seagrams VO Canadian 1.75L,9016376,6,1.0,63.0,63.0,Breakthru December Month End
-Bloomington,1042785,088004048273,Canadian Mist 1.75L,30221,6,1.0,45.0,45.0,Breakthru December Month End
-Chanhassen,1042786,088004048273,Canadian Mist 1.75L,30221,6,1.0,45.0,45.0,Breakthru December Month End
-Roseville,1042734,088004048273,Canadian Mist 1.75L,30221,6,1.0,45.0,45.0,Breakthru December Month End
-Vadnais Heights,1042787,088004048273,Canadian Mist 1.75L,30221,6,1.0,45.0,45.0,Breakthru December Month End
-Roseville,1042734,088004069148,Fireball Blazin' Apple 750ml,9768706,12,2.0,99.0,198.0,Breakthru December Month End
-Stillwater,1042850,088004069148,Fireball Blazin' Apple 750ml,9768706,12,1.0,99.0,99.0,Breakthru December Month End
-Vadnais Heights,1042787,088004069148,Fireball Blazin' Apple 750ml,9768706,12,1.0,99.0,99.0,Breakthru December Month End
 Woodbury,1042851,088004069148,Fireball Blazin' Apple 750ml,9768706,12,1.0,99.0,99.0,Breakthru December Month End
-Vadnais Heights,1042848,088004069155,Fireball Blazin' Apple 50ml,9768707,120,1.0,71.05,71.05,
 Woodbury,1042851,088004074562,Fireball Blazin' Apple Liter,9771463,12,1.0,139.5,139.5,Breakthru December Month End
-Bloomington,1042785,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,1.0,99.0,99.0,Breakthru December Month End
 Cottage Grove,1042857,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,2.0,99.0,198.0,Breakthru December Month End
-St. Louis Park,1042859,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,1.0,99.0,99.0,Breakthru December Month End
-Stillwater,1042850,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,1.0,99.0,99.0,Breakthru December Month End
-Vadnais Heights,1042787,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,2.0,99.0,198.0,Breakthru December Month End
 Woodbury,1042851,088004086879,Fireball Torch'd Vanilla 750ml,9802209,12,1.0,99.0,99.0,Breakthru December Month End
-Plymouth,1042747,088004086954,Fireball Torch'd Vanilla 50ml,9802240,120,1.0,71.05,71.05,
-Plymouth,1042747,088004144081,Dr McGillicuddys Mentholmint 50ml,9031417,120,1.0,71.05,71.05,
-Cottage Grove,1042746,088004144449,Dr McGillicuddys Mentholmint Traveler,9227389,12,1.0,117.0,117.0,
+Cottage Grove,1042746,088004144449,Dr McGillicuddys Mentholmint Traveler,9227389,12,1.0,117.0,0.0,
 Cottage Grove,1042857,088004144692,Fireball Whisky 750ml,9213627,12,7.0,108.0,756.0,Breakthru December Month End
-St. Louis Park,1042859,088004144692,Fireball Whisky 750ml,9213627,12,2.0,108.0,216.0,Breakthru December Month End
-Chanhassen,1042864,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
 Cottage Grove,1042746,088004144708,Fireball Whisky 50ml,9220188,120,2.0,71.05,142.1,
-Plymouth,1042747,088004144708,Fireball Whisky 50ml,9220188,120,3.0,71.05,213.16,
-Roseville,1042819,088004144708,Fireball Whisky 50ml,9220188,120,2.0,71.05,142.1,
-St. Louis Park,1042741,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
-Stillwater,1042867,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
-Vadnais Heights,1042848,088004144708,Fireball Whisky 50ml,9220188,120,1.0,71.05,71.05,
 Cottage Grove,1042857,088544018910,Southern Comfort 1.75L,9007726,6,3.0,90.0,270.0,Breakthru December Month End
-Roseville,1042734,088544018910,Southern Comfort 1.75L,9007726,6,1.0,90.0,90.0,Breakthru December Month End
 Cottage Grove,1042857,088544018941,Southern Comfort Liter,20339,12,1.0,168.3,168.3,Breakthru December Month End
 Woodbury,1042851,088544018941,Southern Comfort Liter,20339,12,1.0,168.3,168.3,Breakthru December Month End
 Cottage Grove,1043041,089121068823,J Lohr Chardonnay 750ml,9087944,12,1.0,120.0,120.0,Month End
 Minnetonka,1043070,089121068823,J Lohr Chardonnay 750ml,9087944,12,1.0,120.0,120.0,Month End
-St. Louis Park,1043159,089121068823,J Lohr Chardonnay 750ml,9087944,12,2.0,120.0,0.0,Month End
-Stillwater,1043180,089121068823,J Lohr Chardonnay 750ml,9087944,12,1.0,120.0,120.0,Month End
-Bloomington,1043014,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,Month End
-Chanhassen,1043026,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,Month End
-Cottage Grove,1043041,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,Month End
-Plymouth,1043093,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,5.0,144.0,720.0,Month End
-Roseville,1043138,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,Month End
-St. Louis Park,1043159,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,2.0,160.0,0.0,Month End
-Vadnais Heights,1043191,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,160.0,Month End
+Cottage Grove,1043041,089121288122,J Lohr Cabernet Sauvignon 750ml,9791767,12,1.0,160.0,0.0,Month End
 Cottage Grove,1043041,089744765505,Riunite Lambrusco 1.5L,1827328,6,1.0,44.0,44.0,Month End
-Vadnais Heights,1043191,089744765505,Riunite Lambrusco 1.5L,1827328,6,1.0,44.0,44.0,Month End
-Bloomington,1043014,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,3.0,96.0,288.0,Month End
 Cottage Grove,1043041,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,4.0,96.0,384.0,Month End
 Minnetonka,1043070,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,1.0,96.0,96.0,Month End
-Plymouth,1043093,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,1.0,96.0,96.0,Month End
-Roseville,1043138,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,5.0,96.0,480.0,Month End
-St. Louis Park,1043159,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,6.0,96.0,0.0,Month End
-Stillwater,1043180,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,3.0,96.0,288.0,Month End
-Vadnais Heights,1043191,089819158027,Matua Valley Sauv Blanc 750ml,9004108,12,3.0,96.0,288.0,Month End
 Cottage Grove,1042960,619947000037,Tito's Vodka 1.75L,9008509,6,20.0,5.0,100.0,Breakthru $5 Goods
-Chanhassen,1043026,669576019207,Decoy Red Wine 750ml,9756574,12,1.0,160.0,160.0,Month End
-Roseville,1043138,669576019207,Decoy Red Wine 750ml,9756574,12,1.0,160.0,160.0,Month End
-Chanhassen,1043026,669576019214,Decoy Sauvignon Blanc 750ml,9732673,12,1.0,136.0,136.0,Month End
-Plymouth,1043093,669576019214,Decoy Sauvignon Blanc 750ml,9732673,12,1.0,136.0,136.0,Month End
-St. Louis Park,1043159,669576019214,Decoy Sauvignon Blanc 750ml,9732673,12,1.0,136.0,0.0,Month End
 Cottage Grove,1043041,669576019221,Decoy Sonoma Pinot Noir 750ml,9744534,12,1.0,160.0,160.0,Month End
-Roseville,1043138,669576019221,Decoy Sonoma Pinot Noir 750ml,9744534,12,1.0,160.0,160.0,Month End
-Bloomington,1043014,669576019245,Decoy Sonoma Chardonnay 750ml,9745199,12,1.0,136.0,136.0,Month End
-Chanhassen,1043026,669576019245,Decoy Sonoma Chardonnay 750ml,9745199,12,2.0,136.0,272.0,Month End
-Plymouth,1043093,669576019245,Decoy Sonoma Chardonnay 750ml,9745199,12,1.0,136.0,136.0,Month End
-St. Louis Park,1043159,669576019252,Decoy Merlot 750ml,9780625,12,1.0,160.0,0.0,Month End
-Chanhassen,1043026,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,1.0,160.0,160.0,Month End
 Cottage Grove,1043041,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,2.0,160.0,320.0,Month End
-Plymouth,1043093,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,1.0,160.0,160.0,Month End
-Roseville,1043138,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,1.0,160.0,160.0,Month End
-Stillwater,1043180,669576019269,Decoy Cabernet Sauvignon 750ml,9755505,12,2.0,160.0,320.0,Month End
 Cottage Grove,1042857,721059487504,Tullamore Dew Irish Whiskey 750ml,9027862,12,1.0,216.1,216.1,Breakthru December Month End
-St. Louis Park,1042859,721059487504,Tullamore Dew Irish Whiskey 750ml,9027862,12,1.0,216.1,216.1,Breakthru December Month End
-Bloomington,1043014,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,2.0,184.0,368.0,Month End
-Chanhassen,1043026,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,3.0,184.0,552.0,Month End
 Cottage Grove,1043041,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,1.0,184.0,184.0,Month End
-Plymouth,1043093,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,2.0,184.0,368.0,Month End
-Roseville,1043138,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,6.0,184.0,1104.0,Month End
-St. Louis Park,1043159,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,5.0,184.0,0.0,Month End
-Stillwater,1043180,769611454441,Sonoma Cutrer Chardonnay 750ml,1033240,12,2.0,184.0,368.0,Month End
-Chanhassen,1043026,847159002024,Creamery Chardonnay 750ml,9295405,12,1.0,91.0,91.0,Month End
-Plymouth,1043093,847159002024,Creamery Chardonnay 750ml,9295405,12,1.0,91.0,91.0,Month End
-St. Louis Park,1042741,857552008400,Bardstown Rye,9731830,6,1.0,216.0,216.0,
-Roseville,PO0000005069,858232007935,Sagamore Rye 93 proof 750ml,9724436,6,1.0,180.0,0.0,
-St. Louis Park,PO0000005070,858232007935,Sagamore Rye 93 proof 750ml,9724436,6,1.0,180.0,0.0,
-Roseville,PO0000005069,864784000164,Sagamore Rye Bottled In Bond 750ml,9628756,6,1.0,269.96,0.0,
-St. Louis Park,PO0000005070,864784000164,Sagamore Rye Bottled In Bond 750ml,9628756,6,1.0,269.96,0.0,
-Bloomington,1043014,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,1.0,208.0,208.0,Month End
 Cottage Grove,1043041,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,1.0,208.0,208.0,Month End
-Plymouth,1043093,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,1.0,208.0,208.0,Month End
-Roseville,1043138,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,2.0,208.0,416.0,Month End
-St. Louis Park,1043159,890409002398,Daou Cabernet Sauvignon 750ml,9744739,12,3.0,208.0,0.0,Month End
