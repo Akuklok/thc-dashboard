@@ -1,82 +1,93 @@
 ==========================================================================
-  RECOMMENDED SPIRITS ORDER          Friday, Jan 01, 2027
+  RECOMMENDED SPIRITS ORDER          Saturday, Jan 02, 2027
 ==========================================================================
 
-  (data is 1 day(s) old, from Dec 31 - refreshes automatically)
+  (data is 1 day(s) old, from Jan 01 - refreshes automatically)
 
-  Gross need (all stores) .....  $    326,427
-  Coverable by transfer .......  $    139,721   (43%)
-  NET BUY from vendors ........  $    504,819   <- the order
+  Gross need (all stores) .....  $    388,856
+  Coverable by transfer .......  $    137,948   (35%)
+  NET BUY from vendors ........  $    207,833   <- the order
 
-  249 items   |   38,294 units to buy   |   19,056 units to rebalance
-  Transfers: 1,123 moves  -  880 urgent (308 stockouts, 572 under 2wk), 243 routine
+  203 items   |   24,960 units to buy   |   19,523 units to rebalance
+  Transfers: 1,203 moves  -  948 urgent (365 stockouts, 583 under 2wk), 255 routine
   Ranked by lowest weeks-of-supply first (stockout risk).
-  >> 152 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
+  >> 73 item(s) flagged for your review before ordering (see NEEDS REVIEW below).
 
   TOP 20 TO BUY
    #  ITEM                                 BUY             NET $  GROSS  XFER   WOS
   ------------------------------------------------------------------------
-   1  Smirnoff Red White and Berry 1.75L   36u/6cs          $316     34     0   OUT
-   2  Old Louisville Kentucky Series Bour  6u/1cs           $264      6     0   OUT
-   3  Bruichladdich Classic Laddie 10 yea  6u/1cs           $220      6     0   OUT
-   4  Bailey's Chocolate Espresso Martini  12u/1cs          $190     11     0   OUT
-   5  Uncle Nearest 1856 Whiskey Premium   6u/1cs           $252      4     0   OUT
-   6  Kessler Blended Whiskey 1.75L        12u/2cs          $161     10     0   OUT
-   7  Fleischmanns Blended Whiskey 1.75L   6u/1cs            $73      7     0   OUT
-   8  Basil Hayden Red Wine Cask Finish 7  6u/1cs           $270      2     0   OUT
-   9  Prohibition Simple Syrup 16 oz.      12u/1cs           $36      8     0   OUT
+   1  Smirnoff Red White and Berry 1.75L   78u/13cs         $684     34     0   OUT
+   2  Glendronach Portwood Single Malt Sc  6u/1cs             $0      4     0   OUT
+   3  Azulejos Trophy Antler Head Anejo T  2u/1cs           $300      2     0   OUT
+   4  Bruichladdich Classic Laddie 10 yea  6u/1cs           $220      6     0   OUT
+   5  Bailey's Chocolate Espresso Martini  12u/1cs          $190     11     0   OUT
+   6  Uncle Nearest 1856 Whiskey Premium   6u/1cs           $252      4     0   OUT
+   7  Kessler Blended Whiskey 1.75L        12u/2cs          $161      9     0   OUT
+   8  Prohibition Simple Syrup 16 oz.      12u/1cs           $36      8     0   OUT
+   9  Fleischmanns Blended Whiskey 1.75L   6u/1cs            $73      6     0   OUT
   10  Grey Goose Le Citron Vodka 750ml     6u/1cs           $140      4     0   OUT
-  11  Smirnoff Orange Vodka Liter          12u/1cs          $131      4     0   OUT
-  12  Wodka Vodka 750ml                    1u/1cs             $8      1     0   OUT
-  13  Christian Brothers Brandy 750ml      12u/1cs           $89      1     0   OUT
-  14  Bailey's Candy Cane 50ml             225u/15cs      $1,114    221     0   0.5
-  15  Ole Smoky Advent Calendar 50ml Pack  16u/4cs          $420     14     0   0.5
-  16  Jefferson's Ocean Aged at Sea 750ml  6u/1cs           $378      8     0   0.5
-  17  Chairman's Reserve Spiced Rum 750ml  6u/1cs           $122      6     0   0.6
-  18  Fireball Party Bucket                60u/10cs         $711     61     0   0.7
-  19  Tryst Vodka 1.75L                    24u/4cs          $168     23     0   0.7
-  20  Grey Goose La Poire Vodka 750ml      6u/1cs           $142      5     0   0.7
-  ...and 229 more in the full list.
+  11  Buzzballz Biggies Chli Mango 1.75L   3u/1cs            $45      2     0   OUT
+  12  Absolut Watermelon Liter             6u/1cs           $114      1     0   OUT
+  13  Wodka Vodka 750ml                    1u/1cs             $8      1     0   OUT
+  14  Fireball Party Bucket                66u/11cs         $782     67     0   0.5
+  15  Bailey's Candy Cane 50ml             225u/15cs      $1,114    225     0   0.5
+  16  Bailey's Irish Cream 375ml           12u/1cs          $148     15     0   0.6
+  17  Ole Smoky Advent Calendar 50ml Pack  12u/3cs          $315     12     0   0.6
+  18  Jefferson's Ocean Aged at Sea 750ml  6u/1cs           $378      7     0   0.6
+  19  Chairman's Reserve Spiced Rum 750ml  6u/1cs           $122      6     0   0.6
+  20  Tryst Vodka 1.75L                    24u/4cs          $168     23     0   0.7
+  ...and 183 more in the full list.
 
-  NEEDS REVIEW (152 items the system isn't fully sure about - check before ordering):
-    Smirnoff Red White and Berry 1.75L        Off buy-month - confirm timing
-    Basil Hayden Red Wine Cask Finish 750ml   Buy-month stock-up ($270 to next deal) - confirm
-    Smirnoff Orange Vodka Liter               Buy-month stock-up ($131 to next deal) - confirm
-    Christian Brothers Brandy 750ml           Margin looks off - check retail/cost; Buy-month stock-up ($89 to next deal) - confirm
-    Tryst Vodka 1.75L                         Seasonal - last year ~92/wk vs 6 now, buy ahead?
-    Deep Eddy Sweet Tea Vodka Liter           Buy-month stock-up ($347 to next deal) - confirm
-    Christian Brothers Brandy 1.75L           Large buy ($5,942) - confirm; Buy-month stock-up ($5,942 to next deal) - confirm
-    Rum Chata Peppermint Bark 750ml           Large buy ($21,906) - confirm; Buy-month stock-up ($21,906 to next deal) - confirm
-    Smirnoff Vodka 1.75L                      Large buy ($5,847) - confirm; Off buy-month - confirm timing
+  NEEDS REVIEW (73 items the system isn't fully sure about - check before ordering):
+    Smirnoff Red White and Berry 1.75L        Buy-month stock-up ($684 to next deal) - confirm
+    Glendronach Portwood Single Malt Scotch   No cost data - verify price; Margin over 95% - check retail
+    Absolut Watermelon Liter                  Buy-month stock-up ($114 to next deal) - confirm
+    Tryst Vodka 1.75L                         Seasonal - last year ~76/wk vs 6 now, buy ahead?
     St Germain Elderflower Liqueur 750ml      Off buy-month - confirm timing
+    Christian Brothers Brandy 1.75L           Off buy-month - confirm timing
+    Rum Chata Peppermint Bark 750ml           Off buy-month - confirm timing
+    New Amsterdam Passionfruit 1.75L          Off buy-month - confirm timing
+    Smirnoff Vodka 1.75L                      Large buy ($18,996) - confirm; Buy-month stock-up ($18,996 to next deal) - confirm
+    Eagle Rare Single Barrel 750ml            Large buy ($20,223) - confirm
+    Svedka Vodka Traveler                     Off buy-month - confirm timing
+    Lunazul Reposado Tequila Liter            Large buy ($8,820) - confirm
     Jameson Select Res Black Barre Liter      Off buy-month - confirm timing
-    Svedka Vodka Traveler                     Large buy ($5,346) - confirm; Buy-month stock-up ($5,346 to next deal) - confirm
-    Eagle Rare Single Barrel 750ml            Large buy ($13,312) - confirm
-    Kahlua Liter                              Large buy ($7,324) - confirm; Buy-month stock-up ($7,324 to next deal) - confirm
-    New Amsterdam Passionfruit 1.75L          Buy-month stock-up ($2,790 to next deal) - confirm
-    ...and 137 more (see Needs Review tab).
+    Patron Silver Tequila 750ml               Margin looks off - check retail/cost; Large buy ($17,153) - confirm
+    Fireball Whisky 50ml                      Large buy ($4,991) - confirm
+    ...and 58 more (see Needs Review tab).
 
-  BEING REMOVED - DO NOT REORDER (57 discontinued items still selling/low - run down stock):
-    Absolut Vanilla Vodka Liter                 (would have bought 24u)
+  BEING REMOVED - DO NOT REORDER (50 discontinued items still selling/low - run down stock):
+    Absolut Raspberri Vodka Liter               (would have bought 84u)
+    Absolut Vanilla Vodka Liter                 (would have bought 228u)
+    Absolut Vodka 1.75L                         (would have bought 510u)
     Asbach Uralt German Bra 750ml               (would have bought 6u)
-    Bailey's Irish Cream Liter                  (would have bought 204u)
-    Bailey's Vanilla Mint Shake 750ml           (would have bought 144u)
-    Buffalo Trace 1.75L                         (would have bought 42u)
+    Bailey's Irish Cream Liter                  (would have bought 168u)
+    Bailey's Vanilla Mint Shake 750ml           (would have bought 24u)
+    Buffalo Trace 1.75L                         (would have bought 36u)
     Buffalo Trace Bourbon Liter                 (would have bought 36u)
-    Captain Morgan Silver Rum 1.75L             (would have bought 12u)
-    Cazadores Blanco Tequila 750ml              (would have bought 12u)
-    Cazadores Reposado Tequila 750ml            (would have bought 120u)
+    Cazadores Reposado Tequila 750ml            (would have bought 24u)
+    Crown Royal Canadian 1.75L                  (would have bought 84u)
     Cruzan Vanilla Rum 750ml                    (would have bought 12u)
-    Crystal head Vodka 750ml                    (would have bought 30u)
     Dekuyper C D Menthe Dark 750ml              (would have bought 12u)
-    Don Julio Anejo Tequila 750ml               (would have bought 36u)
-    Don Julio Blanco Tequila 750ml              (would have bought 30u)
-    Don Julio Reposado Tequila 750ml            (would have bought 186u)
-    ...and 42 more (see Being Removed tab).
+    Don Julio Anejo Tequila 750ml               (would have bought 12u)
+    Drumshanbo Gunpowder Irish Gin 750ml        (would have bought 12u)
+    Evan Williams 100 Proof Liter               (would have bought 60u)
+    ...and 35 more (see Being Removed tab).
 
-  WAIT FOR BUY-MONTH (5 routine deal items out of their buy month - $5,098 cheaper to buy in-month):
+  WAIT FOR BUY-MONTH (30 routine deal items out of their buy month - $25,687 cheaper to buy in-month):
+    Bailey's Espresso Creme 750ml               Wait for buy-month (Feb, Mar, May, Aug, Oct, Nov, Dec)
     Bailey's Irish Cream 750ml                  Wait for buy-month (Feb, Mar, May, Aug, Oct, Nov)
+    Buffalo Trace Bourbon Cream 750ml           Wait for buy-month (Sep, Oct, Nov, Dec)
     Canadian Club 1.75L                         Wait for buy-month (Feb, May, Aug, Nov)
-    Sauza Hornitos Plata Tequila 1.75L          Wait for buy-month (Feb, Apr, May, Aug, Oct, Nov)
-    Smirnoff Vodka Traveler                     Wait for buy-month (Jan, Mar, May, Jul, Sep, Nov)
-    St Germain Elderflower Liqueur 375ml        Wait for buy-month (Feb, May, Jul, Sep, Nov)
+    Captain Morgan Spiced Rum 1.75L             Wait for buy-month (Feb, Apr, Jun, Aug, Oct, Dec)
+    Carolans Irish Cream 1.75L                  Wait for buy-month (Mar, Jun, Aug, Nov, Dec)
+    Carolans Irish Cream 750ml                  Wait for buy-month (Mar, Jun, Aug, Nov, Dec)
+    Carolans Irish Cream Liter                  Wait for buy-month (Mar, Jun, Aug, Nov, Dec)
+    Christian Brothers Brandy Liter             Wait for buy-month (Mar, Jun, Aug, Oct, Dec)
+    Christian Brothers Brandy Traveler          Wait for buy-month (Mar, Jun, Aug, Oct, Dec)
+    Elijah Craig BBN Small Batch 94 1.75L       Wait for buy-month (Mar, Jun, Jul, Sep, Dec)
+    Elijah Craig BBN Small Batch 94 750ml       Wait for buy-month (Mar, Jun, Jul, Sep, Dec)
+    High Noon Black Cherry 4pk 12oz can         Wait for buy-month (Feb, May, Aug, Nov)
+    High Noon Peach 4pk 12oz can                Wait for buy-month (Feb, May, Aug, Nov)
+    High Noon Variety Pack 8pk 12oz can         Wait for buy-month (Oct, Nov, Dec)
+    ...and 15 more (see Buy-Month Wait tab).
